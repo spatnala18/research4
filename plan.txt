@@ -1,0 +1,378 @@
+# LLM Inference Project Plan
+# Building a Production-Grade MoE Serving Stack on 4×H100 GPUs
+
+## 🎯 PROJECT GOALS
+- Set up Mixtral-8×7B-Instruct with vLLM on 4×H100 GPUs
+- Compare serving frameworks: vLLM, SGLang, TensorRT-LLM
+- Implement incremental optimizations (tensor parallel, speculative decoding, caching)
+- Build monitoring and load testing infrastructure
+- Create reproducible benchmarks and analysis
+- Generate portfolio-quality documentation
+
+## 🏗️ ARCHITECTURE OVERVIEW
+```
+Hardware: 4× NVIDIA H100 80GB HBM3 (320GB total GPU memory)
+Software Stack:
+├── Models: Mixtral-8×7B-Instruct (~45GB) + Llama-3-8B (draft)
+├── Serving: vLLM → SGLang → TensorRT-LLM
+├── API: OpenAI-compatible endpoints
+├── Monitoring: NVML GPU metrics, latency/throughput tracking
+├── Load Testing: Async HTTP clients with Poisson arrivals
+└── Analysis: Jupyter notebooks with performance comparisons
+```
+
+## 📁 PROJECT STRUCTURE
+```
+llm_inference/
+├── src/
+│   ├── serving/          # Server scripts for each framework
+│   ├── clients/          # Load generators and API clients
+│   ├── monitoring/       # GPU metrics and system monitoring
+│   └── utils/           # Common utilities
+├── configs/             # Model and framework configurations
+├── data/
+│   └── prompts/         # Test prompt datasets
+├── experiments/         # Benchmark results and analysis
+├── notebooks/          # Exploration and visualization
+├── tests/              # Unit and integration tests
+├── docs/               # Documentation
+├── requirements.txt    # Python dependencies
+├── constraints.txt     # Version locks for compatibility
+└── pyproject.toml     # Modern Python packaging
+```
+
+## 🚀 PHASE-BY-PHASE EXECUTION PLAN
+
+### ✅ Phase 0: Environment Setup (COMPLETED)
+- [x] Infrastructure check (Python 3.10.13, CUDA 12.9, 4×H100)
+- [x] Project structure creation
+- [x] Python virtual environment (.venv)
+- [x] PyTorch 2.5.1+cu121 with CUDA support
+- [x] vLLM 0.7.3 installation
+- [x] GPU detection verification (320GB total GPU memory)
+
+### 🔄 Phase 1: Baseline vLLM Setup
+**Goal**: Get Mixtral-8×7B running on single GPU, establish baseline metrics
+
+**Steps**:
+1. **Test with small model first** (Llama-3-8B or similar)
+   - Verify vLLM pipeline works
+   - Test OpenAI API compatibility
+   - Establish basic monitoring
+
+2. **Load Mixtral-8×7B-Instruct**
+   - Single GPU deployment
+   - Measure memory usage, latency, throughput
+   - Document any loading issues
+
+3. **Create basic server script**
+   - src/serving/vllm_server.py
+   - Configuration management
+   - Health checks and error handling
+
+4. **Build simple load tester**
+   - src/clients/openai_client.py
+   - Async HTTP requests with controlled arrival patterns
+   - Basic latency/throughput metrics
+
+**Success Criteria**:
+- Mixtral responds to requests reliably
+- Baseline p50/p95 latency measured
+- GPU memory usage documented
+- Simple monitoring in place
+
+### 🔄 Phase 2: Multi-GPU Tensor Parallelism
+**Goal**: Scale to 4×H100 with tensor parallel, measure performance gains
+
+**Steps**:
+1. **Enable tensor parallelism** (TP=4)
+   - Update vLLM configuration
+   - Measure speedup vs single GPU
+   - Monitor memory distribution across GPUs
+
+2. **Optimize batching parameters**
+   - max_num_batched_tokens tuning
+   - max_num_seqs optimization
+   - gpu_memory_utilization settings
+
+3. **Enhanced monitoring**
+   - src/monitoring/nvml_logger.py
+   - Per-GPU utilization tracking
+   - Memory fragmentation analysis
+
+**Success Criteria**:
+- 4×GPU deployment stable
+- Significant latency reduction measured
+- Even memory distribution across GPUs
+- Comprehensive GPU monitoring
+
+### 🔄 Phase 3: MoE Optimizations & Caching
+**Goal**: Enable MoE-specific features and caching for better performance
+
+**Steps**:
+1. **Enable prefix caching**
+   - Configure vLLM prefix caching
+   - Measure cache hit rates
+   - Test with repetitive prompts
+
+2. **KV cache optimizations**
+   - FP8 KV cache if supported
+   - Block size tuning
+   - Cache eviction policies
+
+3. **MoE-specific tuning**
+   - Expert parallelism exploration
+   - Top-k experts optimization
+   - All-to-all communication analysis
+
+**Success Criteria**:
+- Prefix cache improving repeat query performance
+- KV cache memory efficiency gains
+- MoE routing optimized for hardware
+
+### 🔄 Phase 4: Speculative Decoding
+**Goal**: Add draft model for latency reduction
+
+**Steps**:
+1. **Setup draft model** (Llama-3-8B)
+   - Download and configure draft model
+   - Test compatibility with Mixtral
+
+2. **Implement speculative decoding**
+   - Configure num_speculative_tokens
+   - Measure acceptance rates
+   - Tune speculative length for optimal latency
+
+3. **Performance analysis**
+   - Compare speculative vs non-speculative
+   - Measure memory overhead
+   - Find optimal speculative parameters
+
+**Success Criteria**:
+- Speculative decoding reduces latency
+- High acceptance rates (>70%)
+- Memory overhead acceptable
+
+### 🔄 Phase 5: Framework Comparison - SGLang
+**Goal**: Implement same setup with SGLang for comparison
+
+**Steps**:
+1. **Install SGLang**
+   - pip install "sglang[all]"
+   - Verify compatibility
+
+2. **Create SGLang server**
+   - src/serving/sglang_server.py
+   - Match vLLM configuration as closely as possible
+   - Same model, same hardware allocation
+
+3. **Run comparative benchmarks**
+   - Same prompt sets
+   - Same load patterns
+   - Same monitoring setup
+
+**Success Criteria**:
+- SGLang serves Mixtral successfully
+- Fair comparison metrics collected
+- Performance differences documented
+
+### 🔄 Phase 6: Framework Comparison - TensorRT-LLM
+**Goal**: Add third framework for comprehensive comparison
+
+**Steps**:
+1. **Attempt TensorRT-LLM installation**
+   - Try prebuilt wheels (may fail without admin rights)
+   - Document installation challenges
+
+2. **If successful, create TensorRT-LLM server**
+   - Model conversion/optimization
+   - Server implementation
+   - Benchmark execution
+
+3. **Three-way comparison**
+   - vLLM vs SGLang vs TensorRT-LLM
+   - Performance matrix creation
+
+**Success Criteria**:
+- Third framework working OR documented limitations
+- Comprehensive comparison data
+- Clear performance winner identified
+
+### 🔄 Phase 7: Advanced Monitoring & Load Testing
+**Goal**: Production-grade monitoring and realistic load testing
+
+**Steps**:
+1. **Enhanced metrics collection**
+   - Request-level latency tracking
+   - Token-level timing (prefill vs decode)
+   - Queue depth monitoring
+   - Error rate tracking
+
+2. **Realistic load testing**
+   - Mixed prompt lengths (0.5k, 2k, 8k tokens)
+   - Poisson arrival patterns
+   - Concurrency scaling tests
+   - Sustained load testing
+
+3. **Performance dashboards**
+   - Real-time monitoring visualization
+   - Historical performance tracking
+   - Alerting for degradation
+
+**Success Criteria**:
+- Production-quality monitoring
+- Realistic load testing scenarios
+- Performance visualization ready
+
+### 🔄 Phase 8: Auto-Tuning (Optional)
+**Goal**: Simple bandit algorithm for parameter optimization
+
+**Steps**:
+1. **Parameter space definition**
+   - Identify key tunable parameters
+   - Define optimization objectives (p95 latency)
+   - Set safety constraints (no OOM)
+
+2. **Simple bandit implementation**
+   - Multi-armed bandit for parameter selection
+   - Online learning from performance feedback
+   - Automatic parameter adjustment
+
+3. **Validation and documentation**
+   - Compare auto-tuned vs manual settings
+   - Document optimization process
+
+**Success Criteria**:
+- Auto-tuner improves performance
+- System remains stable
+- Tuning process documented
+
+## 📊 SUCCESS METRICS
+
+### Performance Metrics
+- **Latency**: p50/p95/p99 response times
+- **Throughput**: Tokens/second per GPU
+- **Memory**: Peak usage and fragmentation
+- **Reliability**: Error rates and uptime
+- **Scaling**: Performance across concurrency levels
+
+### Technical Metrics
+- **GPU Utilization**: Average and peak across all 4 GPUs
+- **Memory Efficiency**: Effective memory usage vs theoretical
+- **Cache Performance**: Hit rates for prefix/KV caching
+- **Speculative Acceptance**: Draft model acceptance rates
+- **Framework Comparison**: Head-to-head performance matrix
+
+### Business Metrics
+- **Cost Efficiency**: Tokens/$ per GPU-hour
+- **Operational Stability**: Mean time between failures
+- **Setup Complexity**: Time to deploy and configure
+- **Debugging Experience**: Error clarity and troubleshooting ease
+
+## 🛠️ TECHNICAL IMPLEMENTATION DETAILS
+
+### Configuration Management
+```yaml
+# configs/model.yaml
+model:
+  name: "mistralai/Mixtral-8x7B-Instruct-v0.1"
+  max_model_len: 8192
+  dtype: "float16"
+  quantization: null
+
+# configs/serving.yaml
+vllm:
+  tensor_parallel_size: 4
+  gpu_memory_utilization: 0.92
+  enable_prefix_caching: true
+  max_num_batched_tokens: 8192
+  max_num_seqs: 256
+
+# configs/speculative.yaml
+speculative:
+  draft_model: "meta-llama/Meta-Llama-3-8B-Instruct"
+  num_speculative_tokens: 5
+  use_speculative: true
+```
+
+### Monitoring Stack
+- **GPU Metrics**: NVML for memory, utilization, temperature
+- **Application Metrics**: Request latency, throughput, queue depth
+- **System Metrics**: CPU, memory, disk, network
+- **Error Tracking**: Exception logging and categorization
+
+### Load Testing Framework
+- **Arrival Patterns**: Poisson, uniform, burst
+- **Prompt Diversity**: Short, medium, long prompts
+- **Concurrency Scaling**: 1, 2, 4, 8, 16, 32 concurrent requests
+- **Duration Testing**: Short sprints vs sustained load
+
+## 📈 EXPECTED OUTCOMES
+
+### Performance Expectations
+- **Single GPU → 4 GPU**: 2-3x latency improvement
+- **Prefix Caching**: 20-40% improvement on repeated queries
+- **Speculative Decoding**: 15-30% latency reduction
+- **Framework Differences**: 10-50% performance variation expected
+
+### Portfolio Value
+- **Technical Depth**: Deep understanding of LLM serving
+- **Modern Tools**: vLLM, SGLang, modern Python ecosystem
+- **Production Skills**: Monitoring, load testing, optimization
+- **Comparative Analysis**: Systematic framework evaluation
+- **Documentation**: Blog post and reproducible repository
+
+## 🚨 RISK MITIGATION
+
+### Technical Risks
+- **OOM Errors**: Gradual memory testing, conservative settings
+- **NCCL Failures**: Network debugging, fallback configurations
+- **Model Loading**: Disk space management, connection handling
+- **Version Conflicts**: Constraints files, virtual environments
+
+### Resource Risks
+- **Disk Space**: Large models need 100GB+, monitor usage
+- **Network**: Model downloads can be slow, plan accordingly
+- **Time**: Some experiments may take hours, batch efficiently
+
+### Fallback Plans
+- **TensorRT-LLM fails**: Focus on vLLM vs SGLang comparison
+- **Speculative fails**: Skip and focus on caching optimizations
+- **Multi-GPU issues**: Fall back to single GPU analysis
+- **Loading failures**: Use smaller models for methodology validation
+
+## 🎓 LEARNING OBJECTIVES
+
+### Technical Skills
+- **LLM Serving**: Production deployment patterns
+- **GPU Computing**: Multi-GPU coordination, memory management
+- **Performance Engineering**: Profiling, optimization, monitoring
+- **Framework Comparison**: Systematic evaluation methodology
+
+### Career Skills
+- **Project Management**: Phase-by-phase execution
+- **Documentation**: Technical writing, results presentation
+- **Problem Solving**: Debugging complex distributed systems
+- **Tool Mastery**: Modern Python ecosystem, ML infrastructure
+
+## 📚 DELIVERABLES
+
+### Code Repository
+- Complete, runnable codebase
+- Clear documentation and setup instructions
+- Reproducible benchmarks
+- Configuration examples
+
+### Analysis Documentation
+- Performance comparison report
+- Optimization recommendations
+- Troubleshooting guide
+- Best practices summary
+
+### Blog Post
+- Technical deep-dive article
+- Performance graphs and analysis
+- Framework recommendations
+- Career-relevant insights
+
+This plan provides a comprehensive roadmap for building expertise in LLM inference while creating portfolio-quality work that demonstrates production ML engineering skills.
