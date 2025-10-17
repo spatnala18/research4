@@ -1,0 +1,41 @@
+# Inference Configuration
+# Production-grade config for vLLM inference with monitoring
+
+# Model configuration
+model:
+  name: "microsoft/DialoGPT-small"  # Start with small model for testing
+  gpu_memory_utilization: 0.3  # Fraction of GPU memory to use (0.0-1.0)
+  tensor_parallel_size: 1  # Number of GPUs (1 for single GPU)
+  trust_remote_code: true
+  dtype: "auto"  # auto, float16, bfloat16, float32
+  enforce_eager: false  # Set true to disable CUDA graphs (debugging)
+  max_model_len: null  # null = model default, or specify max sequence length
+  warmup: true  # Run warmup inference after loading
+
+# Sampling parameters
+sampling:
+  temperature: 0.7  # 0.0 = greedy, higher = more random
+  max_tokens: 50  # Maximum tokens to generate per request
+  top_p: 0.9  # Nucleus sampling threshold
+  top_k: -1  # Top-k sampling (-1 = disabled)
+
+# Prompts configuration
+prompts:
+  # Option 1: Load from file
+  file: "data/prompts/test_prompts.txt"
+  
+  # Option 2: Inline prompts (used if file doesn't exist)
+  inline:
+    - "Hello! How are you today?"
+    - "What is 2+2?"
+    - "Tell me a short joke."
+    - "Explain machine learning in one sentence."
+
+# GPU monitoring configuration
+monitoring:
+  gpu:
+    gpu_ids: null  # null = all GPUs, or [0, 1, 2] for specific GPUs
+    monitor_interval: 0.5  # Seconds between monitoring samples
+
+# Output configuration
+output_dir: "experiments/runs"  # Base directory for run outputs

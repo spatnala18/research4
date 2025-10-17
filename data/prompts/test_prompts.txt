@@ -1,0 +1,8 @@
+Hello! How are you today?
+What is 2+2?
+Tell me a short joke.
+Explain machine learning in one sentence.
+What is the capital of France?
+Write a haiku about computers.
+What are the three laws of robotics?
+How does a neural network learn?

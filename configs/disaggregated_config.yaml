@@ -1,0 +1,35 @@
+# Disaggregated Prefill/Decode Configuration
+
+model:
+  name: "microsoft/DialoGPT-small"  # Small model for testing
+  max_model_len: 1024
+
+prefill:
+  gpu_id: 0
+  gpu_memory_utilization: 0.9
+
+decode:
+  gpu_ids: [1, 2, 3]
+  gpu_memory_utilization: 0.95
+
+router:
+  type: "load_aware"  # Options: input_length, load_aware, oracle, round_robin
+
+# Test workload settings
+workload:
+  num_requests: 10
+  arrival_rate: 1.0  # requests per second (Poisson)
+  
+sampling:
+  temperature: 0.7
+  top_p: 0.9
+  max_tokens: 50
+
+# Logging
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR
+  
+# Output
+output:
+  save_results: true
+  results_dir: "experiments/disaggregated/runs"
