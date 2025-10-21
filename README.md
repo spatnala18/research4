@@ -189,12 +189,3 @@ After proving stragglers exist, implement shadow decode rescue:
 2. KV checkpoint extraction (`src/checkpoint/kv_manager.py`)
 3. Shadow decode launcher (`src/checkpoint/shadow_launcher.py`)
 4. Ablation studies (`experiments/ablation.py`)
-
-## Authors
-
-- Sanjay (sanjay-dev branch)
-- Course: SysML (Fall 2025)
-
-## License
-
-Academic/Research Use Only
