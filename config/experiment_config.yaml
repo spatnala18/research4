@@ -1,0 +1,70 @@
+"""
+Experiment configuration for workload generation and analysis.
+
+Controls:
+- Workload characteristics (prompt/output lengths, arrival pattern)
+- Detection thresholds (for straggler analysis)
+- Metrics to track
+"""
+
+# Workload generation parameters
+workload:
+  num_requests: 100  # Start with 100, increase to 200 for final runs
+  straggler_ratio: 0.15  # 15% of requests are straggler triggers
+  seed: 42  # Random seed for reproducibility
+  
+  # Prompt length ranges (in tokens)
+  prompt_lengths:
+    normal_min: 50
+    normal_max: 800
+    trigger_min: 2000  # Long context to stress batch
+    trigger_max: 6000
+  
+  # Output length ranges (in tokens)
+  output_lengths:
+    normal_min: 100
+    normal_max: 250
+    trigger_min: 350  # Longer generation for triggers
+    trigger_max: 500
+  
+  # Arrival pattern
+  arrival:
+    mean_qps: 2.0  # Baseline: 2 requests per second
+    burst_windows: [25, 50]  # Burst at t=25s and t=50s
+    burst_count: 12  # 12 requests per burst
+    burst_spacing_ms: 80  # 80ms apart = 12.5 req/sec during burst
+
+# Straggler detection parameters (for analysis phase)
+detection:
+  warmup_tokens: 5  # Ignore first N tokens (TTFT variance)
+  threshold_multiplier: 2.0  # ITL > 2.0x rolling median = straggler
+  consecutive_tokens: 3  # Must sustain for 3 tokens to flag
+  rolling_window_size: 10  # Window for median calculation
+
+# Metrics to collect and compute
+metrics:
+  # Per-request metrics
+  track_per_request:
+    - "ttft"  # Time to first token
+    - "e2e_latency"  # End-to-end latency
+    - "num_tokens"  # Output length
+    - "itl_mean"  # Mean inter-token latency
+    - "itl_p50"  # Median ITL
+    - "itl_p95"  # 95th percentile ITL
+    - "itl_p99"  # 99th percentile ITL
+  
+  # Global metrics (across all requests)
+  track_global:
+    - "itl_p50"
+    - "itl_p95"
+    - "itl_p99"
+    - "e2e_p50"
+    - "e2e_p95"
+    - "e2e_p99"
+    - "straggler_detection_rate"
+
+# Output paths (relative to project root)
+paths:
+  workloads: "data/workloads"
+  runs: "data/runs"
+  analysis: "data/analysis"

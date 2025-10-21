@@ -1,0 +1,75 @@
+"""
+vLLM instance configurations for disaggregated inference.
+
+This file defines the settings for:
+- 1 Prefill instance (GPU 0)
+- 2 Decode instances (GPU 1 primary, GPU 2 shadow)
+- Load injector (co-located on GPU 1)
+
+To use: Load with yaml.safe_load() or via src/common/utils.py
+"""
+
+# Shared model configuration
+model:
+  name: "meta-llama/Meta-Llama-3.1-8B-Instruct"
+  dtype: "bfloat16"
+  max_model_len: 4096  # Start with 4096, can increase to 8192 later
+  trust_remote_code: false
+
+# KV Transfer connector settings (P2pNcclConnector for NVLink)
+kv_transfer:
+  connector: "P2pNcclConnector"
+  parallel_size: 3  # 1 prefill + 2 decode
+  buffer_size: 5000000000  # 5GB in bytes
+
+# Prefill instance (GPU 0)
+prefill:
+  gpu_id: 0
+  port: 8100
+  gpu_memory_utilization: 0.60
+  max_num_seqs: 128
+  kv_role: "kv_producer"
+  kv_rank: 0
+  disable_log_stats: false
+  
+# Primary decode instance (GPU 1) - will have injector co-located
+primary_decode:
+  gpu_id: 1
+  port: 8200
+  gpu_memory_utilization: 0.65  # Higher to handle batch + injector
+  max_num_seqs: 96
+  kv_role: "kv_consumer"
+  kv_rank: 1
+  disable_log_stats: false
+
+# Shadow decode instance (GPU 2) - kept clean for future rescue experiments
+shadow_decode:
+  gpu_id: 2
+  port: 8300
+  gpu_memory_utilization: 0.60
+  max_num_seqs: 48  # Smaller batch = cleaner performance
+  kv_role: "kv_consumer"
+  kv_rank: 2
+  disable_log_stats: false
+
+# Load injector configuration (runs on GPU 1 with primary)
+injector:
+  model: "facebook/opt-125m"
+  gpu_id: 1  # Same as primary_decode
+  port: 9999
+  
+  # Intensity presets
+  presets:
+    medium:
+      gpu_memory_utilization: 0.30
+      max_num_seqs: 128
+      qps: 10
+      prompt_tokens: 100
+      max_tokens: 20
+    
+    heavy:
+      gpu_memory_utilization: 0.35
+      max_num_seqs: 256
+      qps: 20
+      prompt_tokens: 150
+      max_tokens: 30

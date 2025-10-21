@@ -1,0 +1,27 @@
+# Core inference dependencies
+vllm>=0.6.0              # LLM serving with disaggregated prefill support
+torch>=2.1.0             # PyTorch with CUDA 12.1+ for H100
+transformers>=4.40.0     # Model loading and tokenization
+
+# API client
+openai>=1.0.0            # OpenAI-compatible API client for vLLM
+
+# Configuration
+pyyaml>=6.0              # YAML config parsing
+
+# Data processing
+numpy>=1.24.0            # Numerical operations
+pandas>=2.0.0            # Data analysis and metrics aggregation
+
+# Visualization
+matplotlib>=3.7.0        # Plotting
+seaborn>=0.12.0          # Statistical visualizations
+
+# Utilities
+requests>=2.31.0         # HTTP requests for health checks
+psutil>=5.9.0            # Process management (for launcher)
+tqdm>=4.65.0             # Progress bars
+
+# Development (optional)
+pytest>=7.4.0            # Unit testing
+black>=23.0.0            # Code formatting
