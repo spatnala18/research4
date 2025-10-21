@@ -20,6 +20,7 @@ sys.path.insert(0, str(project_root))
 from openai import AsyncOpenAI
 from src.common.types import Request, TokenEvent
 from src.common.utils import setup_logging
+from src.orchestrator.disagg_router import DisaggregatedRouter
 
 logger = setup_logging(__name__)
 
@@ -38,11 +39,21 @@ class OrchestratorClient:
         Args:
             prefill_url: URL for prefill instance
             decode_url: URL for decode instance (primary)
-            use_disaggregated: If True, send to prefill then decode. If False, direct to decode.
+            use_disaggregated: If True, use DisaggregatedRouter for prefill->decode flow.
+                              If False, send directly to decode endpoint.
         """
-        self.prefill_client = AsyncOpenAI(base_url=prefill_url, api_key="EMPTY")
-        self.decode_client = AsyncOpenAI(base_url=decode_url, api_key="EMPTY")
+        self.prefill_url = prefill_url
+        self.decode_url = decode_url
         self.use_disaggregated = use_disaggregated
+        
+        # Create router for disaggregated mode
+        if use_disaggregated:
+            self.router = DisaggregatedRouter(prefill_url, decode_url)
+            logger.info("Using DisaggregatedRouter for prefill->decode coordination")
+        else:
+            # Direct decode client for non-disaggregated mode
+            self.decode_client = AsyncOpenAI(base_url=decode_url, api_key="EMPTY")
+            logger.info("Using direct decode endpoint (non-disaggregated)")
         
         self.token_events: List[TokenEvent] = []
         self.start_time: Optional[float] = None
@@ -112,16 +123,24 @@ class OrchestratorClient:
         token_index = 0
         
         try:
-            # For disaggregated mode, we send directly to decode
-            # (prefill happens automatically via KV transfer)
-            # For simplicity in this phase, we just use decode directly
-            stream = await self.decode_client.completions.create(
-                model="meta-llama/Meta-Llama-3.1-8B-Instruct",
-                prompt=request.prompt,
-                max_tokens=request.max_tokens,
-                stream=True,
-                extra_body={"request_id": request.request_id}
-            )
+            if self.use_disaggregated:
+                # Use router for disaggregated prefill->decode flow
+                # Router handles request_id decoration and coordination
+                stream = self.router.complete(
+                    prompt=request.prompt,
+                    max_tokens=request.max_tokens,
+                    model="meta-llama/Meta-Llama-3.1-8B-Instruct",
+                    request_id=request.request_id,  # Base ID, will be decorated
+                )
+            else:
+                # Direct to decode endpoint (non-disaggregated mode)
+                stream = await self.decode_client.completions.create(
+                    model="meta-llama/Meta-Llama-3.1-8B-Instruct",
+                    prompt=request.prompt,
+                    max_tokens=request.max_tokens,
+                    stream=True,
+                    extra_body={"request_id": request.request_id}
+                )
             
             async for chunk in stream:
                 if chunk.choices and chunk.choices[0].text:

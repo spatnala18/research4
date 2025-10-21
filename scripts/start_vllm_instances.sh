@@ -29,6 +29,23 @@ KV_CONNECTOR="P2pNcclConnector"
 KV_PARALLEL_SIZE=3
 KV_BUFFER_SIZE=5000000000
 
+# Ensure no leftover listener still owns a required port
+check_port_free() {
+    local port=$1
+    if output=$(lsof -i TCP:"${port}" -sTCP:LISTEN -nP 2>/dev/null); then
+        echo -e "${RED}Port ${port} is already in use. Kill the listed process before retrying.${NC}"
+        echo "${output}"
+        exit 1
+    fi
+}
+
+check_port_free 8100
+check_port_free 8200
+check_port_free 8300
+check_port_free 14579
+check_port_free 14580
+check_port_free 14581
+
 # Function to wait for vLLM instance to be ready
 wait_for_ready() {
     local port=$1
@@ -65,44 +82,48 @@ fi
 mkdir -p logs/vllm
 
 echo -e "${GREEN}Starting Prefill instance (GPU 0, port 8100)...${NC}"
-CUDA_VISIBLE_DEVICES=0 vllm serve "$MODEL" \
+CUDA_VISIBLE_DEVICES=0 HF_TOKEN=$HF_TOKEN vllm serve "$MODEL" \
     --port 8100 \
     --max-model-len "$MAX_MODEL_LEN" \
     --dtype "$DTYPE" \
     --gpu-memory-utilization 0.60 \
     --max-num-seqs 128 \
-    --kv-transfer-config "{\"kv_connector\":\"$KV_CONNECTOR\",\"kv_role\":\"kv_producer\",\"kv_rank\":0,\"kv_parallel_size\":$KV_PARALLEL_SIZE,\"kv_buffer_size\":$KV_BUFFER_SIZE}" \
+    --enforce-eager \
+    --kv-transfer-config "{\"kv_connector\":\"$KV_CONNECTOR\",\"kv_role\":\"kv_producer\",\"kv_rank\":0,\"kv_parallel_size\":$KV_PARALLEL_SIZE,\"kv_buffer_size\":$KV_BUFFER_SIZE,\"kv_port\":14579,\"kv_connector_extra_config\":{\"http_port\":8150}}" \
     > logs/vllm/prefill.log 2>&1 &
 
 PREFILL_PID=$!
 echo "  PID: $PREFILL_PID"
 
-# Wait a bit before starting next instance
-sleep 5
+# Give prefill a head start to initialize P2P coordinator
+sleep 10
 
 echo -e "${GREEN}Starting Primary Decode instance (GPU 1, port 8200)...${NC}"
-CUDA_VISIBLE_DEVICES=1 vllm serve "$MODEL" \
+CUDA_VISIBLE_DEVICES=1 HF_TOKEN=$HF_TOKEN vllm serve "$MODEL" \
     --port 8200 \
     --max-model-len "$MAX_MODEL_LEN" \
     --dtype "$DTYPE" \
     --gpu-memory-utilization 0.65 \
     --max-num-seqs 96 \
-    --kv-transfer-config "{\"kv_connector\":\"$KV_CONNECTOR\",\"kv_role\":\"kv_consumer\",\"kv_rank\":1,\"kv_parallel_size\":$KV_PARALLEL_SIZE,\"kv_buffer_size\":$KV_BUFFER_SIZE}" \
+    --enforce-eager \
+    --kv-transfer-config "{\"kv_connector\":\"$KV_CONNECTOR\",\"kv_role\":\"kv_consumer\",\"kv_rank\":1,\"kv_parallel_size\":$KV_PARALLEL_SIZE,\"kv_buffer_size\":$KV_BUFFER_SIZE,\"kv_port\":14580,\"kv_connector_extra_config\":{\"http_port\":8250}}" \
     > logs/vllm/primary_decode.log 2>&1 &
 
 PRIMARY_PID=$!
 echo "  PID: $PRIMARY_PID"
 
+# Give primary decode a short head start before shadow
 sleep 5
 
 echo -e "${GREEN}Starting Shadow Decode instance (GPU 2, port 8300)...${NC}"
-CUDA_VISIBLE_DEVICES=2 vllm serve "$MODEL" \
+CUDA_VISIBLE_DEVICES=2 HF_TOKEN=$HF_TOKEN vllm serve "$MODEL" \
     --port 8300 \
     --max-model-len "$MAX_MODEL_LEN" \
     --dtype "$DTYPE" \
     --gpu-memory-utilization 0.60 \
     --max-num-seqs 48 \
-    --kv-transfer-config "{\"kv_connector\":\"$KV_CONNECTOR\",\"kv_role\":\"kv_consumer\",\"kv_rank\":2,\"kv_parallel_size\":$KV_PARALLEL_SIZE,\"kv_buffer_size\":$KV_BUFFER_SIZE}" \
+    --enforce-eager \
+    --kv-transfer-config "{\"kv_connector\":\"$KV_CONNECTOR\",\"kv_role\":\"kv_consumer\",\"kv_rank\":2,\"kv_parallel_size\":$KV_PARALLEL_SIZE,\"kv_buffer_size\":$KV_BUFFER_SIZE,\"kv_port\":14581,\"kv_connector_extra_config\":{\"http_port\":8350}}" \
     > logs/vllm/shadow_decode.log 2>&1 &
 
 SHADOW_PID=$!

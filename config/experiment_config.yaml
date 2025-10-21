@@ -1,11 +1,9 @@
-"""
-Experiment configuration for workload generation and analysis.
-
-Controls:
-- Workload characteristics (prompt/output lengths, arrival pattern)
-- Detection thresholds (for straggler analysis)
-- Metrics to track
-"""
+# Experiment configuration for workload generation and analysis.
+#
+# Controls:
+# - Workload characteristics (prompt/output lengths, arrival pattern)
+# - Detection thresholds (for straggler analysis)
+# - Metrics to track
 
 # Workload generation parameters
 workload:

@@ -1,17 +1,15 @@
-"""
-vLLM instance configurations for disaggregated inference.
-
-This file defines the settings for:
-- 1 Prefill instance (GPU 0)
-- 2 Decode instances (GPU 1 primary, GPU 2 shadow)
-- Load injector (co-located on GPU 1)
-
-To use: Load with yaml.safe_load() or via src/common/utils.py
-"""
+# vLLM instance configurations for disaggregated inference.
+#
+# This file defines the settings for:
+# - 1 Prefill instance (GPU 0)
+# - 2 Decode instances (GPU 1 primary, GPU 2 shadow)
+# - Load injector (co-located on GPU 1)
+#
+# To use: Load with yaml.safe_load() or via src/common/utils.py
 
 # Shared model configuration
 model:
-  name: "meta-llama/Meta-Llama-3.1-8B-Instruct"
+  name: "meta-llama/Llama-2-7b-chat-hf"
   dtype: "bfloat16"
   max_model_len: 4096  # Start with 4096, can increase to 8192 later
   trust_remote_code: false
