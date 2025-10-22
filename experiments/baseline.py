@@ -35,22 +35,24 @@ from src.orchestrator.metrics import MetricsCollector
 logger = setup_logging(__name__)
 
 
-async def run_baseline_experiment(workload_path: str, output_dir: str):
+async def run_baseline_experiment(workload_path: str, output_dir: str, endpoint: str):
     """Run baseline experiment without load injection.
     
     Args:
         workload_path: Path to workload JSON file
         output_dir: Directory to save results
+        endpoint: vLLM endpoint URL to send requests to
     """
     # Load workload
     logger.info(f"Loading workload from {workload_path}")
     requests = WorkloadGenerator.load_workload(workload_path)
     logger.info(f"Loaded {len(requests)} requests")
     
-    # Create orchestrator client
+    # Create orchestrator client (aggregated mode)
+    logger.info(f"Using endpoint: {endpoint}")
     client = OrchestratorClient(
-        prefill_url="http://localhost:8100/v1",
-        decode_url="http://localhost:8200/v1"
+        decode_url=endpoint,
+        use_disaggregated=False  # Aggregated inference mode
     )
     
     # Run workload
@@ -110,6 +112,11 @@ def main():
         help='Path to workload JSON file'
     )
     parser.add_argument(
+        '--endpoint',
+        default='http://localhost:8100/v1',
+        help='vLLM endpoint URL (default: http://localhost:8100/v1 - clean GPU 0)'
+    )
+    parser.add_argument(
         '--output-dir',
         help='Output directory (default: data/runs/baseline_<timestamp>)'
     )
@@ -124,7 +131,7 @@ def main():
         output_dir = str(project_root / "data" / "runs" / f"baseline_{timestamp}")
     
     # Run experiment
-    asyncio.run(run_baseline_experiment(args.workload, output_dir))
+    asyncio.run(run_baseline_experiment(args.workload, output_dir, args.endpoint))
 
 
 if __name__ == '__main__':

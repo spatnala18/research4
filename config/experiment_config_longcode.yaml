@@ -1,0 +1,62 @@
+# Long-code generation experiment configuration
+# Tests hypothesis: long generations amplify straggler effects
+
+# Workload generation parameters
+workload:
+  num_requests: 50  # Fewer requests but longer generations
+  straggler_ratio: 0.20  # 20% long context triggers
+  seed: 43  # Different seed from baseline
+  
+  # Prompt length ranges (in tokens) - code bootstrap scenarios
+  prompt_lengths:
+    normal_min: 100
+    normal_max: 1200
+    trigger_min: 2500  # Very long context (large codebase)
+    trigger_max: 6000
+  
+  # Output length ranges (in tokens) - long code generation
+  output_lengths:
+    normal_min: 400    # Longer than baseline (was 100-250)
+    normal_max: 1000   # Much longer outputs
+    trigger_min: 1200  # Very long generations (full modules)
+    trigger_max: 2500
+  
+  # Arrival pattern
+  arrival:
+    mean_qps: 1.5  # Slower rate to handle long generations
+    burst_windows: [20, 40]
+    burst_count: 8
+    burst_spacing_ms: 120  # 120ms apart
+
+# Detection parameters (same as baseline)
+detection:
+  warmup_tokens: 5
+  threshold_multiplier: 2.0
+  consecutive_tokens: 3
+  rolling_window_size: 10
+
+# Metrics to collect
+metrics:
+  track_per_request:
+    - "ttft"
+    - "e2e_latency"
+    - "num_tokens"
+    - "itl_mean"
+    - "itl_p50"
+    - "itl_p95"
+    - "itl_p99"
+  
+  track_global:
+    - "itl_p50"
+    - "itl_p95"
+    - "itl_p99"
+    - "e2e_p50"
+    - "e2e_p95"
+    - "e2e_p99"
+    - "straggler_detection_rate"
+
+# Output paths
+paths:
+  workloads: "data/workloads"
+  runs: "data/runs"
+  analysis: "data/analysis"

@@ -41,6 +41,7 @@ logger = setup_logging(__name__)
 async def run_injected_experiment(
     workload_path: str,
     output_dir: str,
+    endpoint: str,
     injector_preset: str = "medium"
 ):
     """Run experiment with load injection.
@@ -48,6 +49,7 @@ async def run_injected_experiment(
     Args:
         workload_path: Path to workload JSON file
         output_dir: Directory to save results
+        endpoint: vLLM endpoint URL to send requests to
         injector_preset: Injector intensity ("medium" or "heavy")
     """
     # Load workload
@@ -68,10 +70,11 @@ async def run_injected_experiment(
         logger.info("Warming up injector (10s)...")
         await asyncio.sleep(10)
         
-        # Create orchestrator client
+        # Create orchestrator client (aggregated mode)
+        logger.info(f"Using endpoint: {endpoint}")
         client = OrchestratorClient(
-            prefill_url="http://localhost:8100/v1",
-            decode_url="http://localhost:8200/v1"
+            decode_url=endpoint,
+            use_disaggregated=False  # Aggregated inference mode
         )
         
         # Run workload
@@ -144,6 +147,11 @@ def main():
         help='Path to workload JSON file'
     )
     parser.add_argument(
+        '--endpoint',
+        default='http://localhost:8200/v1',
+        help='vLLM endpoint URL (default: http://localhost:8200/v1 - primary GPU 1)'
+    )
+    parser.add_argument(
         '--preset',
         choices=['medium', 'heavy'],
         default='medium',
@@ -164,7 +172,7 @@ def main():
         output_dir = str(project_root / "data" / "runs" / f"injected_{args.preset}_{timestamp}")
     
     # Run experiment
-    asyncio.run(run_injected_experiment(args.workload, output_dir, args.preset))
+    asyncio.run(run_injected_experiment(args.workload, output_dir, args.endpoint, args.preset))
 
 
 if __name__ == '__main__':

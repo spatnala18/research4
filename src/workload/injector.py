@@ -52,19 +52,19 @@ class LoadInjector:
         presets = {
             "medium": {
                 "model": "facebook/opt-125m",
-                "gpu_memory_utilization": 0.30,
-                "max_num_seqs": 128,
-                "qps": 10,
-                "prompt_tokens": 100,
-                "max_tokens": 20
+                "gpu_memory_utilization": 0.25,
+                "max_num_seqs": 64,
+                "qps": 8,
+                "prompt_tokens": 50,
+                "max_tokens": 15
             },
             "heavy": {
                 "model": "facebook/opt-125m",
-                "gpu_memory_utilization": 0.35,
-                "max_num_seqs": 256,
-                "qps": 20,
-                "prompt_tokens": 150,
-                "max_tokens": 30
+                "gpu_memory_utilization": 0.30,
+                "max_num_seqs": 128,
+                "qps": 15,
+                "prompt_tokens": 100,
+                "max_tokens": 25
             }
         }
         
@@ -79,18 +79,24 @@ class LoadInjector:
         log_file = Path(log_dir) / "injector.log"
         
         # Build vLLM command
+        import os
         cmd = [
-            "vllm", "serve", config["model"],
+            sys.executable, "-m", "vllm.entrypoints.openai.api_server",
+            "--model", config["model"],
             "--port", str(self.port),
             "--gpu-memory-utilization", str(config["gpu_memory_utilization"]),
             "--max-num-seqs", str(config["max_num_seqs"]),
-            "--disable-log-stats"  # Reduce noise
+            "--disable-log-stats",  # Reduce noise
+            "--enforce-eager",  # Faster startup, no cudagraph
+            "--max-model-len", "512",  # Small context for injector
         ]
         
-        # Set CUDA_VISIBLE_DEVICES to target GPU
-        env = {"CUDA_VISIBLE_DEVICES": str(self.gpu_id)}
+        # Set CUDA_VISIBLE_DEVICES to target GPU and copy current environment
+        env = os.environ.copy()
+        env["CUDA_VISIBLE_DEVICES"] = str(self.gpu_id)
         
         logger.info(f"Starting injector ({preset} preset) on GPU {self.gpu_id}, port {self.port}")
+        logger.info(f"Command: {' '.join(cmd)}")
         
         # Start vLLM instance
         with open(log_file, 'w') as f:
@@ -98,7 +104,8 @@ class LoadInjector:
                 cmd,
                 env=env,
                 stdout=f,
-                stderr=subprocess.STDOUT
+                stderr=subprocess.STDOUT,
+                cwd=str(Path(__file__).parent.parent.parent)  # Run from project root
             )
         
         # Wait for ready
@@ -109,29 +116,39 @@ class LoadInjector:
         self.is_running = True
         logger.info(f"✓ Injector started (PID: {self.vllm_process.pid})")
     
-    def _wait_for_ready(self, timeout: int = 180) -> bool:
+    def _wait_for_ready(self, timeout: int = 240) -> bool:
         """Wait for injector to be ready.
         
         Args:
-            timeout: Maximum wait time in seconds
+            timeout: Maximum wait time in seconds (default 4 minutes for model loading)
         
         Returns:
             True if ready, False if timeout
         """
         url = f"http://localhost:{self.port}/health"
         elapsed = 0
+        last_log = 0
+        
+        logger.info(f"Waiting for injector to be ready at {url}...")
         
         while elapsed < timeout:
             try:
                 response = requests.get(url, timeout=2)
                 if response.status_code == 200:
+                    logger.info(f"✓ Injector ready after {elapsed}s")
                     return True
             except requests.RequestException:
                 pass
             
-            time.sleep(2)
-            elapsed += 2
+            # Log progress every 15 seconds
+            if elapsed - last_log >= 15:
+                logger.info(f"Still waiting... ({elapsed}/{timeout}s)")
+                last_log = elapsed
+            
+            time.sleep(3)
+            elapsed += 3
         
+        logger.error(f"Injector failed to start after {timeout}s")
         return False
     
     async def start_traffic(self, duration: Optional[int] = None):
