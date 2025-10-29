@@ -1,0 +1,13 @@
+# vLLM Disaggregated Prefill-Decode Requirements
+
+# Core vLLM package (includes torch, transformers, etc.)
+vllm>=0.6.0
+
+# OpenAI client for testing the API
+openai>=1.0.0
+
+# Ray for distributed execution backend
+ray>=2.9.0
+
+# Optional: For better performance monitoring
+# nvidia-ml-py3>=7.352.0
