@@ -9,8 +9,11 @@ All 3 vLLM instances are running and tested successfully!
 | GPU | Port | Role | Max Model Len | Status |
 |-----|------|------|---------------|--------|
 | 0 | 8000 | Prefill | 2048 | ✓ Running |
-| 1 | 8001 | Decode-A (short) | 512 | ✓ Running |
+| 1 | 8001 | Decode-A (short) | 2048 | ✓ Running |
 | 2 | 8002 | Decode-B (long) | 2048 | ✓ Running |
+
+**Note:** All GPUs have same `max_model_len=2048` to allow migration without truncation.
+Contention is created via request-level `max_tokens` (200 vs 2000).
 
 ## Test Results
 
@@ -68,7 +71,7 @@ CUDA_VISIBLE_DEVICES=0 nohup vllm serve facebook/opt-125m \
 
 # GPU 1 (Decode-A - short)
 CUDA_VISIBLE_DEVICES=1 nohup vllm serve facebook/opt-125m \
-  --host 127.0.0.1 --port 8001 --max-model-len 512 \
+  --host 127.0.0.1 --port 8001 --max-model-len 2048 \
   --gpu-memory-utilization 0.8 > logs/decode_a.log 2>&1 &
 
 # GPU 2 (Decode-B - long)

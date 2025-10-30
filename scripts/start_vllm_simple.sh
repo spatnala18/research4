@@ -46,12 +46,13 @@ echo "Starting Decode-A instance on GPU 1 (port 8001) - max_tokens=200..."
 CUDA_VISIBLE_DEVICES=1 vllm serve $MODEL \
     --host $HOST \
     --port 8001 \
-    --max-model-len 512 \
+    --max-model-len 2048 \
     --gpu-memory-utilization 0.8 \
     --disable-log-requests \
     > logs/decode_a.log 2>&1 &
 DECODE_A_PID=$!
 echo "Decode-A PID: $DECODE_A_PID"
+echo "NOTE: max_model_len=2048 (same as GPU 2) to allow migration without truncation"
 
 # Wait for decode-a to start
 echo "Waiting for decode-a instance to be ready..."

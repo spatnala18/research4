@@ -101,6 +101,22 @@ else:  # assigned_to_gpu_2
     max_tokens = 2000     # Long output tier (10× longer)
 ```
 
+**Critical Implementation Detail:**
+Both GPUs must have **same `max_model_len`** (e.g., 2048) to allow migration without truncation:
+```bash
+# GPU 1: Can handle up to 2048 tokens (but requests only use 200)
+vllm serve model --max-model-len 2048
+
+# GPU 2: Can handle up to 2048 tokens (requests use up to 2000)
+vllm serve model --max-model-len 2048
+```
+
+**Why This Matters:**
+- Contention is created via **request-level** `max_tokens`, not GPU-level limits
+- When migrating from GPU 2 → GPU 1, the request continues without truncation
+- If GPU 1 had `max_model_len=512`, migrated requests would be truncated immediately
+- See `MIGRATION_TRUNCATION_ISSUE.md` for detailed analysis
+
 **Justification:**
 - ✅ **Deterministic stragglers**: GPU 2 is guaranteed to be slower (10× more decode work)
 - ✅ **Simplicity**: No complex workload distributions (Zipf, bimodal) needed

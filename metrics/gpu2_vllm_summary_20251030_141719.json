@@ -1,0 +1,17 @@
+{
+  "timestamp": "20251030_141719",
+  "baseline": {
+    "mean_tpot_ms": 0.9071429570515951,
+    "std_tpot_ms": 4.0928727578835735,
+    "mean_tps": 6986.220729672327
+  },
+  "contended": {
+    "mean_tpot_ms": 0.1530170440673828,
+    "std_tpot_ms": 0.05954289098341764,
+    "mean_tps": 7137.236733594441
+  },
+  "impact": {
+    "slowdown_factor": 0.16868018748083577,
+    "throughput_reduction_pct": -2.1616265755919795
+  }
+}

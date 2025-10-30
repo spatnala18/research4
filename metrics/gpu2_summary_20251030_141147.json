@@ -1,0 +1,19 @@
+{
+  "timestamp": "20251030_141147",
+  "baseline": {
+    "mean_time_sec": 0.006677100000000001,
+    "std_time_sec": 0.01709650170912166,
+    "mean_bandwidth_gbps": 64.775,
+    "std_bandwidth_gbps": 14.334157980153558
+  },
+  "contended": {
+    "mean_time_sec": 0.006844850000000002,
+    "std_time_sec": 0.017187406311817383,
+    "mean_bandwidth_gbps": 61.49750000000002,
+    "std_bandwidth_gbps": 13.58554374141867
+  },
+  "comparison": {
+    "slowdown_factor": 1.0251231822198261,
+    "bandwidth_reduction_pct": 5.059822462369723
+  }
+}
