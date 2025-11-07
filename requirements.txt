@@ -1,0 +1,7 @@
+vllm>=0.9.2
+pandas
+datasets
+quart
+aiohttp
+msgpack-python
+pyzmq
