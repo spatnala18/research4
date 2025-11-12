@@ -1,0 +1,5867 @@
+{
+  "initial_batch": [
+    {
+      "request_id": "small_1",
+      "prompt": "Provide a concise overview of distributed systems.",
+      "max_new_tokens": 69,
+      "min_new_tokens": 34,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.0084763
+    },
+    {
+      "request_id": "small_2",
+      "prompt": "Describe in a few sentences machine learning.",
+      "max_new_tokens": 113,
+      "min_new_tokens": 56,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.008486
+    },
+    {
+      "request_id": "small_3",
+      "prompt": "Write a short summary about distributed systems.",
+      "max_new_tokens": 112,
+      "min_new_tokens": 56,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.0084906
+    },
+    {
+      "request_id": "small_4",
+      "prompt": "Write a short summary about artificial intelligence.",
+      "max_new_tokens": 103,
+      "min_new_tokens": 51,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.008493
+    },
+    {
+      "request_id": "small_5",
+      "prompt": "Give a brief explanation of renewable energy.",
+      "max_new_tokens": 83,
+      "min_new_tokens": 41,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.0084953
+    },
+    {
+      "request_id": "small_6",
+      "prompt": "Summarize the key points about distributed systems.",
+      "max_new_tokens": 102,
+      "min_new_tokens": 51,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.0084977
+    },
+    {
+      "request_id": "small_7",
+      "prompt": "Explain the concept of climate change.",
+      "max_new_tokens": 126,
+      "min_new_tokens": 63,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.0084996
+    },
+    {
+      "request_id": "small_8",
+      "prompt": "Write a short summary about artificial intelligence.",
+      "max_new_tokens": 93,
+      "min_new_tokens": 46,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.0085015
+    },
+    {
+      "request_id": "small_9",
+      "prompt": "Provide a concise overview of neural networks.",
+      "max_new_tokens": 125,
+      "min_new_tokens": 62,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.0085034
+    },
+    {
+      "request_id": "small_10",
+      "prompt": "Explain the concept of space exploration.",
+      "max_new_tokens": 125,
+      "min_new_tokens": 62,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.0085053
+    },
+    {
+      "request_id": "small_11",
+      "prompt": "Describe in a few sentences quantum computing.",
+      "max_new_tokens": 95,
+      "min_new_tokens": 47,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.0085073
+    },
+    {
+      "request_id": "small_12",
+      "prompt": "Give a brief explanation of distributed systems.",
+      "max_new_tokens": 71,
+      "min_new_tokens": 35,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.0085092
+    },
+    {
+      "request_id": "small_13",
+      "prompt": "Provide a concise overview of artificial intelligence.",
+      "max_new_tokens": 90,
+      "min_new_tokens": 45,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.0085108
+    },
+    {
+      "request_id": "small_14",
+      "prompt": "Describe in a few sentences machine learning.",
+      "max_new_tokens": 117,
+      "min_new_tokens": 58,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.0085125
+    },
+    {
+      "request_id": "small_15",
+      "prompt": "Describe in a few sentences distributed systems.",
+      "max_new_tokens": 95,
+      "min_new_tokens": 47,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.0085144
+    },
+    {
+      "request_id": "small_16",
+      "prompt": "Summarize the key points about renewable energy.",
+      "max_new_tokens": 73,
+      "min_new_tokens": 36,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.0085163
+    },
+    {
+      "request_id": "small_17",
+      "prompt": "Provide a concise overview of space exploration.",
+      "max_new_tokens": 83,
+      "min_new_tokens": 41,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.0085177
+    },
+    {
+      "request_id": "small_18",
+      "prompt": "Describe in a few sentences cryptography.",
+      "max_new_tokens": 96,
+      "min_new_tokens": 48,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.0085194
+    },
+    {
+      "request_id": "small_19",
+      "prompt": "Provide a concise overview of neural networks.",
+      "max_new_tokens": 69,
+      "min_new_tokens": 34,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.0085208
+    },
+    {
+      "request_id": "small_20",
+      "prompt": "Summarize the key points about renewable energy.",
+      "max_new_tokens": 104,
+      "min_new_tokens": 52,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.0085225
+    },
+    {
+      "request_id": "small_21",
+      "prompt": "Describe in a few sentences quantum computing.",
+      "max_new_tokens": 125,
+      "min_new_tokens": 62,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.0085242
+    },
+    {
+      "request_id": "small_22",
+      "prompt": "Write a short summary about space exploration.",
+      "max_new_tokens": 108,
+      "min_new_tokens": 54,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.008526
+    },
+    {
+      "request_id": "small_23",
+      "prompt": "Explain the concept of biotechnology.",
+      "max_new_tokens": 64,
+      "min_new_tokens": 32,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.0085278
+    },
+    {
+      "request_id": "small_24",
+      "prompt": "Briefly discuss quantum computing.",
+      "max_new_tokens": 117,
+      "min_new_tokens": 58,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.00853
+    },
+    {
+      "request_id": "small_25",
+      "prompt": "In a paragraph, explain cryptography.",
+      "max_new_tokens": 126,
+      "min_new_tokens": 63,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.0085318
+    },
+    {
+      "request_id": "small_26",
+      "prompt": "Briefly discuss renewable energy.",
+      "max_new_tokens": 97,
+      "min_new_tokens": 48,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.0085335
+    },
+    {
+      "request_id": "small_27",
+      "prompt": "Write a short summary about cryptography.",
+      "max_new_tokens": 77,
+      "min_new_tokens": 38,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.0085354
+    },
+    {
+      "request_id": "small_28",
+      "prompt": "Write a short summary about distributed systems.",
+      "max_new_tokens": 123,
+      "min_new_tokens": 61,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.008537
+    },
+    {
+      "request_id": "small_29",
+      "prompt": "Describe in a few sentences space exploration.",
+      "max_new_tokens": 76,
+      "min_new_tokens": 38,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.0085392
+    },
+    {
+      "request_id": "small_30",
+      "prompt": "Explain the concept of machine learning.",
+      "max_new_tokens": 125,
+      "min_new_tokens": 62,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.0085406
+    },
+    {
+      "request_id": "small_31",
+      "prompt": "Write a short summary about machine learning.",
+      "max_new_tokens": 126,
+      "min_new_tokens": 63,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.0085423
+    },
+    {
+      "request_id": "small_32",
+      "prompt": "Give a brief explanation of artificial intelligence.",
+      "max_new_tokens": 94,
+      "min_new_tokens": 47,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.008544
+    },
+    {
+      "request_id": "small_33",
+      "prompt": "Provide a concise overview of climate change.",
+      "max_new_tokens": 122,
+      "min_new_tokens": 61,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.0085459
+    },
+    {
+      "request_id": "small_34",
+      "prompt": "Write a short summary about machine learning.",
+      "max_new_tokens": 118,
+      "min_new_tokens": 59,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.0085478
+    },
+    {
+      "request_id": "small_35",
+      "prompt": "Provide a concise overview of cryptography.",
+      "max_new_tokens": 113,
+      "min_new_tokens": 56,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.0085497
+    },
+    {
+      "request_id": "small_36",
+      "prompt": "In a paragraph, explain distributed systems.",
+      "max_new_tokens": 102,
+      "min_new_tokens": 51,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.0085514
+    },
+    {
+      "request_id": "small_37",
+      "prompt": "Provide a concise overview of neural networks.",
+      "max_new_tokens": 65,
+      "min_new_tokens": 32,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.008553
+    },
+    {
+      "request_id": "small_38",
+      "prompt": "Summarize the key points about climate change.",
+      "max_new_tokens": 105,
+      "min_new_tokens": 52,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.0085547
+    },
+    {
+      "request_id": "small_39",
+      "prompt": "Summarize the key points about neural networks.",
+      "max_new_tokens": 126,
+      "min_new_tokens": 63,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.0085564
+    },
+    {
+      "request_id": "small_40",
+      "prompt": "Provide a concise overview of space exploration.",
+      "max_new_tokens": 122,
+      "min_new_tokens": 61,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.0085578
+    },
+    {
+      "request_id": "small_41",
+      "prompt": "Write a short summary about space exploration.",
+      "max_new_tokens": 124,
+      "min_new_tokens": 62,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.0085597
+    },
+    {
+      "request_id": "small_42",
+      "prompt": "Write a short summary about cryptography.",
+      "max_new_tokens": 105,
+      "min_new_tokens": 52,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.0085614
+    },
+    {
+      "request_id": "small_43",
+      "prompt": "Write a short summary about space exploration.",
+      "max_new_tokens": 119,
+      "min_new_tokens": 59,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.008563
+    },
+    {
+      "request_id": "small_44",
+      "prompt": "Summarize the key points about artificial intelligence.",
+      "max_new_tokens": 114,
+      "min_new_tokens": 57,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.0085645
+    },
+    {
+      "request_id": "small_45",
+      "prompt": "In a paragraph, explain climate change.",
+      "max_new_tokens": 74,
+      "min_new_tokens": 37,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.0085664
+    },
+    {
+      "request_id": "small_46",
+      "prompt": "In a paragraph, explain climate change.",
+      "max_new_tokens": 65,
+      "min_new_tokens": 32,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.008812
+    },
+    {
+      "request_id": "small_47",
+      "prompt": "Summarize the key points about artificial intelligence.",
+      "max_new_tokens": 71,
+      "min_new_tokens": 35,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.0088148
+    },
+    {
+      "request_id": "small_48",
+      "prompt": "Explain the concept of artificial intelligence.",
+      "max_new_tokens": 111,
+      "min_new_tokens": 55,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.0088177
+    },
+    {
+      "request_id": "straggler_49",
+      "prompt": "Write a comprehensive, detailed, and thorough analysis covering all aspects. Include extensive background information, multiple perspectives, detailed examples, and in-depth explanations. Elaborate on every point with supporting details and comprehensive coverage of the topic. Continue writing extensively: distributed systems",
+      "max_new_tokens": 8000,
+      "min_new_tokens": 8000,
+      "temperature": 0.7,
+      "request_type": "straggler",
+      "timestamp": 1762738711.0088267
+    }
+  ],
+  "continuous_requests": [
+    {
+      "request_id": "small_50",
+      "prompt": "Write a short summary about machine learning.",
+      "max_new_tokens": 123,
+      "min_new_tokens": 61,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.008841
+    },
+    {
+      "request_id": "small_51",
+      "prompt": "Give a brief explanation of cryptography.",
+      "max_new_tokens": 116,
+      "min_new_tokens": 58,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.108841
+    },
+    {
+      "request_id": "small_52",
+      "prompt": "Explain the concept of neural networks.",
+      "max_new_tokens": 85,
+      "min_new_tokens": 42,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.2088408
+    },
+    {
+      "request_id": "small_53",
+      "prompt": "Provide a concise overview of cryptography.",
+      "max_new_tokens": 92,
+      "min_new_tokens": 46,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.3088408
+    },
+    {
+      "request_id": "small_54",
+      "prompt": "Write a short summary about cryptography.",
+      "max_new_tokens": 88,
+      "min_new_tokens": 44,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.4088407
+    },
+    {
+      "request_id": "small_55",
+      "prompt": "Provide a concise overview of quantum computing.",
+      "max_new_tokens": 64,
+      "min_new_tokens": 32,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.5088406
+    },
+    {
+      "request_id": "small_56",
+      "prompt": "In a paragraph, explain quantum computing.",
+      "max_new_tokens": 125,
+      "min_new_tokens": 62,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.6088405
+    },
+    {
+      "request_id": "small_57",
+      "prompt": "Explain the concept of space exploration.",
+      "max_new_tokens": 121,
+      "min_new_tokens": 60,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.7088404
+    },
+    {
+      "request_id": "small_58",
+      "prompt": "Explain the concept of distributed systems.",
+      "max_new_tokens": 123,
+      "min_new_tokens": 61,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.8088403
+    },
+    {
+      "request_id": "small_59",
+      "prompt": "Write a short summary about climate change.",
+      "max_new_tokens": 93,
+      "min_new_tokens": 46,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738711.9088402
+    },
+    {
+      "request_id": "small_60",
+      "prompt": "Write a short summary about cryptography.",
+      "max_new_tokens": 95,
+      "min_new_tokens": 47,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738712.00884
+    },
+    {
+      "request_id": "small_61",
+      "prompt": "Describe in a few sentences space exploration.",
+      "max_new_tokens": 124,
+      "min_new_tokens": 62,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738712.10884
+    },
+    {
+      "request_id": "small_62",
+      "prompt": "Explain the concept of artificial intelligence.",
+      "max_new_tokens": 119,
+      "min_new_tokens": 59,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738712.20884
+    },
+    {
+      "request_id": "small_63",
+      "prompt": "Provide a concise overview of climate change.",
+      "max_new_tokens": 105,
+      "min_new_tokens": 52,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738712.3088398
+    },
+    {
+      "request_id": "small_64",
+      "prompt": "Provide a concise overview of renewable energy.",
+      "max_new_tokens": 128,
+      "min_new_tokens": 64,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738712.4088397
+    },
+    {
+      "request_id": "small_65",
+      "prompt": "Briefly discuss biotechnology.",
+      "max_new_tokens": 123,
+      "min_new_tokens": 61,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738712.5088396
+    },
+    {
+      "request_id": "small_66",
+      "prompt": "In a paragraph, explain cryptography.",
+      "max_new_tokens": 65,
+      "min_new_tokens": 32,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738712.6088395
+    },
+    {
+      "request_id": "small_67",
+      "prompt": "Briefly discuss climate change.",
+      "max_new_tokens": 69,
+      "min_new_tokens": 34,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738712.7088394
+    },
+    {
+      "request_id": "small_68",
+      "prompt": "Provide a concise overview of machine learning.",
+      "max_new_tokens": 87,
+      "min_new_tokens": 43,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738712.8088393
+    },
+    {
+      "request_id": "small_69",
+      "prompt": "Provide a concise overview of climate change.",
+      "max_new_tokens": 90,
+      "min_new_tokens": 45,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738712.9088392
+    },
+    {
+      "request_id": "small_70",
+      "prompt": "Summarize the key points about neural networks.",
+      "max_new_tokens": 70,
+      "min_new_tokens": 35,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738713.0088391
+    },
+    {
+      "request_id": "small_71",
+      "prompt": "Briefly discuss distributed systems.",
+      "max_new_tokens": 112,
+      "min_new_tokens": 56,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738713.108839
+    },
+    {
+      "request_id": "small_72",
+      "prompt": "Provide a concise overview of space exploration.",
+      "max_new_tokens": 110,
+      "min_new_tokens": 55,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738713.208839
+    },
+    {
+      "request_id": "small_73",
+      "prompt": "Describe in a few sentences artificial intelligence.",
+      "max_new_tokens": 70,
+      "min_new_tokens": 35,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738713.3088388
+    },
+    {
+      "request_id": "small_74",
+      "prompt": "In a paragraph, explain climate change.",
+      "max_new_tokens": 93,
+      "min_new_tokens": 46,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738713.4088387
+    },
+    {
+      "request_id": "small_75",
+      "prompt": "Write a short summary about renewable energy.",
+      "max_new_tokens": 124,
+      "min_new_tokens": 62,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738713.5088387
+    },
+    {
+      "request_id": "small_76",
+      "prompt": "Write a short summary about space exploration.",
+      "max_new_tokens": 85,
+      "min_new_tokens": 42,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738713.6088386
+    },
+    {
+      "request_id": "small_77",
+      "prompt": "Provide a concise overview of cryptography.",
+      "max_new_tokens": 105,
+      "min_new_tokens": 52,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738713.7088385
+    },
+    {
+      "request_id": "small_78",
+      "prompt": "Give a brief explanation of neural networks.",
+      "max_new_tokens": 123,
+      "min_new_tokens": 61,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738713.8088384
+    },
+    {
+      "request_id": "small_79",
+      "prompt": "Write a short summary about quantum computing.",
+      "max_new_tokens": 69,
+      "min_new_tokens": 34,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738713.9088383
+    },
+    {
+      "request_id": "small_80",
+      "prompt": "Describe in a few sentences distributed systems.",
+      "max_new_tokens": 101,
+      "min_new_tokens": 50,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738714.0088382
+    },
+    {
+      "request_id": "small_81",
+      "prompt": "Explain the concept of artificial intelligence.",
+      "max_new_tokens": 67,
+      "min_new_tokens": 33,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738714.108838
+    },
+    {
+      "request_id": "small_82",
+      "prompt": "Explain the concept of artificial intelligence.",
+      "max_new_tokens": 95,
+      "min_new_tokens": 47,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738714.208838
+    },
+    {
+      "request_id": "small_83",
+      "prompt": "Explain the concept of climate change.",
+      "max_new_tokens": 77,
+      "min_new_tokens": 38,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738714.308838
+    },
+    {
+      "request_id": "small_84",
+      "prompt": "Explain the concept of artificial intelligence.",
+      "max_new_tokens": 69,
+      "min_new_tokens": 34,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738714.4088378
+    },
+    {
+      "request_id": "small_85",
+      "prompt": "Summarize the key points about quantum computing.",
+      "max_new_tokens": 126,
+      "min_new_tokens": 63,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738714.5088377
+    },
+    {
+      "request_id": "small_86",
+      "prompt": "Write a short summary about machine learning.",
+      "max_new_tokens": 74,
+      "min_new_tokens": 37,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738714.6088376
+    },
+    {
+      "request_id": "small_87",
+      "prompt": "Summarize the key points about quantum computing.",
+      "max_new_tokens": 127,
+      "min_new_tokens": 63,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738714.7088375
+    },
+    {
+      "request_id": "small_88",
+      "prompt": "In a paragraph, explain artificial intelligence.",
+      "max_new_tokens": 91,
+      "min_new_tokens": 45,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738714.8088374
+    },
+    {
+      "request_id": "small_89",
+      "prompt": "In a paragraph, explain renewable energy.",
+      "max_new_tokens": 116,
+      "min_new_tokens": 58,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738714.9088373
+    },
+    {
+      "request_id": "small_90",
+      "prompt": "In a paragraph, explain renewable energy.",
+      "max_new_tokens": 111,
+      "min_new_tokens": 55,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738715.0088372
+    },
+    {
+      "request_id": "small_91",
+      "prompt": "Provide a concise overview of artificial intelligence.",
+      "max_new_tokens": 70,
+      "min_new_tokens": 35,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738715.1088371
+    },
+    {
+      "request_id": "small_92",
+      "prompt": "Briefly discuss climate change.",
+      "max_new_tokens": 74,
+      "min_new_tokens": 37,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738715.208837
+    },
+    {
+      "request_id": "small_93",
+      "prompt": "Provide a concise overview of quantum computing.",
+      "max_new_tokens": 104,
+      "min_new_tokens": 52,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738715.308837
+    },
+    {
+      "request_id": "small_94",
+      "prompt": "Summarize the key points about space exploration.",
+      "max_new_tokens": 84,
+      "min_new_tokens": 42,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738715.4088368
+    },
+    {
+      "request_id": "small_95",
+      "prompt": "Give a brief explanation of renewable energy.",
+      "max_new_tokens": 88,
+      "min_new_tokens": 44,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738715.5088367
+    },
+    {
+      "request_id": "small_96",
+      "prompt": "Briefly discuss distributed systems.",
+      "max_new_tokens": 66,
+      "min_new_tokens": 33,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738715.6088367
+    },
+    {
+      "request_id": "small_97",
+      "prompt": "Give a brief explanation of renewable energy.",
+      "max_new_tokens": 68,
+      "min_new_tokens": 34,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738715.7088366
+    },
+    {
+      "request_id": "small_98",
+      "prompt": "Provide a concise overview of renewable energy.",
+      "max_new_tokens": 91,
+      "min_new_tokens": 45,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738715.8088365
+    },
+    {
+      "request_id": "small_99",
+      "prompt": "Briefly discuss neural networks.",
+      "max_new_tokens": 85,
+      "min_new_tokens": 42,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738715.9088364
+    },
+    {
+      "request_id": "small_100",
+      "prompt": "Briefly discuss renewable energy.",
+      "max_new_tokens": 126,
+      "min_new_tokens": 63,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738716.0088363
+    },
+    {
+      "request_id": "small_101",
+      "prompt": "Briefly discuss quantum computing.",
+      "max_new_tokens": 95,
+      "min_new_tokens": 47,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738716.1088362
+    },
+    {
+      "request_id": "small_102",
+      "prompt": "Write a short summary about renewable energy.",
+      "max_new_tokens": 73,
+      "min_new_tokens": 36,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738716.208836
+    },
+    {
+      "request_id": "small_103",
+      "prompt": "Summarize the key points about machine learning.",
+      "max_new_tokens": 90,
+      "min_new_tokens": 45,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738716.308836
+    },
+    {
+      "request_id": "small_104",
+      "prompt": "Write a short summary about neural networks.",
+      "max_new_tokens": 72,
+      "min_new_tokens": 36,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738716.408836
+    },
+    {
+      "request_id": "small_105",
+      "prompt": "Give a brief explanation of machine learning.",
+      "max_new_tokens": 78,
+      "min_new_tokens": 39,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738716.5088358
+    },
+    {
+      "request_id": "small_106",
+      "prompt": "Write a short summary about neural networks.",
+      "max_new_tokens": 80,
+      "min_new_tokens": 40,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738716.6088357
+    },
+    {
+      "request_id": "small_107",
+      "prompt": "Summarize the key points about climate change.",
+      "max_new_tokens": 70,
+      "min_new_tokens": 35,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738716.7088356
+    },
+    {
+      "request_id": "small_108",
+      "prompt": "Provide a concise overview of cryptography.",
+      "max_new_tokens": 67,
+      "min_new_tokens": 33,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738716.8088355
+    },
+    {
+      "request_id": "small_109",
+      "prompt": "Summarize the key points about space exploration.",
+      "max_new_tokens": 66,
+      "min_new_tokens": 33,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738716.9088354
+    },
+    {
+      "request_id": "small_110",
+      "prompt": "Explain the concept of climate change.",
+      "max_new_tokens": 84,
+      "min_new_tokens": 42,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738717.0088353
+    },
+    {
+      "request_id": "small_111",
+      "prompt": "Summarize the key points about machine learning.",
+      "max_new_tokens": 123,
+      "min_new_tokens": 61,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738717.1088352
+    },
+    {
+      "request_id": "small_112",
+      "prompt": "Provide a concise overview of renewable energy.",
+      "max_new_tokens": 103,
+      "min_new_tokens": 51,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738717.2088351
+    },
+    {
+      "request_id": "small_113",
+      "prompt": "Explain the concept of machine learning.",
+      "max_new_tokens": 123,
+      "min_new_tokens": 61,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738717.308835
+    },
+    {
+      "request_id": "small_114",
+      "prompt": "In a paragraph, explain space exploration.",
+      "max_new_tokens": 101,
+      "min_new_tokens": 50,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738717.408835
+    },
+    {
+      "request_id": "small_115",
+      "prompt": "In a paragraph, explain renewable energy.",
+      "max_new_tokens": 104,
+      "min_new_tokens": 52,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738717.5088348
+    },
+    {
+      "request_id": "small_116",
+      "prompt": "Write a short summary about neural networks.",
+      "max_new_tokens": 75,
+      "min_new_tokens": 37,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738717.6088347
+    },
+    {
+      "request_id": "small_117",
+      "prompt": "Briefly discuss distributed systems.",
+      "max_new_tokens": 98,
+      "min_new_tokens": 49,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738717.7088346
+    },
+    {
+      "request_id": "small_118",
+      "prompt": "Describe in a few sentences quantum computing.",
+      "max_new_tokens": 121,
+      "min_new_tokens": 60,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738717.8088346
+    },
+    {
+      "request_id": "small_119",
+      "prompt": "Write a short summary about machine learning.",
+      "max_new_tokens": 121,
+      "min_new_tokens": 60,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738717.9088345
+    },
+    {
+      "request_id": "small_120",
+      "prompt": "In a paragraph, explain climate change.",
+      "max_new_tokens": 108,
+      "min_new_tokens": 54,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738718.0088344
+    },
+    {
+      "request_id": "small_121",
+      "prompt": "Provide a concise overview of distributed systems.",
+      "max_new_tokens": 109,
+      "min_new_tokens": 54,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738718.1088343
+    },
+    {
+      "request_id": "small_122",
+      "prompt": "Explain the concept of climate change.",
+      "max_new_tokens": 121,
+      "min_new_tokens": 60,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738718.2088342
+    },
+    {
+      "request_id": "small_123",
+      "prompt": "Provide a concise overview of artificial intelligence.",
+      "max_new_tokens": 118,
+      "min_new_tokens": 59,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738718.308834
+    },
+    {
+      "request_id": "small_124",
+      "prompt": "Provide a concise overview of distributed systems.",
+      "max_new_tokens": 68,
+      "min_new_tokens": 34,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738718.408834
+    },
+    {
+      "request_id": "small_125",
+      "prompt": "Provide a concise overview of space exploration.",
+      "max_new_tokens": 102,
+      "min_new_tokens": 51,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738718.508834
+    },
+    {
+      "request_id": "small_126",
+      "prompt": "Write a short summary about cryptography.",
+      "max_new_tokens": 83,
+      "min_new_tokens": 41,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738718.6088338
+    },
+    {
+      "request_id": "small_127",
+      "prompt": "Write a short summary about renewable energy.",
+      "max_new_tokens": 119,
+      "min_new_tokens": 59,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738718.7088337
+    },
+    {
+      "request_id": "small_128",
+      "prompt": "In a paragraph, explain neural networks.",
+      "max_new_tokens": 92,
+      "min_new_tokens": 46,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738718.8088336
+    },
+    {
+      "request_id": "small_129",
+      "prompt": "Provide a concise overview of climate change.",
+      "max_new_tokens": 84,
+      "min_new_tokens": 42,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738718.9088335
+    },
+    {
+      "request_id": "small_130",
+      "prompt": "Provide a concise overview of artificial intelligence.",
+      "max_new_tokens": 113,
+      "min_new_tokens": 56,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738719.0088334
+    },
+    {
+      "request_id": "small_131",
+      "prompt": "Describe in a few sentences machine learning.",
+      "max_new_tokens": 124,
+      "min_new_tokens": 62,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738719.1088333
+    },
+    {
+      "request_id": "small_132",
+      "prompt": "Summarize the key points about space exploration.",
+      "max_new_tokens": 86,
+      "min_new_tokens": 43,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738719.2088332
+    },
+    {
+      "request_id": "small_133",
+      "prompt": "Briefly discuss renewable energy.",
+      "max_new_tokens": 119,
+      "min_new_tokens": 59,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738719.3088331
+    },
+    {
+      "request_id": "small_134",
+      "prompt": "Provide a concise overview of renewable energy.",
+      "max_new_tokens": 114,
+      "min_new_tokens": 57,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738719.408833
+    },
+    {
+      "request_id": "small_135",
+      "prompt": "Provide a concise overview of machine learning.",
+      "max_new_tokens": 100,
+      "min_new_tokens": 50,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738719.508833
+    },
+    {
+      "request_id": "small_136",
+      "prompt": "Summarize the key points about cryptography.",
+      "max_new_tokens": 85,
+      "min_new_tokens": 42,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738719.6088328
+    },
+    {
+      "request_id": "small_137",
+      "prompt": "Give a brief explanation of space exploration.",
+      "max_new_tokens": 91,
+      "min_new_tokens": 45,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738719.7088327
+    },
+    {
+      "request_id": "small_138",
+      "prompt": "In a paragraph, explain climate change.",
+      "max_new_tokens": 84,
+      "min_new_tokens": 42,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738719.8088326
+    },
+    {
+      "request_id": "small_139",
+      "prompt": "In a paragraph, explain machine learning.",
+      "max_new_tokens": 72,
+      "min_new_tokens": 36,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738719.9088326
+    },
+    {
+      "request_id": "small_140",
+      "prompt": "In a paragraph, explain renewable energy.",
+      "max_new_tokens": 87,
+      "min_new_tokens": 43,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738720.0088325
+    },
+    {
+      "request_id": "small_141",
+      "prompt": "Summarize the key points about cryptography.",
+      "max_new_tokens": 86,
+      "min_new_tokens": 43,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738720.1088324
+    },
+    {
+      "request_id": "small_142",
+      "prompt": "Summarize the key points about quantum computing.",
+      "max_new_tokens": 127,
+      "min_new_tokens": 63,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738720.2088323
+    },
+    {
+      "request_id": "small_143",
+      "prompt": "Describe in a few sentences distributed systems.",
+      "max_new_tokens": 79,
+      "min_new_tokens": 39,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738720.3088322
+    },
+    {
+      "request_id": "small_144",
+      "prompt": "Provide a concise overview of climate change.",
+      "max_new_tokens": 91,
+      "min_new_tokens": 45,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738720.408832
+    },
+    {
+      "request_id": "small_145",
+      "prompt": "Explain the concept of space exploration.",
+      "max_new_tokens": 123,
+      "min_new_tokens": 61,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738720.508832
+    },
+    {
+      "request_id": "small_146",
+      "prompt": "Describe in a few sentences biotechnology.",
+      "max_new_tokens": 83,
+      "min_new_tokens": 41,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738720.608832
+    },
+    {
+      "request_id": "small_147",
+      "prompt": "Describe in a few sentences space exploration.",
+      "max_new_tokens": 95,
+      "min_new_tokens": 47,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738720.7088318
+    },
+    {
+      "request_id": "small_148",
+      "prompt": "Explain the concept of quantum computing.",
+      "max_new_tokens": 105,
+      "min_new_tokens": 52,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738720.8088317
+    },
+    {
+      "request_id": "small_149",
+      "prompt": "Write a short summary about biotechnology.",
+      "max_new_tokens": 86,
+      "min_new_tokens": 43,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738720.9088316
+    },
+    {
+      "request_id": "small_150",
+      "prompt": "Give a brief explanation of neural networks.",
+      "max_new_tokens": 85,
+      "min_new_tokens": 42,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738721.0088315
+    },
+    {
+      "request_id": "small_151",
+      "prompt": "Write a short summary about cryptography.",
+      "max_new_tokens": 65,
+      "min_new_tokens": 32,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738721.1088314
+    },
+    {
+      "request_id": "small_152",
+      "prompt": "Write a short summary about machine learning.",
+      "max_new_tokens": 89,
+      "min_new_tokens": 44,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738721.2088313
+    },
+    {
+      "request_id": "small_153",
+      "prompt": "Give a brief explanation of biotechnology.",
+      "max_new_tokens": 112,
+      "min_new_tokens": 56,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738721.3088312
+    },
+    {
+      "request_id": "small_154",
+      "prompt": "Briefly discuss distributed systems.",
+      "max_new_tokens": 124,
+      "min_new_tokens": 62,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738721.4088311
+    },
+    {
+      "request_id": "small_155",
+      "prompt": "Explain the concept of machine learning.",
+      "max_new_tokens": 98,
+      "min_new_tokens": 49,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738721.508831
+    },
+    {
+      "request_id": "small_156",
+      "prompt": "Briefly discuss neural networks.",
+      "max_new_tokens": 102,
+      "min_new_tokens": 51,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738721.608831
+    },
+    {
+      "request_id": "small_157",
+      "prompt": "Write a short summary about renewable energy.",
+      "max_new_tokens": 107,
+      "min_new_tokens": 53,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738721.7088308
+    },
+    {
+      "request_id": "small_158",
+      "prompt": "Explain the concept of renewable energy.",
+      "max_new_tokens": 92,
+      "min_new_tokens": 46,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738721.8088307
+    },
+    {
+      "request_id": "small_159",
+      "prompt": "Write a short summary about machine learning.",
+      "max_new_tokens": 105,
+      "min_new_tokens": 52,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738721.9088306
+    },
+    {
+      "request_id": "small_160",
+      "prompt": "Describe in a few sentences distributed systems.",
+      "max_new_tokens": 76,
+      "min_new_tokens": 38,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738722.0088305
+    },
+    {
+      "request_id": "small_161",
+      "prompt": "Summarize the key points about cryptography.",
+      "max_new_tokens": 87,
+      "min_new_tokens": 43,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738722.1088305
+    },
+    {
+      "request_id": "small_162",
+      "prompt": "Describe in a few sentences neural networks.",
+      "max_new_tokens": 111,
+      "min_new_tokens": 55,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738722.2088304
+    },
+    {
+      "request_id": "small_163",
+      "prompt": "Explain the concept of artificial intelligence.",
+      "max_new_tokens": 89,
+      "min_new_tokens": 44,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738722.3088303
+    },
+    {
+      "request_id": "small_164",
+      "prompt": "Describe in a few sentences quantum computing.",
+      "max_new_tokens": 118,
+      "min_new_tokens": 59,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738722.4088302
+    },
+    {
+      "request_id": "small_165",
+      "prompt": "Write a short summary about renewable energy.",
+      "max_new_tokens": 67,
+      "min_new_tokens": 33,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738722.50883
+    },
+    {
+      "request_id": "small_166",
+      "prompt": "Give a brief explanation of cryptography.",
+      "max_new_tokens": 124,
+      "min_new_tokens": 62,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738722.60883
+    },
+    {
+      "request_id": "small_167",
+      "prompt": "In a paragraph, explain quantum computing.",
+      "max_new_tokens": 96,
+      "min_new_tokens": 48,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738722.7088299
+    },
+    {
+      "request_id": "small_168",
+      "prompt": "Describe in a few sentences renewable energy.",
+      "max_new_tokens": 126,
+      "min_new_tokens": 63,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738722.8088298
+    },
+    {
+      "request_id": "small_169",
+      "prompt": "Summarize the key points about machine learning.",
+      "max_new_tokens": 78,
+      "min_new_tokens": 39,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738722.9088297
+    },
+    {
+      "request_id": "small_170",
+      "prompt": "Briefly discuss neural networks.",
+      "max_new_tokens": 115,
+      "min_new_tokens": 57,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738723.0088296
+    },
+    {
+      "request_id": "small_171",
+      "prompt": "Write a short summary about cryptography.",
+      "max_new_tokens": 84,
+      "min_new_tokens": 42,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738723.1088295
+    },
+    {
+      "request_id": "small_172",
+      "prompt": "Briefly discuss neural networks.",
+      "max_new_tokens": 119,
+      "min_new_tokens": 59,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738723.2088294
+    },
+    {
+      "request_id": "small_173",
+      "prompt": "In a paragraph, explain space exploration.",
+      "max_new_tokens": 81,
+      "min_new_tokens": 40,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738723.3088293
+    },
+    {
+      "request_id": "small_174",
+      "prompt": "Summarize the key points about space exploration.",
+      "max_new_tokens": 73,
+      "min_new_tokens": 36,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738723.4088292
+    },
+    {
+      "request_id": "small_175",
+      "prompt": "Explain the concept of cryptography.",
+      "max_new_tokens": 92,
+      "min_new_tokens": 46,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738723.508829
+    },
+    {
+      "request_id": "small_176",
+      "prompt": "Describe in a few sentences quantum computing.",
+      "max_new_tokens": 124,
+      "min_new_tokens": 62,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738723.608829
+    },
+    {
+      "request_id": "small_177",
+      "prompt": "In a paragraph, explain neural networks.",
+      "max_new_tokens": 125,
+      "min_new_tokens": 62,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738723.708829
+    },
+    {
+      "request_id": "small_178",
+      "prompt": "Summarize the key points about distributed systems.",
+      "max_new_tokens": 123,
+      "min_new_tokens": 61,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738723.8088288
+    },
+    {
+      "request_id": "small_179",
+      "prompt": "Write a short summary about cryptography.",
+      "max_new_tokens": 104,
+      "min_new_tokens": 52,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738723.9088287
+    },
+    {
+      "request_id": "small_180",
+      "prompt": "Briefly discuss machine learning.",
+      "max_new_tokens": 72,
+      "min_new_tokens": 36,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738724.0088286
+    },
+    {
+      "request_id": "small_181",
+      "prompt": "Give a brief explanation of neural networks.",
+      "max_new_tokens": 108,
+      "min_new_tokens": 54,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738724.1088285
+    },
+    {
+      "request_id": "small_182",
+      "prompt": "In a paragraph, explain machine learning.",
+      "max_new_tokens": 127,
+      "min_new_tokens": 63,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738724.2088284
+    },
+    {
+      "request_id": "small_183",
+      "prompt": "In a paragraph, explain distributed systems.",
+      "max_new_tokens": 74,
+      "min_new_tokens": 37,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738724.3088284
+    },
+    {
+      "request_id": "small_184",
+      "prompt": "In a paragraph, explain cryptography.",
+      "max_new_tokens": 108,
+      "min_new_tokens": 54,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738724.4088283
+    },
+    {
+      "request_id": "small_185",
+      "prompt": "Summarize the key points about neural networks.",
+      "max_new_tokens": 93,
+      "min_new_tokens": 46,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738724.5088282
+    },
+    {
+      "request_id": "small_186",
+      "prompt": "Summarize the key points about climate change.",
+      "max_new_tokens": 69,
+      "min_new_tokens": 34,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738724.608828
+    },
+    {
+      "request_id": "small_187",
+      "prompt": "Provide a concise overview of cryptography.",
+      "max_new_tokens": 98,
+      "min_new_tokens": 49,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738724.708828
+    },
+    {
+      "request_id": "small_188",
+      "prompt": "Briefly discuss renewable energy.",
+      "max_new_tokens": 98,
+      "min_new_tokens": 49,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738724.8088279
+    },
+    {
+      "request_id": "small_189",
+      "prompt": "Explain the concept of neural networks.",
+      "max_new_tokens": 86,
+      "min_new_tokens": 43,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738724.9088278
+    },
+    {
+      "request_id": "small_190",
+      "prompt": "Briefly discuss biotechnology.",
+      "max_new_tokens": 100,
+      "min_new_tokens": 50,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738725.0088277
+    },
+    {
+      "request_id": "small_191",
+      "prompt": "Give a brief explanation of distributed systems.",
+      "max_new_tokens": 91,
+      "min_new_tokens": 45,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738725.1088276
+    },
+    {
+      "request_id": "small_192",
+      "prompt": "Describe in a few sentences space exploration.",
+      "max_new_tokens": 122,
+      "min_new_tokens": 61,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738725.2088275
+    },
+    {
+      "request_id": "small_193",
+      "prompt": "Provide a concise overview of quantum computing.",
+      "max_new_tokens": 121,
+      "min_new_tokens": 60,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738725.3088274
+    },
+    {
+      "request_id": "small_194",
+      "prompt": "Provide a concise overview of climate change.",
+      "max_new_tokens": 88,
+      "min_new_tokens": 44,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738725.4088273
+    },
+    {
+      "request_id": "small_195",
+      "prompt": "Summarize the key points about climate change.",
+      "max_new_tokens": 80,
+      "min_new_tokens": 40,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738725.5088272
+    },
+    {
+      "request_id": "small_196",
+      "prompt": "Provide a concise overview of space exploration.",
+      "max_new_tokens": 86,
+      "min_new_tokens": 43,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738725.608827
+    },
+    {
+      "request_id": "small_197",
+      "prompt": "In a paragraph, explain renewable energy.",
+      "max_new_tokens": 124,
+      "min_new_tokens": 62,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738725.708827
+    },
+    {
+      "request_id": "small_198",
+      "prompt": "Explain the concept of space exploration.",
+      "max_new_tokens": 78,
+      "min_new_tokens": 39,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738725.808827
+    },
+    {
+      "request_id": "small_199",
+      "prompt": "Describe in a few sentences neural networks.",
+      "max_new_tokens": 111,
+      "min_new_tokens": 55,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738725.9088268
+    },
+    {
+      "request_id": "small_200",
+      "prompt": "Explain the concept of distributed systems.",
+      "max_new_tokens": 67,
+      "min_new_tokens": 33,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738726.0088267
+    },
+    {
+      "request_id": "small_201",
+      "prompt": "Briefly discuss renewable energy.",
+      "max_new_tokens": 81,
+      "min_new_tokens": 40,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738726.1088266
+    },
+    {
+      "request_id": "small_202",
+      "prompt": "Summarize the key points about neural networks.",
+      "max_new_tokens": 103,
+      "min_new_tokens": 51,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738726.2088265
+    },
+    {
+      "request_id": "small_203",
+      "prompt": "Describe in a few sentences artificial intelligence.",
+      "max_new_tokens": 88,
+      "min_new_tokens": 44,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738726.3088264
+    },
+    {
+      "request_id": "small_204",
+      "prompt": "Describe in a few sentences machine learning.",
+      "max_new_tokens": 101,
+      "min_new_tokens": 50,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738726.4088264
+    },
+    {
+      "request_id": "small_205",
+      "prompt": "Explain the concept of climate change.",
+      "max_new_tokens": 84,
+      "min_new_tokens": 42,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738726.5088263
+    },
+    {
+      "request_id": "small_206",
+      "prompt": "Provide a concise overview of quantum computing.",
+      "max_new_tokens": 73,
+      "min_new_tokens": 36,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738726.6088262
+    },
+    {
+      "request_id": "small_207",
+      "prompt": "Describe in a few sentences quantum computing.",
+      "max_new_tokens": 118,
+      "min_new_tokens": 59,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738726.708826
+    },
+    {
+      "request_id": "small_208",
+      "prompt": "Provide a concise overview of distributed systems.",
+      "max_new_tokens": 119,
+      "min_new_tokens": 59,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738726.808826
+    },
+    {
+      "request_id": "small_209",
+      "prompt": "Briefly discuss distributed systems.",
+      "max_new_tokens": 86,
+      "min_new_tokens": 43,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738726.9088259
+    },
+    {
+      "request_id": "small_210",
+      "prompt": "Summarize the key points about artificial intelligence.",
+      "max_new_tokens": 68,
+      "min_new_tokens": 34,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738727.0088258
+    },
+    {
+      "request_id": "small_211",
+      "prompt": "Explain the concept of neural networks.",
+      "max_new_tokens": 93,
+      "min_new_tokens": 46,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738727.1088257
+    },
+    {
+      "request_id": "small_212",
+      "prompt": "Give a brief explanation of renewable energy.",
+      "max_new_tokens": 77,
+      "min_new_tokens": 38,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738727.2088256
+    },
+    {
+      "request_id": "small_213",
+      "prompt": "Briefly discuss artificial intelligence.",
+      "max_new_tokens": 101,
+      "min_new_tokens": 50,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738727.3088255
+    },
+    {
+      "request_id": "small_214",
+      "prompt": "Write a short summary about space exploration.",
+      "max_new_tokens": 95,
+      "min_new_tokens": 47,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738727.4088254
+    },
+    {
+      "request_id": "small_215",
+      "prompt": "In a paragraph, explain cryptography.",
+      "max_new_tokens": 67,
+      "min_new_tokens": 33,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738727.5088253
+    },
+    {
+      "request_id": "small_216",
+      "prompt": "Briefly discuss artificial intelligence.",
+      "max_new_tokens": 66,
+      "min_new_tokens": 33,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738727.6088252
+    },
+    {
+      "request_id": "small_217",
+      "prompt": "Summarize the key points about quantum computing.",
+      "max_new_tokens": 78,
+      "min_new_tokens": 39,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738727.708825
+    },
+    {
+      "request_id": "small_218",
+      "prompt": "Give a brief explanation of neural networks.",
+      "max_new_tokens": 64,
+      "min_new_tokens": 32,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738727.808825
+    },
+    {
+      "request_id": "small_219",
+      "prompt": "Summarize the key points about neural networks.",
+      "max_new_tokens": 112,
+      "min_new_tokens": 56,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738727.908825
+    },
+    {
+      "request_id": "small_220",
+      "prompt": "Give a brief explanation of distributed systems.",
+      "max_new_tokens": 67,
+      "min_new_tokens": 33,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738728.0088248
+    },
+    {
+      "request_id": "small_221",
+      "prompt": "In a paragraph, explain neural networks.",
+      "max_new_tokens": 75,
+      "min_new_tokens": 37,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738728.1088247
+    },
+    {
+      "request_id": "small_222",
+      "prompt": "Provide a concise overview of climate change.",
+      "max_new_tokens": 74,
+      "min_new_tokens": 37,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738728.2088246
+    },
+    {
+      "request_id": "small_223",
+      "prompt": "Describe in a few sentences distributed systems.",
+      "max_new_tokens": 111,
+      "min_new_tokens": 55,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738728.3088245
+    },
+    {
+      "request_id": "small_224",
+      "prompt": "Provide a concise overview of artificial intelligence.",
+      "max_new_tokens": 79,
+      "min_new_tokens": 39,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738728.4088244
+    },
+    {
+      "request_id": "small_225",
+      "prompt": "Give a brief explanation of biotechnology.",
+      "max_new_tokens": 126,
+      "min_new_tokens": 63,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738728.5088243
+    },
+    {
+      "request_id": "small_226",
+      "prompt": "Write a short summary about quantum computing.",
+      "max_new_tokens": 96,
+      "min_new_tokens": 48,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738728.6088243
+    },
+    {
+      "request_id": "small_227",
+      "prompt": "Describe in a few sentences space exploration.",
+      "max_new_tokens": 69,
+      "min_new_tokens": 34,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738728.7088242
+    },
+    {
+      "request_id": "small_228",
+      "prompt": "Summarize the key points about cryptography.",
+      "max_new_tokens": 115,
+      "min_new_tokens": 57,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738728.808824
+    },
+    {
+      "request_id": "small_229",
+      "prompt": "Briefly discuss distributed systems.",
+      "max_new_tokens": 72,
+      "min_new_tokens": 36,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738728.908824
+    },
+    {
+      "request_id": "small_230",
+      "prompt": "Summarize the key points about distributed systems.",
+      "max_new_tokens": 119,
+      "min_new_tokens": 59,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738729.0088239
+    },
+    {
+      "request_id": "small_231",
+      "prompt": "Briefly discuss space exploration.",
+      "max_new_tokens": 92,
+      "min_new_tokens": 46,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738729.1088238
+    },
+    {
+      "request_id": "small_232",
+      "prompt": "Write a short summary about biotechnology.",
+      "max_new_tokens": 84,
+      "min_new_tokens": 42,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738729.2088237
+    },
+    {
+      "request_id": "small_233",
+      "prompt": "In a paragraph, explain climate change.",
+      "max_new_tokens": 92,
+      "min_new_tokens": 46,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738729.3088236
+    },
+    {
+      "request_id": "small_234",
+      "prompt": "Write a short summary about neural networks.",
+      "max_new_tokens": 121,
+      "min_new_tokens": 60,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738729.4088235
+    },
+    {
+      "request_id": "small_235",
+      "prompt": "In a paragraph, explain neural networks.",
+      "max_new_tokens": 121,
+      "min_new_tokens": 60,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738729.5088234
+    },
+    {
+      "request_id": "small_236",
+      "prompt": "Summarize the key points about neural networks.",
+      "max_new_tokens": 109,
+      "min_new_tokens": 54,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738729.6088233
+    },
+    {
+      "request_id": "small_237",
+      "prompt": "In a paragraph, explain neural networks.",
+      "max_new_tokens": 116,
+      "min_new_tokens": 58,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738729.7088232
+    },
+    {
+      "request_id": "small_238",
+      "prompt": "Briefly discuss cryptography.",
+      "max_new_tokens": 92,
+      "min_new_tokens": 46,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738729.808823
+    },
+    {
+      "request_id": "small_239",
+      "prompt": "Explain the concept of space exploration.",
+      "max_new_tokens": 120,
+      "min_new_tokens": 60,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738729.908823
+    },
+    {
+      "request_id": "small_240",
+      "prompt": "Explain the concept of cryptography.",
+      "max_new_tokens": 72,
+      "min_new_tokens": 36,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738730.008823
+    },
+    {
+      "request_id": "small_241",
+      "prompt": "Give a brief explanation of renewable energy.",
+      "max_new_tokens": 107,
+      "min_new_tokens": 53,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738730.1088228
+    },
+    {
+      "request_id": "small_242",
+      "prompt": "Describe in a few sentences renewable energy.",
+      "max_new_tokens": 110,
+      "min_new_tokens": 55,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738730.2088227
+    },
+    {
+      "request_id": "small_243",
+      "prompt": "Write a short summary about machine learning.",
+      "max_new_tokens": 85,
+      "min_new_tokens": 42,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738730.3088226
+    },
+    {
+      "request_id": "small_244",
+      "prompt": "Give a brief explanation of space exploration.",
+      "max_new_tokens": 108,
+      "min_new_tokens": 54,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738730.4088225
+    },
+    {
+      "request_id": "small_245",
+      "prompt": "Give a brief explanation of artificial intelligence.",
+      "max_new_tokens": 69,
+      "min_new_tokens": 34,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738730.5088224
+    },
+    {
+      "request_id": "small_246",
+      "prompt": "Describe in a few sentences distributed systems.",
+      "max_new_tokens": 104,
+      "min_new_tokens": 52,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738730.6088223
+    },
+    {
+      "request_id": "small_247",
+      "prompt": "Provide a concise overview of cryptography.",
+      "max_new_tokens": 111,
+      "min_new_tokens": 55,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738730.7088223
+    },
+    {
+      "request_id": "small_248",
+      "prompt": "Provide a concise overview of climate change.",
+      "max_new_tokens": 105,
+      "min_new_tokens": 52,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738730.8088222
+    },
+    {
+      "request_id": "small_249",
+      "prompt": "Provide a concise overview of climate change.",
+      "max_new_tokens": 90,
+      "min_new_tokens": 45,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738730.908822
+    },
+    {
+      "request_id": "small_250",
+      "prompt": "Summarize the key points about climate change.",
+      "max_new_tokens": 90,
+      "min_new_tokens": 45,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738731.008822
+    },
+    {
+      "request_id": "small_251",
+      "prompt": "Summarize the key points about quantum computing.",
+      "max_new_tokens": 126,
+      "min_new_tokens": 63,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738731.1088219
+    },
+    {
+      "request_id": "small_252",
+      "prompt": "Summarize the key points about climate change.",
+      "max_new_tokens": 85,
+      "min_new_tokens": 42,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738731.2088218
+    },
+    {
+      "request_id": "small_253",
+      "prompt": "In a paragraph, explain space exploration.",
+      "max_new_tokens": 98,
+      "min_new_tokens": 49,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738731.3088217
+    },
+    {
+      "request_id": "small_254",
+      "prompt": "Describe in a few sentences cryptography.",
+      "max_new_tokens": 115,
+      "min_new_tokens": 57,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738731.4088216
+    },
+    {
+      "request_id": "small_255",
+      "prompt": "Describe in a few sentences distributed systems.",
+      "max_new_tokens": 80,
+      "min_new_tokens": 40,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738731.5088215
+    },
+    {
+      "request_id": "small_256",
+      "prompt": "Describe in a few sentences machine learning.",
+      "max_new_tokens": 98,
+      "min_new_tokens": 49,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738731.6088214
+    },
+    {
+      "request_id": "small_257",
+      "prompt": "Explain the concept of space exploration.",
+      "max_new_tokens": 64,
+      "min_new_tokens": 32,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738731.7088213
+    },
+    {
+      "request_id": "small_258",
+      "prompt": "Describe in a few sentences machine learning.",
+      "max_new_tokens": 125,
+      "min_new_tokens": 62,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738731.8088212
+    },
+    {
+      "request_id": "small_259",
+      "prompt": "In a paragraph, explain neural networks.",
+      "max_new_tokens": 72,
+      "min_new_tokens": 36,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738731.908821
+    },
+    {
+      "request_id": "small_260",
+      "prompt": "Write a short summary about biotechnology.",
+      "max_new_tokens": 123,
+      "min_new_tokens": 61,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738732.008821
+    },
+    {
+      "request_id": "small_261",
+      "prompt": "Write a short summary about quantum computing.",
+      "max_new_tokens": 100,
+      "min_new_tokens": 50,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738732.108821
+    },
+    {
+      "request_id": "small_262",
+      "prompt": "In a paragraph, explain renewable energy.",
+      "max_new_tokens": 70,
+      "min_new_tokens": 35,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738732.2088208
+    },
+    {
+      "request_id": "small_263",
+      "prompt": "Write a short summary about renewable energy.",
+      "max_new_tokens": 91,
+      "min_new_tokens": 45,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738732.3088207
+    },
+    {
+      "request_id": "small_264",
+      "prompt": "In a paragraph, explain quantum computing.",
+      "max_new_tokens": 120,
+      "min_new_tokens": 60,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738732.4088206
+    },
+    {
+      "request_id": "small_265",
+      "prompt": "In a paragraph, explain biotechnology.",
+      "max_new_tokens": 128,
+      "min_new_tokens": 64,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738732.5088205
+    },
+    {
+      "request_id": "small_266",
+      "prompt": "Summarize the key points about renewable energy.",
+      "max_new_tokens": 106,
+      "min_new_tokens": 53,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738732.6088204
+    },
+    {
+      "request_id": "small_267",
+      "prompt": "Describe in a few sentences neural networks.",
+      "max_new_tokens": 96,
+      "min_new_tokens": 48,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738732.7088203
+    },
+    {
+      "request_id": "small_268",
+      "prompt": "Briefly discuss climate change.",
+      "max_new_tokens": 74,
+      "min_new_tokens": 37,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738732.8088202
+    },
+    {
+      "request_id": "small_269",
+      "prompt": "Give a brief explanation of cryptography.",
+      "max_new_tokens": 98,
+      "min_new_tokens": 49,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738732.9088202
+    },
+    {
+      "request_id": "small_270",
+      "prompt": "Give a brief explanation of renewable energy.",
+      "max_new_tokens": 102,
+      "min_new_tokens": 51,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738733.00882
+    },
+    {
+      "request_id": "small_271",
+      "prompt": "Summarize the key points about biotechnology.",
+      "max_new_tokens": 115,
+      "min_new_tokens": 57,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738733.10882
+    },
+    {
+      "request_id": "small_272",
+      "prompt": "Explain the concept of artificial intelligence.",
+      "max_new_tokens": 98,
+      "min_new_tokens": 49,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738733.2088199
+    },
+    {
+      "request_id": "small_273",
+      "prompt": "Briefly discuss cryptography.",
+      "max_new_tokens": 125,
+      "min_new_tokens": 62,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738733.3088198
+    },
+    {
+      "request_id": "small_274",
+      "prompt": "Give a brief explanation of space exploration.",
+      "max_new_tokens": 78,
+      "min_new_tokens": 39,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738733.4088197
+    },
+    {
+      "request_id": "small_275",
+      "prompt": "Write a short summary about climate change.",
+      "max_new_tokens": 87,
+      "min_new_tokens": 43,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738733.5088196
+    },
+    {
+      "request_id": "small_276",
+      "prompt": "In a paragraph, explain machine learning.",
+      "max_new_tokens": 113,
+      "min_new_tokens": 56,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738733.6088195
+    },
+    {
+      "request_id": "small_277",
+      "prompt": "Summarize the key points about biotechnology.",
+      "max_new_tokens": 96,
+      "min_new_tokens": 48,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738733.7088194
+    },
+    {
+      "request_id": "small_278",
+      "prompt": "Give a brief explanation of space exploration.",
+      "max_new_tokens": 85,
+      "min_new_tokens": 42,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738733.8088193
+    },
+    {
+      "request_id": "small_279",
+      "prompt": "Provide a concise overview of space exploration.",
+      "max_new_tokens": 82,
+      "min_new_tokens": 41,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738733.9088192
+    },
+    {
+      "request_id": "small_280",
+      "prompt": "Briefly discuss quantum computing.",
+      "max_new_tokens": 76,
+      "min_new_tokens": 38,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738734.008819
+    },
+    {
+      "request_id": "small_281",
+      "prompt": "In a paragraph, explain renewable energy.",
+      "max_new_tokens": 112,
+      "min_new_tokens": 56,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738734.108819
+    },
+    {
+      "request_id": "small_282",
+      "prompt": "Summarize the key points about artificial intelligence.",
+      "max_new_tokens": 103,
+      "min_new_tokens": 51,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738734.208819
+    },
+    {
+      "request_id": "small_283",
+      "prompt": "Briefly discuss renewable energy.",
+      "max_new_tokens": 82,
+      "min_new_tokens": 41,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738734.3088188
+    },
+    {
+      "request_id": "small_284",
+      "prompt": "Summarize the key points about quantum computing.",
+      "max_new_tokens": 92,
+      "min_new_tokens": 46,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738734.4088187
+    },
+    {
+      "request_id": "small_285",
+      "prompt": "Describe in a few sentences space exploration.",
+      "max_new_tokens": 94,
+      "min_new_tokens": 47,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738734.5088186
+    },
+    {
+      "request_id": "small_286",
+      "prompt": "Briefly discuss cryptography.",
+      "max_new_tokens": 73,
+      "min_new_tokens": 36,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738734.6088185
+    },
+    {
+      "request_id": "small_287",
+      "prompt": "Give a brief explanation of artificial intelligence.",
+      "max_new_tokens": 71,
+      "min_new_tokens": 35,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738734.7088184
+    },
+    {
+      "request_id": "small_288",
+      "prompt": "Write a short summary about quantum computing.",
+      "max_new_tokens": 122,
+      "min_new_tokens": 61,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738734.8088183
+    },
+    {
+      "request_id": "small_289",
+      "prompt": "Briefly discuss cryptography.",
+      "max_new_tokens": 127,
+      "min_new_tokens": 63,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738734.9088182
+    },
+    {
+      "request_id": "small_290",
+      "prompt": "Describe in a few sentences cryptography.",
+      "max_new_tokens": 124,
+      "min_new_tokens": 62,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738735.0088181
+    },
+    {
+      "request_id": "small_291",
+      "prompt": "Write a short summary about machine learning.",
+      "max_new_tokens": 81,
+      "min_new_tokens": 40,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738735.108818
+    },
+    {
+      "request_id": "small_292",
+      "prompt": "Write a short summary about neural networks.",
+      "max_new_tokens": 120,
+      "min_new_tokens": 60,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738735.208818
+    },
+    {
+      "request_id": "small_293",
+      "prompt": "Provide a concise overview of artificial intelligence.",
+      "max_new_tokens": 98,
+      "min_new_tokens": 49,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738735.3088179
+    },
+    {
+      "request_id": "small_294",
+      "prompt": "Give a brief explanation of cryptography.",
+      "max_new_tokens": 68,
+      "min_new_tokens": 34,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738735.4088178
+    },
+    {
+      "request_id": "small_295",
+      "prompt": "Summarize the key points about machine learning.",
+      "max_new_tokens": 80,
+      "min_new_tokens": 40,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738735.5088177
+    },
+    {
+      "request_id": "small_296",
+      "prompt": "Provide a concise overview of quantum computing.",
+      "max_new_tokens": 124,
+      "min_new_tokens": 62,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738735.6088176
+    },
+    {
+      "request_id": "small_297",
+      "prompt": "Write a short summary about distributed systems.",
+      "max_new_tokens": 117,
+      "min_new_tokens": 58,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738735.7088175
+    },
+    {
+      "request_id": "small_298",
+      "prompt": "Describe in a few sentences quantum computing.",
+      "max_new_tokens": 102,
+      "min_new_tokens": 51,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738735.8088174
+    },
+    {
+      "request_id": "small_299",
+      "prompt": "Give a brief explanation of renewable energy.",
+      "max_new_tokens": 101,
+      "min_new_tokens": 50,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738735.9088173
+    },
+    {
+      "request_id": "small_300",
+      "prompt": "Summarize the key points about machine learning.",
+      "max_new_tokens": 121,
+      "min_new_tokens": 60,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738736.0088172
+    },
+    {
+      "request_id": "small_301",
+      "prompt": "Briefly discuss space exploration.",
+      "max_new_tokens": 105,
+      "min_new_tokens": 52,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738736.108817
+    },
+    {
+      "request_id": "small_302",
+      "prompt": "Describe in a few sentences cryptography.",
+      "max_new_tokens": 101,
+      "min_new_tokens": 50,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738736.208817
+    },
+    {
+      "request_id": "small_303",
+      "prompt": "Provide a concise overview of cryptography.",
+      "max_new_tokens": 106,
+      "min_new_tokens": 53,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738736.308817
+    },
+    {
+      "request_id": "small_304",
+      "prompt": "In a paragraph, explain space exploration.",
+      "max_new_tokens": 108,
+      "min_new_tokens": 54,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738736.4088168
+    },
+    {
+      "request_id": "small_305",
+      "prompt": "Provide a concise overview of artificial intelligence.",
+      "max_new_tokens": 67,
+      "min_new_tokens": 33,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738736.5088167
+    },
+    {
+      "request_id": "small_306",
+      "prompt": "Describe in a few sentences cryptography.",
+      "max_new_tokens": 99,
+      "min_new_tokens": 49,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738736.6088166
+    },
+    {
+      "request_id": "small_307",
+      "prompt": "Briefly discuss cryptography.",
+      "max_new_tokens": 79,
+      "min_new_tokens": 39,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738736.7088165
+    },
+    {
+      "request_id": "small_308",
+      "prompt": "Explain the concept of cryptography.",
+      "max_new_tokens": 64,
+      "min_new_tokens": 32,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738736.8088164
+    },
+    {
+      "request_id": "small_309",
+      "prompt": "Explain the concept of machine learning.",
+      "max_new_tokens": 92,
+      "min_new_tokens": 46,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738736.9088163
+    },
+    {
+      "request_id": "small_310",
+      "prompt": "Give a brief explanation of renewable energy.",
+      "max_new_tokens": 121,
+      "min_new_tokens": 60,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738737.0088162
+    },
+    {
+      "request_id": "small_311",
+      "prompt": "Give a brief explanation of machine learning.",
+      "max_new_tokens": 127,
+      "min_new_tokens": 63,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738737.1088161
+    },
+    {
+      "request_id": "small_312",
+      "prompt": "Write a short summary about quantum computing.",
+      "max_new_tokens": 78,
+      "min_new_tokens": 39,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738737.208816
+    },
+    {
+      "request_id": "small_313",
+      "prompt": "Describe in a few sentences machine learning.",
+      "max_new_tokens": 88,
+      "min_new_tokens": 44,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738737.308816
+    },
+    {
+      "request_id": "small_314",
+      "prompt": "Summarize the key points about distributed systems.",
+      "max_new_tokens": 93,
+      "min_new_tokens": 46,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738737.4088159
+    },
+    {
+      "request_id": "small_315",
+      "prompt": "Briefly discuss cryptography.",
+      "max_new_tokens": 82,
+      "min_new_tokens": 41,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738737.5088158
+    },
+    {
+      "request_id": "small_316",
+      "prompt": "In a paragraph, explain cryptography.",
+      "max_new_tokens": 67,
+      "min_new_tokens": 33,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738737.6088157
+    },
+    {
+      "request_id": "small_317",
+      "prompt": "Write a short summary about renewable energy.",
+      "max_new_tokens": 94,
+      "min_new_tokens": 47,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738737.7088156
+    },
+    {
+      "request_id": "small_318",
+      "prompt": "Summarize the key points about space exploration.",
+      "max_new_tokens": 91,
+      "min_new_tokens": 45,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738737.8088155
+    },
+    {
+      "request_id": "small_319",
+      "prompt": "Explain the concept of renewable energy.",
+      "max_new_tokens": 112,
+      "min_new_tokens": 56,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738737.9088154
+    },
+    {
+      "request_id": "small_320",
+      "prompt": "Summarize the key points about quantum computing.",
+      "max_new_tokens": 73,
+      "min_new_tokens": 36,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738738.0088153
+    },
+    {
+      "request_id": "small_321",
+      "prompt": "Describe in a few sentences biotechnology.",
+      "max_new_tokens": 109,
+      "min_new_tokens": 54,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738738.1088152
+    },
+    {
+      "request_id": "small_322",
+      "prompt": "Briefly discuss quantum computing.",
+      "max_new_tokens": 117,
+      "min_new_tokens": 58,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738738.208815
+    },
+    {
+      "request_id": "small_323",
+      "prompt": "Briefly discuss distributed systems.",
+      "max_new_tokens": 96,
+      "min_new_tokens": 48,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738738.308815
+    },
+    {
+      "request_id": "small_324",
+      "prompt": "Write a short summary about cryptography.",
+      "max_new_tokens": 77,
+      "min_new_tokens": 38,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738738.408815
+    },
+    {
+      "request_id": "small_325",
+      "prompt": "Briefly discuss climate change.",
+      "max_new_tokens": 66,
+      "min_new_tokens": 33,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738738.5088148
+    },
+    {
+      "request_id": "small_326",
+      "prompt": "Briefly discuss artificial intelligence.",
+      "max_new_tokens": 68,
+      "min_new_tokens": 34,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738738.6088147
+    },
+    {
+      "request_id": "small_327",
+      "prompt": "Write a short summary about climate change.",
+      "max_new_tokens": 73,
+      "min_new_tokens": 36,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738738.7088146
+    },
+    {
+      "request_id": "small_328",
+      "prompt": "In a paragraph, explain cryptography.",
+      "max_new_tokens": 78,
+      "min_new_tokens": 39,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738738.8088145
+    },
+    {
+      "request_id": "small_329",
+      "prompt": "Write a short summary about renewable energy.",
+      "max_new_tokens": 91,
+      "min_new_tokens": 45,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738738.9088144
+    },
+    {
+      "request_id": "small_330",
+      "prompt": "Provide a concise overview of renewable energy.",
+      "max_new_tokens": 80,
+      "min_new_tokens": 40,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738739.0088143
+    },
+    {
+      "request_id": "small_331",
+      "prompt": "Briefly discuss distributed systems.",
+      "max_new_tokens": 113,
+      "min_new_tokens": 56,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738739.1088142
+    },
+    {
+      "request_id": "small_332",
+      "prompt": "Describe in a few sentences climate change.",
+      "max_new_tokens": 85,
+      "min_new_tokens": 42,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738739.2088141
+    },
+    {
+      "request_id": "small_333",
+      "prompt": "Write a short summary about neural networks.",
+      "max_new_tokens": 103,
+      "min_new_tokens": 51,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738739.308814
+    },
+    {
+      "request_id": "small_334",
+      "prompt": "Write a short summary about biotechnology.",
+      "max_new_tokens": 127,
+      "min_new_tokens": 63,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738739.408814
+    },
+    {
+      "request_id": "small_335",
+      "prompt": "Describe in a few sentences climate change.",
+      "max_new_tokens": 70,
+      "min_new_tokens": 35,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738739.5088139
+    },
+    {
+      "request_id": "small_336",
+      "prompt": "Give a brief explanation of artificial intelligence.",
+      "max_new_tokens": 93,
+      "min_new_tokens": 46,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738739.6088138
+    },
+    {
+      "request_id": "small_337",
+      "prompt": "In a paragraph, explain neural networks.",
+      "max_new_tokens": 112,
+      "min_new_tokens": 56,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738739.7088137
+    },
+    {
+      "request_id": "small_338",
+      "prompt": "Provide a concise overview of renewable energy.",
+      "max_new_tokens": 64,
+      "min_new_tokens": 32,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738739.8088136
+    },
+    {
+      "request_id": "small_339",
+      "prompt": "Summarize the key points about space exploration.",
+      "max_new_tokens": 76,
+      "min_new_tokens": 38,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738739.9088135
+    },
+    {
+      "request_id": "small_340",
+      "prompt": "Briefly discuss distributed systems.",
+      "max_new_tokens": 109,
+      "min_new_tokens": 54,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738740.0088134
+    },
+    {
+      "request_id": "small_341",
+      "prompt": "Briefly discuss biotechnology.",
+      "max_new_tokens": 101,
+      "min_new_tokens": 50,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738740.1088133
+    },
+    {
+      "request_id": "small_342",
+      "prompt": "Provide a concise overview of renewable energy.",
+      "max_new_tokens": 107,
+      "min_new_tokens": 53,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738740.2088132
+    },
+    {
+      "request_id": "small_343",
+      "prompt": "Describe in a few sentences artificial intelligence.",
+      "max_new_tokens": 66,
+      "min_new_tokens": 33,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738740.308813
+    },
+    {
+      "request_id": "small_344",
+      "prompt": "Provide a concise overview of climate change.",
+      "max_new_tokens": 89,
+      "min_new_tokens": 44,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738740.408813
+    },
+    {
+      "request_id": "small_345",
+      "prompt": "Explain the concept of quantum computing.",
+      "max_new_tokens": 75,
+      "min_new_tokens": 37,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738740.508813
+    },
+    {
+      "request_id": "small_346",
+      "prompt": "Describe in a few sentences space exploration.",
+      "max_new_tokens": 114,
+      "min_new_tokens": 57,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738740.6088128
+    },
+    {
+      "request_id": "small_347",
+      "prompt": "Write a short summary about space exploration.",
+      "max_new_tokens": 128,
+      "min_new_tokens": 64,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738740.7088127
+    },
+    {
+      "request_id": "small_348",
+      "prompt": "Explain the concept of climate change.",
+      "max_new_tokens": 98,
+      "min_new_tokens": 49,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738740.8088126
+    },
+    {
+      "request_id": "small_349",
+      "prompt": "Describe in a few sentences climate change.",
+      "max_new_tokens": 125,
+      "min_new_tokens": 62,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738740.9088125
+    },
+    {
+      "request_id": "small_350",
+      "prompt": "Describe in a few sentences biotechnology.",
+      "max_new_tokens": 98,
+      "min_new_tokens": 49,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738741.0088124
+    },
+    {
+      "request_id": "small_351",
+      "prompt": "Describe in a few sentences artificial intelligence.",
+      "max_new_tokens": 125,
+      "min_new_tokens": 62,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738741.1088123
+    },
+    {
+      "request_id": "small_352",
+      "prompt": "Write a short summary about quantum computing.",
+      "max_new_tokens": 79,
+      "min_new_tokens": 39,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738741.2088122
+    },
+    {
+      "request_id": "small_353",
+      "prompt": "Provide a concise overview of machine learning.",
+      "max_new_tokens": 99,
+      "min_new_tokens": 49,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738741.3088121
+    },
+    {
+      "request_id": "small_354",
+      "prompt": "Write a short summary about biotechnology.",
+      "max_new_tokens": 67,
+      "min_new_tokens": 33,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738741.408812
+    },
+    {
+      "request_id": "small_355",
+      "prompt": "Describe in a few sentences neural networks.",
+      "max_new_tokens": 72,
+      "min_new_tokens": 36,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738741.508812
+    },
+    {
+      "request_id": "small_356",
+      "prompt": "Explain the concept of machine learning.",
+      "max_new_tokens": 109,
+      "min_new_tokens": 54,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738741.6088119
+    },
+    {
+      "request_id": "small_357",
+      "prompt": "Explain the concept of climate change.",
+      "max_new_tokens": 95,
+      "min_new_tokens": 47,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738741.7088118
+    },
+    {
+      "request_id": "small_358",
+      "prompt": "Write a short summary about renewable energy.",
+      "max_new_tokens": 66,
+      "min_new_tokens": 33,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738741.8088117
+    },
+    {
+      "request_id": "small_359",
+      "prompt": "Describe in a few sentences renewable energy.",
+      "max_new_tokens": 110,
+      "min_new_tokens": 55,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738741.9088116
+    },
+    {
+      "request_id": "small_360",
+      "prompt": "Briefly discuss climate change.",
+      "max_new_tokens": 115,
+      "min_new_tokens": 57,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738742.0088115
+    },
+    {
+      "request_id": "small_361",
+      "prompt": "Explain the concept of artificial intelligence.",
+      "max_new_tokens": 100,
+      "min_new_tokens": 50,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738742.1088114
+    },
+    {
+      "request_id": "small_362",
+      "prompt": "Briefly discuss quantum computing.",
+      "max_new_tokens": 127,
+      "min_new_tokens": 63,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738742.2088113
+    },
+    {
+      "request_id": "small_363",
+      "prompt": "Provide a concise overview of renewable energy.",
+      "max_new_tokens": 117,
+      "min_new_tokens": 58,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738742.3088112
+    },
+    {
+      "request_id": "small_364",
+      "prompt": "Write a short summary about renewable energy.",
+      "max_new_tokens": 119,
+      "min_new_tokens": 59,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738742.408811
+    },
+    {
+      "request_id": "small_365",
+      "prompt": "Explain the concept of artificial intelligence.",
+      "max_new_tokens": 98,
+      "min_new_tokens": 49,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738742.508811
+    },
+    {
+      "request_id": "small_366",
+      "prompt": "Summarize the key points about machine learning.",
+      "max_new_tokens": 83,
+      "min_new_tokens": 41,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738742.608811
+    },
+    {
+      "request_id": "small_367",
+      "prompt": "Give a brief explanation of neural networks.",
+      "max_new_tokens": 128,
+      "min_new_tokens": 64,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738742.7088108
+    },
+    {
+      "request_id": "small_368",
+      "prompt": "Summarize the key points about machine learning.",
+      "max_new_tokens": 84,
+      "min_new_tokens": 42,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738742.8088107
+    },
+    {
+      "request_id": "small_369",
+      "prompt": "Provide a concise overview of distributed systems.",
+      "max_new_tokens": 72,
+      "min_new_tokens": 36,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738742.9088106
+    },
+    {
+      "request_id": "small_370",
+      "prompt": "Explain the concept of artificial intelligence.",
+      "max_new_tokens": 93,
+      "min_new_tokens": 46,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738743.0088105
+    },
+    {
+      "request_id": "small_371",
+      "prompt": "Summarize the key points about machine learning.",
+      "max_new_tokens": 100,
+      "min_new_tokens": 50,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738743.1088104
+    },
+    {
+      "request_id": "small_372",
+      "prompt": "In a paragraph, explain artificial intelligence.",
+      "max_new_tokens": 67,
+      "min_new_tokens": 33,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738743.2088103
+    },
+    {
+      "request_id": "small_373",
+      "prompt": "Provide a concise overview of biotechnology.",
+      "max_new_tokens": 117,
+      "min_new_tokens": 58,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738743.3088102
+    },
+    {
+      "request_id": "small_374",
+      "prompt": "Provide a concise overview of climate change.",
+      "max_new_tokens": 70,
+      "min_new_tokens": 35,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738743.4088101
+    },
+    {
+      "request_id": "small_375",
+      "prompt": "Give a brief explanation of renewable energy.",
+      "max_new_tokens": 119,
+      "min_new_tokens": 59,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738743.50881
+    },
+    {
+      "request_id": "small_376",
+      "prompt": "Briefly discuss climate change.",
+      "max_new_tokens": 112,
+      "min_new_tokens": 56,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738743.60881
+    },
+    {
+      "request_id": "small_377",
+      "prompt": "Explain the concept of renewable energy.",
+      "max_new_tokens": 97,
+      "min_new_tokens": 48,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738743.7088099
+    },
+    {
+      "request_id": "small_378",
+      "prompt": "Summarize the key points about biotechnology.",
+      "max_new_tokens": 125,
+      "min_new_tokens": 62,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738743.8088098
+    },
+    {
+      "request_id": "small_379",
+      "prompt": "Briefly discuss space exploration.",
+      "max_new_tokens": 87,
+      "min_new_tokens": 43,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738743.9088097
+    },
+    {
+      "request_id": "small_380",
+      "prompt": "Write a short summary about machine learning.",
+      "max_new_tokens": 65,
+      "min_new_tokens": 32,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738744.0088096
+    },
+    {
+      "request_id": "small_381",
+      "prompt": "Provide a concise overview of cryptography.",
+      "max_new_tokens": 79,
+      "min_new_tokens": 39,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738744.1088095
+    },
+    {
+      "request_id": "small_382",
+      "prompt": "In a paragraph, explain space exploration.",
+      "max_new_tokens": 121,
+      "min_new_tokens": 60,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738744.2088094
+    },
+    {
+      "request_id": "small_383",
+      "prompt": "Write a short summary about machine learning.",
+      "max_new_tokens": 110,
+      "min_new_tokens": 55,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738744.3088093
+    },
+    {
+      "request_id": "small_384",
+      "prompt": "Give a brief explanation of cryptography.",
+      "max_new_tokens": 104,
+      "min_new_tokens": 52,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738744.4088092
+    },
+    {
+      "request_id": "small_385",
+      "prompt": "Describe in a few sentences space exploration.",
+      "max_new_tokens": 64,
+      "min_new_tokens": 32,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738744.508809
+    },
+    {
+      "request_id": "small_386",
+      "prompt": "In a paragraph, explain machine learning.",
+      "max_new_tokens": 64,
+      "min_new_tokens": 32,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738744.608809
+    },
+    {
+      "request_id": "small_387",
+      "prompt": "Summarize the key points about quantum computing.",
+      "max_new_tokens": 93,
+      "min_new_tokens": 46,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738744.708809
+    },
+    {
+      "request_id": "small_388",
+      "prompt": "Describe in a few sentences neural networks.",
+      "max_new_tokens": 108,
+      "min_new_tokens": 54,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738744.8088088
+    },
+    {
+      "request_id": "small_389",
+      "prompt": "Provide a concise overview of cryptography.",
+      "max_new_tokens": 121,
+      "min_new_tokens": 60,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738744.9088087
+    },
+    {
+      "request_id": "small_390",
+      "prompt": "Describe in a few sentences renewable energy.",
+      "max_new_tokens": 95,
+      "min_new_tokens": 47,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738745.0088086
+    },
+    {
+      "request_id": "small_391",
+      "prompt": "Briefly discuss biotechnology.",
+      "max_new_tokens": 82,
+      "min_new_tokens": 41,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738745.1088085
+    },
+    {
+      "request_id": "small_392",
+      "prompt": "Briefly discuss neural networks.",
+      "max_new_tokens": 86,
+      "min_new_tokens": 43,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738745.2088084
+    },
+    {
+      "request_id": "small_393",
+      "prompt": "Describe in a few sentences biotechnology.",
+      "max_new_tokens": 107,
+      "min_new_tokens": 53,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738745.3088083
+    },
+    {
+      "request_id": "small_394",
+      "prompt": "Provide a concise overview of distributed systems.",
+      "max_new_tokens": 98,
+      "min_new_tokens": 49,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738745.4088082
+    },
+    {
+      "request_id": "small_395",
+      "prompt": "Provide a concise overview of neural networks.",
+      "max_new_tokens": 125,
+      "min_new_tokens": 62,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738745.5088081
+    },
+    {
+      "request_id": "small_396",
+      "prompt": "In a paragraph, explain distributed systems.",
+      "max_new_tokens": 103,
+      "min_new_tokens": 51,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738745.608808
+    },
+    {
+      "request_id": "small_397",
+      "prompt": "Explain the concept of machine learning.",
+      "max_new_tokens": 116,
+      "min_new_tokens": 58,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738745.708808
+    },
+    {
+      "request_id": "small_398",
+      "prompt": "Describe in a few sentences neural networks.",
+      "max_new_tokens": 126,
+      "min_new_tokens": 63,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738745.8088078
+    },
+    {
+      "request_id": "small_399",
+      "prompt": "In a paragraph, explain neural networks.",
+      "max_new_tokens": 113,
+      "min_new_tokens": 56,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738745.9088078
+    },
+    {
+      "request_id": "small_400",
+      "prompt": "Write a short summary about quantum computing.",
+      "max_new_tokens": 77,
+      "min_new_tokens": 38,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738746.0088077
+    },
+    {
+      "request_id": "small_401",
+      "prompt": "Provide a concise overview of renewable energy.",
+      "max_new_tokens": 125,
+      "min_new_tokens": 62,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738746.1088076
+    },
+    {
+      "request_id": "small_402",
+      "prompt": "Summarize the key points about distributed systems.",
+      "max_new_tokens": 108,
+      "min_new_tokens": 54,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738746.2088075
+    },
+    {
+      "request_id": "small_403",
+      "prompt": "Briefly discuss neural networks.",
+      "max_new_tokens": 96,
+      "min_new_tokens": 48,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738746.3088074
+    },
+    {
+      "request_id": "small_404",
+      "prompt": "Briefly discuss artificial intelligence.",
+      "max_new_tokens": 89,
+      "min_new_tokens": 44,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738746.4088073
+    },
+    {
+      "request_id": "small_405",
+      "prompt": "Provide a concise overview of cryptography.",
+      "max_new_tokens": 70,
+      "min_new_tokens": 35,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738746.5088072
+    },
+    {
+      "request_id": "small_406",
+      "prompt": "Provide a concise overview of space exploration.",
+      "max_new_tokens": 64,
+      "min_new_tokens": 32,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738746.608807
+    },
+    {
+      "request_id": "small_407",
+      "prompt": "Describe in a few sentences artificial intelligence.",
+      "max_new_tokens": 109,
+      "min_new_tokens": 54,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738746.708807
+    },
+    {
+      "request_id": "small_408",
+      "prompt": "Explain the concept of renewable energy.",
+      "max_new_tokens": 124,
+      "min_new_tokens": 62,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738746.808807
+    },
+    {
+      "request_id": "small_409",
+      "prompt": "Summarize the key points about quantum computing.",
+      "max_new_tokens": 84,
+      "min_new_tokens": 42,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738746.9088068
+    },
+    {
+      "request_id": "small_410",
+      "prompt": "Explain the concept of distributed systems.",
+      "max_new_tokens": 85,
+      "min_new_tokens": 42,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738747.0088067
+    },
+    {
+      "request_id": "small_411",
+      "prompt": "Explain the concept of climate change.",
+      "max_new_tokens": 108,
+      "min_new_tokens": 54,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738747.1088066
+    },
+    {
+      "request_id": "small_412",
+      "prompt": "Give a brief explanation of artificial intelligence.",
+      "max_new_tokens": 109,
+      "min_new_tokens": 54,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738747.2088065
+    },
+    {
+      "request_id": "small_413",
+      "prompt": "Explain the concept of neural networks.",
+      "max_new_tokens": 99,
+      "min_new_tokens": 49,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738747.3088064
+    },
+    {
+      "request_id": "small_414",
+      "prompt": "In a paragraph, explain quantum computing.",
+      "max_new_tokens": 84,
+      "min_new_tokens": 42,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738747.4088063
+    },
+    {
+      "request_id": "small_415",
+      "prompt": "In a paragraph, explain biotechnology.",
+      "max_new_tokens": 91,
+      "min_new_tokens": 45,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738747.5088062
+    },
+    {
+      "request_id": "small_416",
+      "prompt": "Write a short summary about renewable energy.",
+      "max_new_tokens": 128,
+      "min_new_tokens": 64,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738747.6088061
+    },
+    {
+      "request_id": "small_417",
+      "prompt": "Briefly discuss neural networks.",
+      "max_new_tokens": 126,
+      "min_new_tokens": 63,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738747.708806
+    },
+    {
+      "request_id": "small_418",
+      "prompt": "Write a short summary about quantum computing.",
+      "max_new_tokens": 75,
+      "min_new_tokens": 37,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738747.808806
+    },
+    {
+      "request_id": "small_419",
+      "prompt": "Provide a concise overview of renewable energy.",
+      "max_new_tokens": 93,
+      "min_new_tokens": 46,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738747.9088058
+    },
+    {
+      "request_id": "small_420",
+      "prompt": "In a paragraph, explain climate change.",
+      "max_new_tokens": 96,
+      "min_new_tokens": 48,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738748.0088058
+    },
+    {
+      "request_id": "small_421",
+      "prompt": "Write a short summary about climate change.",
+      "max_new_tokens": 69,
+      "min_new_tokens": 34,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738748.1088057
+    },
+    {
+      "request_id": "small_422",
+      "prompt": "In a paragraph, explain space exploration.",
+      "max_new_tokens": 87,
+      "min_new_tokens": 43,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738748.2088056
+    },
+    {
+      "request_id": "small_423",
+      "prompt": "In a paragraph, explain space exploration.",
+      "max_new_tokens": 99,
+      "min_new_tokens": 49,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738748.3088055
+    },
+    {
+      "request_id": "small_424",
+      "prompt": "Summarize the key points about cryptography.",
+      "max_new_tokens": 111,
+      "min_new_tokens": 55,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738748.4088054
+    },
+    {
+      "request_id": "small_425",
+      "prompt": "Explain the concept of distributed systems.",
+      "max_new_tokens": 124,
+      "min_new_tokens": 62,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738748.5088053
+    },
+    {
+      "request_id": "small_426",
+      "prompt": "Summarize the key points about cryptography.",
+      "max_new_tokens": 90,
+      "min_new_tokens": 45,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738748.6088052
+    },
+    {
+      "request_id": "small_427",
+      "prompt": "Describe in a few sentences renewable energy.",
+      "max_new_tokens": 87,
+      "min_new_tokens": 43,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738748.708805
+    },
+    {
+      "request_id": "small_428",
+      "prompt": "Provide a concise overview of quantum computing.",
+      "max_new_tokens": 84,
+      "min_new_tokens": 42,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738748.808805
+    },
+    {
+      "request_id": "small_429",
+      "prompt": "Explain the concept of distributed systems.",
+      "max_new_tokens": 110,
+      "min_new_tokens": 55,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738748.908805
+    },
+    {
+      "request_id": "small_430",
+      "prompt": "Summarize the key points about machine learning.",
+      "max_new_tokens": 81,
+      "min_new_tokens": 40,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738749.0088048
+    },
+    {
+      "request_id": "small_431",
+      "prompt": "Describe in a few sentences neural networks.",
+      "max_new_tokens": 119,
+      "min_new_tokens": 59,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738749.1088047
+    },
+    {
+      "request_id": "small_432",
+      "prompt": "Provide a concise overview of space exploration.",
+      "max_new_tokens": 110,
+      "min_new_tokens": 55,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738749.2088046
+    },
+    {
+      "request_id": "small_433",
+      "prompt": "Give a brief explanation of space exploration.",
+      "max_new_tokens": 75,
+      "min_new_tokens": 37,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738749.3088045
+    },
+    {
+      "request_id": "small_434",
+      "prompt": "In a paragraph, explain machine learning.",
+      "max_new_tokens": 118,
+      "min_new_tokens": 59,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738749.4088044
+    },
+    {
+      "request_id": "small_435",
+      "prompt": "Describe in a few sentences space exploration.",
+      "max_new_tokens": 65,
+      "min_new_tokens": 32,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738749.5088043
+    },
+    {
+      "request_id": "small_436",
+      "prompt": "In a paragraph, explain cryptography.",
+      "max_new_tokens": 69,
+      "min_new_tokens": 34,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738749.6088042
+    },
+    {
+      "request_id": "small_437",
+      "prompt": "Describe in a few sentences artificial intelligence.",
+      "max_new_tokens": 88,
+      "min_new_tokens": 44,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738749.7088041
+    },
+    {
+      "request_id": "small_438",
+      "prompt": "Provide a concise overview of biotechnology.",
+      "max_new_tokens": 88,
+      "min_new_tokens": 44,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738749.808804
+    },
+    {
+      "request_id": "small_439",
+      "prompt": "Summarize the key points about machine learning.",
+      "max_new_tokens": 80,
+      "min_new_tokens": 40,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738749.908804
+    },
+    {
+      "request_id": "small_440",
+      "prompt": "Summarize the key points about neural networks.",
+      "max_new_tokens": 118,
+      "min_new_tokens": 59,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738750.0088038
+    },
+    {
+      "request_id": "small_441",
+      "prompt": "Give a brief explanation of artificial intelligence.",
+      "max_new_tokens": 85,
+      "min_new_tokens": 42,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738750.1088037
+    },
+    {
+      "request_id": "small_442",
+      "prompt": "Explain the concept of neural networks.",
+      "max_new_tokens": 127,
+      "min_new_tokens": 63,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738750.2088037
+    },
+    {
+      "request_id": "small_443",
+      "prompt": "Write a short summary about cryptography.",
+      "max_new_tokens": 84,
+      "min_new_tokens": 42,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738750.3088036
+    },
+    {
+      "request_id": "small_444",
+      "prompt": "Summarize the key points about quantum computing.",
+      "max_new_tokens": 112,
+      "min_new_tokens": 56,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738750.4088035
+    },
+    {
+      "request_id": "small_445",
+      "prompt": "Explain the concept of machine learning.",
+      "max_new_tokens": 85,
+      "min_new_tokens": 42,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738750.5088034
+    },
+    {
+      "request_id": "small_446",
+      "prompt": "In a paragraph, explain cryptography.",
+      "max_new_tokens": 81,
+      "min_new_tokens": 40,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738750.6088033
+    },
+    {
+      "request_id": "small_447",
+      "prompt": "Explain the concept of space exploration.",
+      "max_new_tokens": 70,
+      "min_new_tokens": 35,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738750.7088032
+    },
+    {
+      "request_id": "small_448",
+      "prompt": "Provide a concise overview of space exploration.",
+      "max_new_tokens": 79,
+      "min_new_tokens": 39,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738750.808803
+    },
+    {
+      "request_id": "small_449",
+      "prompt": "Provide a concise overview of neural networks.",
+      "max_new_tokens": 64,
+      "min_new_tokens": 32,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738750.908803
+    },
+    {
+      "request_id": "small_450",
+      "prompt": "Describe in a few sentences biotechnology.",
+      "max_new_tokens": 71,
+      "min_new_tokens": 35,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738751.008803
+    },
+    {
+      "request_id": "small_451",
+      "prompt": "Write a short summary about renewable energy.",
+      "max_new_tokens": 74,
+      "min_new_tokens": 37,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738751.1088028
+    },
+    {
+      "request_id": "small_452",
+      "prompt": "Briefly discuss renewable energy.",
+      "max_new_tokens": 126,
+      "min_new_tokens": 63,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738751.2088027
+    },
+    {
+      "request_id": "small_453",
+      "prompt": "Describe in a few sentences artificial intelligence.",
+      "max_new_tokens": 128,
+      "min_new_tokens": 64,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738751.3088026
+    },
+    {
+      "request_id": "small_454",
+      "prompt": "Describe in a few sentences artificial intelligence.",
+      "max_new_tokens": 117,
+      "min_new_tokens": 58,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738751.4088025
+    },
+    {
+      "request_id": "small_455",
+      "prompt": "Describe in a few sentences machine learning.",
+      "max_new_tokens": 82,
+      "min_new_tokens": 41,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738751.5088024
+    },
+    {
+      "request_id": "small_456",
+      "prompt": "Write a short summary about machine learning.",
+      "max_new_tokens": 114,
+      "min_new_tokens": 57,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738751.6088023
+    },
+    {
+      "request_id": "small_457",
+      "prompt": "Give a brief explanation of renewable energy.",
+      "max_new_tokens": 106,
+      "min_new_tokens": 53,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738751.7088022
+    },
+    {
+      "request_id": "small_458",
+      "prompt": "Describe in a few sentences renewable energy.",
+      "max_new_tokens": 74,
+      "min_new_tokens": 37,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738751.8088021
+    },
+    {
+      "request_id": "small_459",
+      "prompt": "Summarize the key points about biotechnology.",
+      "max_new_tokens": 99,
+      "min_new_tokens": 49,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738751.908802
+    },
+    {
+      "request_id": "small_460",
+      "prompt": "Summarize the key points about quantum computing.",
+      "max_new_tokens": 117,
+      "min_new_tokens": 58,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738752.008802
+    },
+    {
+      "request_id": "small_461",
+      "prompt": "Summarize the key points about machine learning.",
+      "max_new_tokens": 68,
+      "min_new_tokens": 34,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738752.1088018
+    },
+    {
+      "request_id": "small_462",
+      "prompt": "In a paragraph, explain artificial intelligence.",
+      "max_new_tokens": 85,
+      "min_new_tokens": 42,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738752.2088017
+    },
+    {
+      "request_id": "small_463",
+      "prompt": "Explain the concept of climate change.",
+      "max_new_tokens": 104,
+      "min_new_tokens": 52,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738752.3088017
+    },
+    {
+      "request_id": "small_464",
+      "prompt": "In a paragraph, explain climate change.",
+      "max_new_tokens": 82,
+      "min_new_tokens": 41,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738752.4088016
+    },
+    {
+      "request_id": "small_465",
+      "prompt": "Briefly discuss neural networks.",
+      "max_new_tokens": 113,
+      "min_new_tokens": 56,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738752.5088015
+    },
+    {
+      "request_id": "small_466",
+      "prompt": "Give a brief explanation of space exploration.",
+      "max_new_tokens": 87,
+      "min_new_tokens": 43,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738752.6088014
+    },
+    {
+      "request_id": "small_467",
+      "prompt": "Summarize the key points about machine learning.",
+      "max_new_tokens": 119,
+      "min_new_tokens": 59,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738752.7088013
+    },
+    {
+      "request_id": "small_468",
+      "prompt": "Explain the concept of distributed systems.",
+      "max_new_tokens": 74,
+      "min_new_tokens": 37,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738752.8088012
+    },
+    {
+      "request_id": "small_469",
+      "prompt": "Describe in a few sentences renewable energy.",
+      "max_new_tokens": 124,
+      "min_new_tokens": 62,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738752.908801
+    },
+    {
+      "request_id": "small_470",
+      "prompt": "In a paragraph, explain artificial intelligence.",
+      "max_new_tokens": 98,
+      "min_new_tokens": 49,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738753.008801
+    },
+    {
+      "request_id": "small_471",
+      "prompt": "Give a brief explanation of biotechnology.",
+      "max_new_tokens": 99,
+      "min_new_tokens": 49,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738753.108801
+    },
+    {
+      "request_id": "small_472",
+      "prompt": "In a paragraph, explain climate change.",
+      "max_new_tokens": 67,
+      "min_new_tokens": 33,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738753.2088008
+    },
+    {
+      "request_id": "small_473",
+      "prompt": "Describe in a few sentences distributed systems.",
+      "max_new_tokens": 116,
+      "min_new_tokens": 58,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738753.3088007
+    },
+    {
+      "request_id": "small_474",
+      "prompt": "Explain the concept of distributed systems.",
+      "max_new_tokens": 65,
+      "min_new_tokens": 32,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738753.4088006
+    },
+    {
+      "request_id": "small_475",
+      "prompt": "Give a brief explanation of distributed systems.",
+      "max_new_tokens": 104,
+      "min_new_tokens": 52,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738753.5088005
+    },
+    {
+      "request_id": "small_476",
+      "prompt": "Explain the concept of space exploration.",
+      "max_new_tokens": 105,
+      "min_new_tokens": 52,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738753.6088004
+    },
+    {
+      "request_id": "small_477",
+      "prompt": "Write a short summary about climate change.",
+      "max_new_tokens": 101,
+      "min_new_tokens": 50,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738753.7088003
+    },
+    {
+      "request_id": "small_478",
+      "prompt": "Describe in a few sentences distributed systems.",
+      "max_new_tokens": 83,
+      "min_new_tokens": 41,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738753.8088002
+    },
+    {
+      "request_id": "small_479",
+      "prompt": "Briefly discuss renewable energy.",
+      "max_new_tokens": 124,
+      "min_new_tokens": 62,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738753.9088001
+    },
+    {
+      "request_id": "small_480",
+      "prompt": "Provide a concise overview of biotechnology.",
+      "max_new_tokens": 117,
+      "min_new_tokens": 58,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738754.0088
+    },
+    {
+      "request_id": "small_481",
+      "prompt": "Write a short summary about quantum computing.",
+      "max_new_tokens": 94,
+      "min_new_tokens": 47,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738754.1088
+    },
+    {
+      "request_id": "small_482",
+      "prompt": "Write a short summary about space exploration.",
+      "max_new_tokens": 84,
+      "min_new_tokens": 42,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738754.2087998
+    },
+    {
+      "request_id": "small_483",
+      "prompt": "Describe in a few sentences cryptography.",
+      "max_new_tokens": 94,
+      "min_new_tokens": 47,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738754.3087997
+    },
+    {
+      "request_id": "small_484",
+      "prompt": "Write a short summary about cryptography.",
+      "max_new_tokens": 126,
+      "min_new_tokens": 63,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738754.4087996
+    },
+    {
+      "request_id": "small_485",
+      "prompt": "Give a brief explanation of cryptography.",
+      "max_new_tokens": 109,
+      "min_new_tokens": 54,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738754.5087996
+    },
+    {
+      "request_id": "small_486",
+      "prompt": "Provide a concise overview of distributed systems.",
+      "max_new_tokens": 103,
+      "min_new_tokens": 51,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738754.6087995
+    },
+    {
+      "request_id": "small_487",
+      "prompt": "Describe in a few sentences renewable energy.",
+      "max_new_tokens": 114,
+      "min_new_tokens": 57,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738754.7087994
+    },
+    {
+      "request_id": "small_488",
+      "prompt": "Briefly discuss neural networks.",
+      "max_new_tokens": 65,
+      "min_new_tokens": 32,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738754.8087993
+    },
+    {
+      "request_id": "small_489",
+      "prompt": "Provide a concise overview of distributed systems.",
+      "max_new_tokens": 92,
+      "min_new_tokens": 46,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738754.9087992
+    },
+    {
+      "request_id": "small_490",
+      "prompt": "Give a brief explanation of biotechnology.",
+      "max_new_tokens": 80,
+      "min_new_tokens": 40,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738755.008799
+    },
+    {
+      "request_id": "small_491",
+      "prompt": "Summarize the key points about artificial intelligence.",
+      "max_new_tokens": 115,
+      "min_new_tokens": 57,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738755.108799
+    },
+    {
+      "request_id": "small_492",
+      "prompt": "Summarize the key points about biotechnology.",
+      "max_new_tokens": 86,
+      "min_new_tokens": 43,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738755.208799
+    },
+    {
+      "request_id": "small_493",
+      "prompt": "Explain the concept of cryptography.",
+      "max_new_tokens": 123,
+      "min_new_tokens": 61,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738755.3087988
+    },
+    {
+      "request_id": "small_494",
+      "prompt": "Summarize the key points about machine learning.",
+      "max_new_tokens": 120,
+      "min_new_tokens": 60,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738755.4087987
+    },
+    {
+      "request_id": "small_495",
+      "prompt": "Briefly discuss climate change.",
+      "max_new_tokens": 74,
+      "min_new_tokens": 37,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738755.5087986
+    },
+    {
+      "request_id": "small_496",
+      "prompt": "Briefly discuss renewable energy.",
+      "max_new_tokens": 64,
+      "min_new_tokens": 32,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738755.6087985
+    },
+    {
+      "request_id": "small_497",
+      "prompt": "Write a short summary about biotechnology.",
+      "max_new_tokens": 73,
+      "min_new_tokens": 36,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738755.7087984
+    },
+    {
+      "request_id": "small_498",
+      "prompt": "Explain the concept of space exploration.",
+      "max_new_tokens": 96,
+      "min_new_tokens": 48,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738755.8087983
+    },
+    {
+      "request_id": "small_499",
+      "prompt": "Describe in a few sentences biotechnology.",
+      "max_new_tokens": 115,
+      "min_new_tokens": 57,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738755.9087982
+    },
+    {
+      "request_id": "small_500",
+      "prompt": "Describe in a few sentences climate change.",
+      "max_new_tokens": 76,
+      "min_new_tokens": 38,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738756.0087981
+    },
+    {
+      "request_id": "small_501",
+      "prompt": "Briefly discuss quantum computing.",
+      "max_new_tokens": 110,
+      "min_new_tokens": 55,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738756.108798
+    },
+    {
+      "request_id": "small_502",
+      "prompt": "In a paragraph, explain space exploration.",
+      "max_new_tokens": 68,
+      "min_new_tokens": 34,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738756.208798
+    },
+    {
+      "request_id": "small_503",
+      "prompt": "Briefly discuss neural networks.",
+      "max_new_tokens": 79,
+      "min_new_tokens": 39,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738756.3087978
+    },
+    {
+      "request_id": "small_504",
+      "prompt": "Write a short summary about quantum computing.",
+      "max_new_tokens": 77,
+      "min_new_tokens": 38,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738756.4087977
+    },
+    {
+      "request_id": "small_505",
+      "prompt": "In a paragraph, explain cryptography.",
+      "max_new_tokens": 121,
+      "min_new_tokens": 60,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738756.5087976
+    },
+    {
+      "request_id": "small_506",
+      "prompt": "Describe in a few sentences artificial intelligence.",
+      "max_new_tokens": 125,
+      "min_new_tokens": 62,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738756.6087976
+    },
+    {
+      "request_id": "small_507",
+      "prompt": "Describe in a few sentences space exploration.",
+      "max_new_tokens": 126,
+      "min_new_tokens": 63,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738756.7087975
+    },
+    {
+      "request_id": "small_508",
+      "prompt": "In a paragraph, explain climate change.",
+      "max_new_tokens": 125,
+      "min_new_tokens": 62,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738756.8087974
+    },
+    {
+      "request_id": "small_509",
+      "prompt": "Summarize the key points about space exploration.",
+      "max_new_tokens": 113,
+      "min_new_tokens": 56,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738756.9087973
+    },
+    {
+      "request_id": "small_510",
+      "prompt": "Provide a concise overview of climate change.",
+      "max_new_tokens": 94,
+      "min_new_tokens": 47,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738757.0087972
+    },
+    {
+      "request_id": "small_511",
+      "prompt": "Explain the concept of renewable energy.",
+      "max_new_tokens": 95,
+      "min_new_tokens": 47,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738757.108797
+    },
+    {
+      "request_id": "small_512",
+      "prompt": "Describe in a few sentences artificial intelligence.",
+      "max_new_tokens": 108,
+      "min_new_tokens": 54,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738757.208797
+    },
+    {
+      "request_id": "small_513",
+      "prompt": "Summarize the key points about artificial intelligence.",
+      "max_new_tokens": 80,
+      "min_new_tokens": 40,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738757.308797
+    },
+    {
+      "request_id": "small_514",
+      "prompt": "Explain the concept of neural networks.",
+      "max_new_tokens": 88,
+      "min_new_tokens": 44,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738757.4087968
+    },
+    {
+      "request_id": "small_515",
+      "prompt": "Write a short summary about artificial intelligence.",
+      "max_new_tokens": 97,
+      "min_new_tokens": 48,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738757.5087967
+    },
+    {
+      "request_id": "small_516",
+      "prompt": "Provide a concise overview of artificial intelligence.",
+      "max_new_tokens": 100,
+      "min_new_tokens": 50,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738757.6087966
+    },
+    {
+      "request_id": "small_517",
+      "prompt": "Give a brief explanation of renewable energy.",
+      "max_new_tokens": 113,
+      "min_new_tokens": 56,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738757.7087965
+    },
+    {
+      "request_id": "small_518",
+      "prompt": "Provide a concise overview of quantum computing.",
+      "max_new_tokens": 70,
+      "min_new_tokens": 35,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738757.8087964
+    },
+    {
+      "request_id": "small_519",
+      "prompt": "Give a brief explanation of machine learning.",
+      "max_new_tokens": 127,
+      "min_new_tokens": 63,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738757.9087963
+    },
+    {
+      "request_id": "small_520",
+      "prompt": "Summarize the key points about renewable energy.",
+      "max_new_tokens": 124,
+      "min_new_tokens": 62,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738758.0087962
+    },
+    {
+      "request_id": "small_521",
+      "prompt": "Give a brief explanation of distributed systems.",
+      "max_new_tokens": 90,
+      "min_new_tokens": 45,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738758.1087961
+    },
+    {
+      "request_id": "small_522",
+      "prompt": "Briefly discuss machine learning.",
+      "max_new_tokens": 94,
+      "min_new_tokens": 47,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738758.208796
+    },
+    {
+      "request_id": "small_523",
+      "prompt": "Describe in a few sentences biotechnology.",
+      "max_new_tokens": 116,
+      "min_new_tokens": 58,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738758.308796
+    },
+    {
+      "request_id": "small_524",
+      "prompt": "Summarize the key points about biotechnology.",
+      "max_new_tokens": 95,
+      "min_new_tokens": 47,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738758.4087958
+    },
+    {
+      "request_id": "small_525",
+      "prompt": "Give a brief explanation of space exploration.",
+      "max_new_tokens": 84,
+      "min_new_tokens": 42,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738758.5087957
+    },
+    {
+      "request_id": "small_526",
+      "prompt": "Give a brief explanation of distributed systems.",
+      "max_new_tokens": 83,
+      "min_new_tokens": 41,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738758.6087956
+    },
+    {
+      "request_id": "small_527",
+      "prompt": "Provide a concise overview of artificial intelligence.",
+      "max_new_tokens": 106,
+      "min_new_tokens": 53,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738758.7087955
+    },
+    {
+      "request_id": "small_528",
+      "prompt": "Give a brief explanation of quantum computing.",
+      "max_new_tokens": 92,
+      "min_new_tokens": 46,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738758.8087955
+    },
+    {
+      "request_id": "small_529",
+      "prompt": "Explain the concept of space exploration.",
+      "max_new_tokens": 119,
+      "min_new_tokens": 59,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738758.9087954
+    },
+    {
+      "request_id": "small_530",
+      "prompt": "Give a brief explanation of climate change.",
+      "max_new_tokens": 97,
+      "min_new_tokens": 48,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738759.0087953
+    },
+    {
+      "request_id": "small_531",
+      "prompt": "Explain the concept of space exploration.",
+      "max_new_tokens": 109,
+      "min_new_tokens": 54,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738759.1087952
+    },
+    {
+      "request_id": "small_532",
+      "prompt": "In a paragraph, explain biotechnology.",
+      "max_new_tokens": 68,
+      "min_new_tokens": 34,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738759.208795
+    },
+    {
+      "request_id": "small_533",
+      "prompt": "Describe in a few sentences neural networks.",
+      "max_new_tokens": 66,
+      "min_new_tokens": 33,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738759.308795
+    },
+    {
+      "request_id": "small_534",
+      "prompt": "Give a brief explanation of quantum computing.",
+      "max_new_tokens": 92,
+      "min_new_tokens": 46,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738759.4087949
+    },
+    {
+      "request_id": "small_535",
+      "prompt": "Provide a concise overview of distributed systems.",
+      "max_new_tokens": 88,
+      "min_new_tokens": 44,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738759.5087948
+    },
+    {
+      "request_id": "small_536",
+      "prompt": "Explain the concept of neural networks.",
+      "max_new_tokens": 82,
+      "min_new_tokens": 41,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738759.6087947
+    },
+    {
+      "request_id": "small_537",
+      "prompt": "Give a brief explanation of neural networks.",
+      "max_new_tokens": 113,
+      "min_new_tokens": 56,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738759.7087946
+    },
+    {
+      "request_id": "small_538",
+      "prompt": "Give a brief explanation of neural networks.",
+      "max_new_tokens": 89,
+      "min_new_tokens": 44,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738759.8087945
+    },
+    {
+      "request_id": "small_539",
+      "prompt": "Give a brief explanation of climate change.",
+      "max_new_tokens": 76,
+      "min_new_tokens": 38,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738759.9087944
+    },
+    {
+      "request_id": "small_540",
+      "prompt": "Describe in a few sentences climate change.",
+      "max_new_tokens": 111,
+      "min_new_tokens": 55,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738760.0087943
+    },
+    {
+      "request_id": "small_541",
+      "prompt": "Explain the concept of quantum computing.",
+      "max_new_tokens": 106,
+      "min_new_tokens": 53,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738760.1087942
+    },
+    {
+      "request_id": "small_542",
+      "prompt": "Give a brief explanation of neural networks.",
+      "max_new_tokens": 92,
+      "min_new_tokens": 46,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738760.208794
+    },
+    {
+      "request_id": "small_543",
+      "prompt": "Describe in a few sentences climate change.",
+      "max_new_tokens": 82,
+      "min_new_tokens": 41,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738760.308794
+    },
+    {
+      "request_id": "small_544",
+      "prompt": "Summarize the key points about artificial intelligence.",
+      "max_new_tokens": 112,
+      "min_new_tokens": 56,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738760.408794
+    },
+    {
+      "request_id": "small_545",
+      "prompt": "Summarize the key points about distributed systems.",
+      "max_new_tokens": 64,
+      "min_new_tokens": 32,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738760.5087938
+    },
+    {
+      "request_id": "small_546",
+      "prompt": "Provide a concise overview of machine learning.",
+      "max_new_tokens": 76,
+      "min_new_tokens": 38,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738760.6087937
+    },
+    {
+      "request_id": "small_547",
+      "prompt": "Briefly discuss climate change.",
+      "max_new_tokens": 92,
+      "min_new_tokens": 46,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738760.7087936
+    },
+    {
+      "request_id": "small_548",
+      "prompt": "Provide a concise overview of distributed systems.",
+      "max_new_tokens": 122,
+      "min_new_tokens": 61,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738760.8087935
+    },
+    {
+      "request_id": "small_549",
+      "prompt": "Provide a concise overview of quantum computing.",
+      "max_new_tokens": 77,
+      "min_new_tokens": 38,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738760.9087934
+    },
+    {
+      "request_id": "small_550",
+      "prompt": "Summarize the key points about biotechnology.",
+      "max_new_tokens": 114,
+      "min_new_tokens": 57,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738761.0087934
+    },
+    {
+      "request_id": "small_551",
+      "prompt": "Write a short summary about neural networks.",
+      "max_new_tokens": 85,
+      "min_new_tokens": 42,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738761.1087933
+    },
+    {
+      "request_id": "small_552",
+      "prompt": "Explain the concept of space exploration.",
+      "max_new_tokens": 111,
+      "min_new_tokens": 55,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738761.2087932
+    },
+    {
+      "request_id": "small_553",
+      "prompt": "Write a short summary about machine learning.",
+      "max_new_tokens": 114,
+      "min_new_tokens": 57,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738761.308793
+    },
+    {
+      "request_id": "small_554",
+      "prompt": "Give a brief explanation of quantum computing.",
+      "max_new_tokens": 92,
+      "min_new_tokens": 46,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738761.408793
+    },
+    {
+      "request_id": "small_555",
+      "prompt": "Explain the concept of machine learning.",
+      "max_new_tokens": 82,
+      "min_new_tokens": 41,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738761.5087929
+    },
+    {
+      "request_id": "small_556",
+      "prompt": "Briefly discuss renewable energy.",
+      "max_new_tokens": 105,
+      "min_new_tokens": 52,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738761.6087928
+    },
+    {
+      "request_id": "small_557",
+      "prompt": "Summarize the key points about machine learning.",
+      "max_new_tokens": 67,
+      "min_new_tokens": 33,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738761.7087927
+    },
+    {
+      "request_id": "small_558",
+      "prompt": "Provide a concise overview of cryptography.",
+      "max_new_tokens": 82,
+      "min_new_tokens": 41,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738761.8087926
+    },
+    {
+      "request_id": "small_559",
+      "prompt": "Summarize the key points about machine learning.",
+      "max_new_tokens": 73,
+      "min_new_tokens": 36,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738761.9087925
+    },
+    {
+      "request_id": "small_560",
+      "prompt": "Summarize the key points about cryptography.",
+      "max_new_tokens": 82,
+      "min_new_tokens": 41,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738762.0087924
+    },
+    {
+      "request_id": "small_561",
+      "prompt": "Write a short summary about biotechnology.",
+      "max_new_tokens": 113,
+      "min_new_tokens": 56,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738762.1087923
+    },
+    {
+      "request_id": "small_562",
+      "prompt": "Describe in a few sentences neural networks.",
+      "max_new_tokens": 93,
+      "min_new_tokens": 46,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738762.2087922
+    },
+    {
+      "request_id": "small_563",
+      "prompt": "Summarize the key points about cryptography.",
+      "max_new_tokens": 125,
+      "min_new_tokens": 62,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738762.308792
+    },
+    {
+      "request_id": "small_564",
+      "prompt": "Provide a concise overview of cryptography.",
+      "max_new_tokens": 95,
+      "min_new_tokens": 47,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738762.408792
+    },
+    {
+      "request_id": "small_565",
+      "prompt": "Write a short summary about biotechnology.",
+      "max_new_tokens": 107,
+      "min_new_tokens": 53,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738762.508792
+    },
+    {
+      "request_id": "small_566",
+      "prompt": "Give a brief explanation of cryptography.",
+      "max_new_tokens": 80,
+      "min_new_tokens": 40,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738762.6087918
+    },
+    {
+      "request_id": "small_567",
+      "prompt": "Write a short summary about space exploration.",
+      "max_new_tokens": 108,
+      "min_new_tokens": 54,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738762.7087917
+    },
+    {
+      "request_id": "small_568",
+      "prompt": "Explain the concept of artificial intelligence.",
+      "max_new_tokens": 107,
+      "min_new_tokens": 53,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738762.8087916
+    },
+    {
+      "request_id": "small_569",
+      "prompt": "Describe in a few sentences neural networks.",
+      "max_new_tokens": 73,
+      "min_new_tokens": 36,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738762.9087915
+    },
+    {
+      "request_id": "small_570",
+      "prompt": "Briefly discuss distributed systems.",
+      "max_new_tokens": 103,
+      "min_new_tokens": 51,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738763.0087914
+    },
+    {
+      "request_id": "small_571",
+      "prompt": "Give a brief explanation of cryptography.",
+      "max_new_tokens": 85,
+      "min_new_tokens": 42,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738763.1087914
+    },
+    {
+      "request_id": "small_572",
+      "prompt": "Provide a concise overview of neural networks.",
+      "max_new_tokens": 115,
+      "min_new_tokens": 57,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738763.2087913
+    },
+    {
+      "request_id": "small_573",
+      "prompt": "Write a short summary about machine learning.",
+      "max_new_tokens": 110,
+      "min_new_tokens": 55,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738763.3087912
+    },
+    {
+      "request_id": "small_574",
+      "prompt": "Write a short summary about neural networks.",
+      "max_new_tokens": 100,
+      "min_new_tokens": 50,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738763.408791
+    },
+    {
+      "request_id": "small_575",
+      "prompt": "Briefly discuss machine learning.",
+      "max_new_tokens": 103,
+      "min_new_tokens": 51,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738763.508791
+    },
+    {
+      "request_id": "small_576",
+      "prompt": "Explain the concept of renewable energy.",
+      "max_new_tokens": 88,
+      "min_new_tokens": 44,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738763.6087909
+    },
+    {
+      "request_id": "small_577",
+      "prompt": "Give a brief explanation of artificial intelligence.",
+      "max_new_tokens": 69,
+      "min_new_tokens": 34,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738763.7087908
+    },
+    {
+      "request_id": "small_578",
+      "prompt": "Give a brief explanation of biotechnology.",
+      "max_new_tokens": 96,
+      "min_new_tokens": 48,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738763.8087907
+    },
+    {
+      "request_id": "small_579",
+      "prompt": "Give a brief explanation of quantum computing.",
+      "max_new_tokens": 107,
+      "min_new_tokens": 53,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738763.9087906
+    },
+    {
+      "request_id": "small_580",
+      "prompt": "Summarize the key points about artificial intelligence.",
+      "max_new_tokens": 108,
+      "min_new_tokens": 54,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738764.0087905
+    },
+    {
+      "request_id": "small_581",
+      "prompt": "Write a short summary about space exploration.",
+      "max_new_tokens": 76,
+      "min_new_tokens": 38,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738764.1087904
+    },
+    {
+      "request_id": "small_582",
+      "prompt": "Provide a concise overview of renewable energy.",
+      "max_new_tokens": 97,
+      "min_new_tokens": 48,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738764.2087903
+    },
+    {
+      "request_id": "small_583",
+      "prompt": "Write a short summary about neural networks.",
+      "max_new_tokens": 71,
+      "min_new_tokens": 35,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738764.3087902
+    },
+    {
+      "request_id": "small_584",
+      "prompt": "In a paragraph, explain cryptography.",
+      "max_new_tokens": 100,
+      "min_new_tokens": 50,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738764.40879
+    },
+    {
+      "request_id": "small_585",
+      "prompt": "Describe in a few sentences quantum computing.",
+      "max_new_tokens": 87,
+      "min_new_tokens": 43,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738764.50879
+    },
+    {
+      "request_id": "small_586",
+      "prompt": "Summarize the key points about neural networks.",
+      "max_new_tokens": 128,
+      "min_new_tokens": 64,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738764.60879
+    },
+    {
+      "request_id": "small_587",
+      "prompt": "In a paragraph, explain quantum computing.",
+      "max_new_tokens": 126,
+      "min_new_tokens": 63,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738764.7087898
+    },
+    {
+      "request_id": "small_588",
+      "prompt": "In a paragraph, explain neural networks.",
+      "max_new_tokens": 81,
+      "min_new_tokens": 40,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738764.8087897
+    },
+    {
+      "request_id": "small_589",
+      "prompt": "Explain the concept of cryptography.",
+      "max_new_tokens": 120,
+      "min_new_tokens": 60,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738764.9087896
+    },
+    {
+      "request_id": "small_590",
+      "prompt": "Summarize the key points about cryptography.",
+      "max_new_tokens": 72,
+      "min_new_tokens": 36,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738765.0087895
+    },
+    {
+      "request_id": "small_591",
+      "prompt": "Write a short summary about distributed systems.",
+      "max_new_tokens": 107,
+      "min_new_tokens": 53,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738765.1087894
+    },
+    {
+      "request_id": "small_592",
+      "prompt": "Give a brief explanation of quantum computing.",
+      "max_new_tokens": 93,
+      "min_new_tokens": 46,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738765.2087893
+    },
+    {
+      "request_id": "small_593",
+      "prompt": "Briefly discuss quantum computing.",
+      "max_new_tokens": 85,
+      "min_new_tokens": 42,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738765.3087893
+    },
+    {
+      "request_id": "small_594",
+      "prompt": "In a paragraph, explain neural networks.",
+      "max_new_tokens": 122,
+      "min_new_tokens": 61,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738765.4087892
+    },
+    {
+      "request_id": "small_595",
+      "prompt": "Provide a concise overview of neural networks.",
+      "max_new_tokens": 96,
+      "min_new_tokens": 48,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738765.508789
+    },
+    {
+      "request_id": "small_596",
+      "prompt": "Briefly discuss artificial intelligence.",
+      "max_new_tokens": 120,
+      "min_new_tokens": 60,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738765.608789
+    },
+    {
+      "request_id": "small_597",
+      "prompt": "Provide a concise overview of climate change.",
+      "max_new_tokens": 75,
+      "min_new_tokens": 37,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738765.7087889
+    },
+    {
+      "request_id": "small_598",
+      "prompt": "In a paragraph, explain artificial intelligence.",
+      "max_new_tokens": 128,
+      "min_new_tokens": 64,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738765.8087888
+    },
+    {
+      "request_id": "small_599",
+      "prompt": "Explain the concept of renewable energy.",
+      "max_new_tokens": 79,
+      "min_new_tokens": 39,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738765.9087887
+    },
+    {
+      "request_id": "small_600",
+      "prompt": "In a paragraph, explain machine learning.",
+      "max_new_tokens": 114,
+      "min_new_tokens": 57,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738766.0087886
+    },
+    {
+      "request_id": "small_601",
+      "prompt": "Write a short summary about machine learning.",
+      "max_new_tokens": 125,
+      "min_new_tokens": 62,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738766.1087885
+    },
+    {
+      "request_id": "small_602",
+      "prompt": "In a paragraph, explain renewable energy.",
+      "max_new_tokens": 104,
+      "min_new_tokens": 52,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738766.2087884
+    },
+    {
+      "request_id": "small_603",
+      "prompt": "In a paragraph, explain biotechnology.",
+      "max_new_tokens": 67,
+      "min_new_tokens": 33,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738766.3087883
+    },
+    {
+      "request_id": "small_604",
+      "prompt": "In a paragraph, explain artificial intelligence.",
+      "max_new_tokens": 126,
+      "min_new_tokens": 63,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738766.4087882
+    },
+    {
+      "request_id": "small_605",
+      "prompt": "Provide a concise overview of quantum computing.",
+      "max_new_tokens": 125,
+      "min_new_tokens": 62,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738766.508788
+    },
+    {
+      "request_id": "small_606",
+      "prompt": "Explain the concept of climate change.",
+      "max_new_tokens": 96,
+      "min_new_tokens": 48,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738766.608788
+    },
+    {
+      "request_id": "small_607",
+      "prompt": "Summarize the key points about cryptography.",
+      "max_new_tokens": 116,
+      "min_new_tokens": 58,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738766.708788
+    },
+    {
+      "request_id": "small_608",
+      "prompt": "Explain the concept of distributed systems.",
+      "max_new_tokens": 92,
+      "min_new_tokens": 46,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738766.8087878
+    },
+    {
+      "request_id": "small_609",
+      "prompt": "Write a short summary about artificial intelligence.",
+      "max_new_tokens": 93,
+      "min_new_tokens": 46,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738766.9087877
+    },
+    {
+      "request_id": "small_610",
+      "prompt": "Give a brief explanation of distributed systems.",
+      "max_new_tokens": 100,
+      "min_new_tokens": 50,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738767.0087876
+    },
+    {
+      "request_id": "small_611",
+      "prompt": "Briefly discuss machine learning.",
+      "max_new_tokens": 105,
+      "min_new_tokens": 52,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738767.1087875
+    },
+    {
+      "request_id": "small_612",
+      "prompt": "Provide a concise overview of climate change.",
+      "max_new_tokens": 118,
+      "min_new_tokens": 59,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738767.2087874
+    },
+    {
+      "request_id": "small_613",
+      "prompt": "In a paragraph, explain space exploration.",
+      "max_new_tokens": 82,
+      "min_new_tokens": 41,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738767.3087873
+    },
+    {
+      "request_id": "small_614",
+      "prompt": "Briefly discuss climate change.",
+      "max_new_tokens": 82,
+      "min_new_tokens": 41,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738767.4087873
+    },
+    {
+      "request_id": "small_615",
+      "prompt": "Explain the concept of space exploration.",
+      "max_new_tokens": 109,
+      "min_new_tokens": 54,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738767.5087872
+    },
+    {
+      "request_id": "small_616",
+      "prompt": "Provide a concise overview of machine learning.",
+      "max_new_tokens": 128,
+      "min_new_tokens": 64,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738767.608787
+    },
+    {
+      "request_id": "small_617",
+      "prompt": "Provide a concise overview of climate change.",
+      "max_new_tokens": 98,
+      "min_new_tokens": 49,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738767.708787
+    },
+    {
+      "request_id": "small_618",
+      "prompt": "Give a brief explanation of renewable energy.",
+      "max_new_tokens": 127,
+      "min_new_tokens": 63,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738767.8087869
+    },
+    {
+      "request_id": "small_619",
+      "prompt": "Write a short summary about distributed systems.",
+      "max_new_tokens": 87,
+      "min_new_tokens": 43,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738767.9087868
+    },
+    {
+      "request_id": "small_620",
+      "prompt": "Briefly discuss distributed systems.",
+      "max_new_tokens": 126,
+      "min_new_tokens": 63,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738768.0087867
+    },
+    {
+      "request_id": "small_621",
+      "prompt": "Write a short summary about distributed systems.",
+      "max_new_tokens": 110,
+      "min_new_tokens": 55,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738768.1087866
+    },
+    {
+      "request_id": "small_622",
+      "prompt": "In a paragraph, explain quantum computing.",
+      "max_new_tokens": 75,
+      "min_new_tokens": 37,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738768.2087865
+    },
+    {
+      "request_id": "small_623",
+      "prompt": "Write a short summary about distributed systems.",
+      "max_new_tokens": 76,
+      "min_new_tokens": 38,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738768.3087864
+    },
+    {
+      "request_id": "small_624",
+      "prompt": "Describe in a few sentences machine learning.",
+      "max_new_tokens": 122,
+      "min_new_tokens": 61,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738768.4087863
+    },
+    {
+      "request_id": "small_625",
+      "prompt": "Briefly discuss quantum computing.",
+      "max_new_tokens": 98,
+      "min_new_tokens": 49,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738768.5087862
+    },
+    {
+      "request_id": "small_626",
+      "prompt": "Give a brief explanation of biotechnology.",
+      "max_new_tokens": 79,
+      "min_new_tokens": 39,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738768.608786
+    },
+    {
+      "request_id": "small_627",
+      "prompt": "Briefly discuss distributed systems.",
+      "max_new_tokens": 115,
+      "min_new_tokens": 57,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738768.708786
+    },
+    {
+      "request_id": "small_628",
+      "prompt": "Summarize the key points about distributed systems.",
+      "max_new_tokens": 108,
+      "min_new_tokens": 54,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738768.808786
+    },
+    {
+      "request_id": "small_629",
+      "prompt": "Explain the concept of space exploration.",
+      "max_new_tokens": 99,
+      "min_new_tokens": 49,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738768.9087858
+    },
+    {
+      "request_id": "small_630",
+      "prompt": "Write a short summary about distributed systems.",
+      "max_new_tokens": 112,
+      "min_new_tokens": 56,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738769.0087857
+    },
+    {
+      "request_id": "small_631",
+      "prompt": "Explain the concept of artificial intelligence.",
+      "max_new_tokens": 97,
+      "min_new_tokens": 48,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738769.1087856
+    },
+    {
+      "request_id": "small_632",
+      "prompt": "In a paragraph, explain quantum computing.",
+      "max_new_tokens": 98,
+      "min_new_tokens": 49,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738769.2087855
+    },
+    {
+      "request_id": "small_633",
+      "prompt": "In a paragraph, explain artificial intelligence.",
+      "max_new_tokens": 114,
+      "min_new_tokens": 57,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738769.3087854
+    },
+    {
+      "request_id": "small_634",
+      "prompt": "Briefly discuss renewable energy.",
+      "max_new_tokens": 103,
+      "min_new_tokens": 51,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738769.4087853
+    },
+    {
+      "request_id": "small_635",
+      "prompt": "Provide a concise overview of neural networks.",
+      "max_new_tokens": 66,
+      "min_new_tokens": 33,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738769.5087852
+    },
+    {
+      "request_id": "small_636",
+      "prompt": "Give a brief explanation of biotechnology.",
+      "max_new_tokens": 122,
+      "min_new_tokens": 61,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738769.6087852
+    },
+    {
+      "request_id": "small_637",
+      "prompt": "Explain the concept of renewable energy.",
+      "max_new_tokens": 104,
+      "min_new_tokens": 52,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738769.708785
+    },
+    {
+      "request_id": "small_638",
+      "prompt": "Briefly discuss cryptography.",
+      "max_new_tokens": 74,
+      "min_new_tokens": 37,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738769.808785
+    },
+    {
+      "request_id": "small_639",
+      "prompt": "Provide a concise overview of space exploration.",
+      "max_new_tokens": 84,
+      "min_new_tokens": 42,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738769.9087849
+    },
+    {
+      "request_id": "small_640",
+      "prompt": "Summarize the key points about distributed systems.",
+      "max_new_tokens": 74,
+      "min_new_tokens": 37,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738770.0087848
+    },
+    {
+      "request_id": "small_641",
+      "prompt": "Give a brief explanation of distributed systems.",
+      "max_new_tokens": 103,
+      "min_new_tokens": 51,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738770.1087847
+    },
+    {
+      "request_id": "small_642",
+      "prompt": "Briefly discuss neural networks.",
+      "max_new_tokens": 73,
+      "min_new_tokens": 36,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738770.2087846
+    },
+    {
+      "request_id": "small_643",
+      "prompt": "In a paragraph, explain space exploration.",
+      "max_new_tokens": 67,
+      "min_new_tokens": 33,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738770.3087845
+    },
+    {
+      "request_id": "small_644",
+      "prompt": "Give a brief explanation of space exploration.",
+      "max_new_tokens": 76,
+      "min_new_tokens": 38,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738770.4087844
+    },
+    {
+      "request_id": "small_645",
+      "prompt": "Summarize the key points about cryptography.",
+      "max_new_tokens": 109,
+      "min_new_tokens": 54,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738770.5087843
+    },
+    {
+      "request_id": "small_646",
+      "prompt": "Briefly discuss cryptography.",
+      "max_new_tokens": 118,
+      "min_new_tokens": 59,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738770.6087842
+    },
+    {
+      "request_id": "small_647",
+      "prompt": "Explain the concept of space exploration.",
+      "max_new_tokens": 66,
+      "min_new_tokens": 33,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738770.708784
+    },
+    {
+      "request_id": "small_648",
+      "prompt": "In a paragraph, explain distributed systems.",
+      "max_new_tokens": 97,
+      "min_new_tokens": 48,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738770.808784
+    },
+    {
+      "request_id": "small_649",
+      "prompt": "Write a short summary about machine learning.",
+      "max_new_tokens": 83,
+      "min_new_tokens": 41,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738770.908784
+    },
+    {
+      "request_id": "small_650",
+      "prompt": "Summarize the key points about cryptography.",
+      "max_new_tokens": 71,
+      "min_new_tokens": 35,
+      "temperature": 0.3,
+      "request_type": "small",
+      "timestamp": 1762738771.0087838
+    }
+  ],
+  "metadata": {
+    "num_initial_smalls": 48,
+    "target_active_smalls": 48,
+    "straggler_tokens": 8000,
+    "small_tokens_range": [
+      64,
+      128
+    ],
+    "small_temperature": 0.3,
+    "continuous_duration": 60
+  }
+}
