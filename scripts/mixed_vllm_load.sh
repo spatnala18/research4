@@ -136,6 +136,8 @@ cleanup() {
 trap cleanup INT TERM
 
 # -------- Small load --------
+  # --profile-dir ./profiles/small/ \
+
 echo "[info] Starting small (cli) -> ${SMALL_LOG}"
 set -x
 vllm bench serve \
@@ -149,7 +151,6 @@ vllm bench serve \
   --dataset-name "random" \
   --request-rate "$RPS_SMALL" \
   --profile \
-  --profile-dir ./profiles/small/ \
   --random-input-len "$IN_TOK_SMALL" \
   --random-output-len "$OUT_TOK_SMALL" \
   # --percentile-metrics "ttft,tpot,itl,e2el" \
@@ -166,6 +167,9 @@ if [[ "$IGNORE_EOS" == "true" ]]; then
   LONG_EXTRA+=(--ignore-eos)
 fi
 
+  # --profile-dir ./profiles/long/ \
+
+
 set -x
 vllm bench serve \
   --host "$HOST" \
@@ -178,7 +182,6 @@ vllm bench serve \
   --dataset-name "random" \
   --request-rate "$RPS_LONG" \
   --profile \
-  --profile-dir ./profiles/long/ \
   --random-input-len "$IN_TOK_LONG" \
   --random-output-len "$OUT_TOK_LONG" \
   # --percentile-metrics "ttft,tpot,itl,e2el" \
