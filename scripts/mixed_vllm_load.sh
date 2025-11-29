@@ -19,10 +19,10 @@ set -euo pipefail
 # -------- Defaults --------
 HOST="${VLLM_HOST:-localhost}"
 PORT="${VLLM_PORT:-10005}"
-MODEL="${VLLM_MODEL:-facebook/opt-125m}"
+MODEL="${VLLM_MODEL:-meta-llama/Llama-2-13b-hf}"
 TOKENIZER="${VLLM_TOKENIZER:-$MODEL}"
 
-DURATION=60
+DURATION=100
 
 # Small stream
 RPS_SMALL=10
@@ -30,10 +30,10 @@ IN_TOK_SMALL=32
 OUT_TOK_SMALL=96
 
 # Long stragglers
-RPS_LONG=0.05
+RPS_LONG=0.4
 IN_TOK_LONG=32
-OUT_TOK_LONG=512
-IGNORE_EOS=false
+OUT_TOK_LONG=1024
+IGNORE_EOS=True
 
 # Extras / logs
 EXTRA_SMALL=""
@@ -139,24 +139,29 @@ trap cleanup INT TERM
   # --profile-dir ./profiles/small/ \
 
 echo "[info] Starting small (cli) -> ${SMALL_LOG}"
+
+CMD_SMALL=(
+  vllm bench serve
+  --host "$HOST"
+  --port "$PORT"
+  --backend vllm
+  --model "$MODEL"
+  --num-prompts 10000
+  --tokenizer "$TOKENIZER"
+  --ignore-eos
+  --dataset-name "random"
+  --request-rate "$RPS_SMALL"
+  --profile
+  --random-input-len "$IN_TOK_SMALL"
+  --random-output-len "$OUT_TOK_SMALL"
+)
+
+if [[ -n "${EXTRA_SMALL}" ]]; then
+  CMD_SMALL+=(${EXTRA_SMALL})
+fi
+
 set -x
-vllm bench serve \
-  --host "$HOST" \
-  --port "$PORT" \
-  --backend vllm \
-  --model "$MODEL" \
-  --num-prompts 1000 \
-  --tokenizer "$TOKENIZER" \
-  --ignore-eos \
-  --dataset-name "random" \
-  --request-rate "$RPS_SMALL" \
-  --profile \
-  --random-input-len "$IN_TOK_SMALL" \
-  --random-output-len "$OUT_TOK_SMALL" \
-  # --percentile-metrics "ttft,tpot,itl,e2el" \
-  # --metric-percentiles "90,95,99" \
-  ${EXTRA_SMALL} \
-  >"$SMALL_LOG" 2>&1 &
+"${CMD_SMALL[@]}" >"$SMALL_LOG" 2>&1 &
 set +x
 PIDS+=("$!")
 
@@ -171,24 +176,29 @@ fi
 
 
 set -x
-vllm bench serve \
-  --host "$HOST" \
-  --port "$PORT" \
-  --backend vllm \
-  --model "$MODEL" \
-  --num-prompts 5 \
-  --tokenizer "$TOKENIZER" \
-  --ignore-eos \
-  --dataset-name "random" \
-  --request-rate "$RPS_LONG" \
-  --profile \
-  --random-input-len "$IN_TOK_LONG" \
-  --random-output-len "$OUT_TOK_LONG" \
-  # --percentile-metrics "ttft,tpot,itl,e2el" \
-  # --metric-percentiles "90,95,99" \
-  "${LONG_EXTRA[@]}" \
-  ${EXTRA_LONG} \
-  >"$LONG_LOG" 2>&1 &
+CMD_LONG=(
+  vllm bench serve
+  --host "$HOST"
+  --port "$PORT"
+  --backend vllm
+  --model "$MODEL"
+  --num-prompts 100
+  --tokenizer "$TOKENIZER"
+  --ignore-eos
+  --dataset-name "random"
+  --request-rate "$RPS_LONG"
+  --profile
+  --random-input-len "$IN_TOK_LONG"
+  --random-output-len "$OUT_TOK_LONG"
+)
+
+CMD_LONG+=("${LONG_EXTRA[@]}")
+
+if [[ -n "${EXTRA_LONG}" ]]; then
+  CMD_LONG+=(${EXTRA_LONG})
+fi
+
+"${CMD_LONG[@]}" >"$LONG_LOG" 2>&1 &
 set +x
 PIDS+=("$!")
 

@@ -173,7 +173,9 @@ main() {
     --max-num-batched-tokens 2048 \
     --max-num-seqs 256 \
     --trust-remote-code \
-    --gpu-memory-utilization 0.9 \
+    --gpu-memory-utilization 0.85 \
+    --disable-sliding-window \
+    --kv-cache-dtype auto \
     --kv-transfer-config \
     "{\"kv_connector\":\"P2pNcclConnector\",\"kv_role\":\"kv_producer\",\"kv_buffer_size\":\"1e1\",\"kv_port\":\"$PREFILL_KV_PORT\",\"kv_connector_extra_config\":{\"proxy_ip\":\"0.0.0.0\",\"proxy_port\":\"$PROXY_PORT\",\"http_port\":\"$PREFILL_PORT\",\"send_type\":\"PUT_ASYNC\",\"nccl_num_channels\":\"16\"}}" > prefill.log 2>&1 &
     PIDS+=($!)
@@ -195,6 +197,8 @@ main() {
     --max-num-seqs 256 \
     --trust-remote-code \
     --gpu-memory-utilization 0.7 \
+    --disable-sliding-window \
+    --kv-cache-dtype auto \
     --kv-transfer-config \
     "{\"kv_connector\":\"P2pNcclConnector\",\"kv_role\":\"kv_consumer\",\"kv_buffer_size\":\"8e9\",\"kv_port\":\"$DECODE_KV_PORT\",\"kv_connector_extra_config\":{\"proxy_ip\":\"0.0.0.0\",\"proxy_port\":\"$PROXY_PORT\",\"http_port\":\"$DECODE_PORT\",\"send_type\":\"PUT_ASYNC\",\"nccl_num_channels\":\"16\"}}" > decode.log 2>&1 &
     PIDS+=($!)
