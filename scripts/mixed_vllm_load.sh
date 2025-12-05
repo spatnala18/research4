@@ -18,22 +18,34 @@ set -euo pipefail
 
 # -------- Defaults --------
 HOST="${VLLM_HOST:-localhost}"
-PORT="${VLLM_PORT:-10005}"
+PORT="${VLLM_PORT:-10099}"
 MODEL="${VLLM_MODEL:-meta-llama/Llama-2-13b-hf}"
 TOKENIZER="${VLLM_TOKENIZER:-$MODEL}"
 
-DURATION=100
+# DURATION=300
 
 # Small stream
-RPS_SMALL=10
-IN_TOK_SMALL=32
-OUT_TOK_SMALL=96
+# RPS_SMALL=60
+# IN_TOK_SMALL=128
+# OUT_TOK_SMALL=128
 
-# Long stragglers
-RPS_LONG=0.4
-IN_TOK_LONG=32
-OUT_TOK_LONG=1024
-IGNORE_EOS=True
+# # Long stragglers
+# # RPS_LONG=0.15
+# RPS_LONG=0.05
+# IN_TOK_LONG=128
+# # OUT_TOK_LONG=3000
+# OUT_TOK_LONG=1024
+
+# IGNORE_EOS=True
+
+RPS_SMALL=10          # Reduce to create more headroom for long requests  
+IN_TOK_SMALL=128  
+OUT_TOK_SMALL=64      # Shorter outputs to contrast with long requests  
+  
+RPS_LONG=0.02         # Increase slightly for more frequent long requests  
+IN_TOK_LONG=128  
+OUT_TOK_LONG=512     # Much longer to exaggerate the effect  
+IGNORE_EOS=true       # Critical - ensures long requests don't terminate early
 
 # Extras / logs
 EXTRA_SMALL=""
@@ -50,9 +62,6 @@ Target:
   --port PORT                 Default: ${PORT}
   --model NAME                Default: ${MODEL}
   --tokenizer NAME            Default: ${TOKENIZER} (defaults to model)
-
-Timing:
-  --duration SECONDS          Default: ${DURATION}
 
 Small stream:
   --rps-small RPS             Default: ${RPS_SMALL}
@@ -86,7 +95,6 @@ while [[ $# -gt 0 ]]; do
     --port) PORT="$2"; shift 2;;
     --model) MODEL="$2"; shift 2;;
     --tokenizer) TOKENIZER="$2"; shift 2;;
-    --duration) DURATION="$2"; shift 2;;
     --rps-small) RPS_SMALL="$2"; shift 2;;
     --in-small) IN_TOK_SMALL="$2"; shift 2;;
     --out-small) OUT_TOK_SMALL="$2"; shift 2;;
@@ -118,7 +126,6 @@ LONG_LOG="${LOG_DIR}/long_${TS}.log"
 
 echo "[info] Target: http://${HOST}:${PORT}"
 echo "[info] Model:  ${MODEL} (tokenizer=${TOKENIZER})"
-echo "[info] Duration=${DURATION}s"
 echo "[info] Small:  rps=${RPS_SMALL} in=${IN_TOK_SMALL} out=${OUT_TOK_SMALL}"
 echo "[info] Long:   rps=${RPS_LONG} in=${IN_TOK_LONG} out=${OUT_TOK_LONG} ignore_eos=${IGNORE_EOS}"
 
@@ -146,7 +153,7 @@ CMD_SMALL=(
   --port "$PORT"
   --backend vllm
   --model "$MODEL"
-  --num-prompts 10000
+  --num-prompts 5000
   --tokenizer "$TOKENIZER"
   --ignore-eos
   --dataset-name "random"
@@ -154,6 +161,7 @@ CMD_SMALL=(
   --profile
   --random-input-len "$IN_TOK_SMALL"
   --random-output-len "$OUT_TOK_SMALL"
+  --save-result
 )
 
 if [[ -n "${EXTRA_SMALL}" ]]; then
@@ -182,7 +190,7 @@ CMD_LONG=(
   --port "$PORT"
   --backend vllm
   --model "$MODEL"
-  --num-prompts 100
+  --num-prompts 50
   --tokenizer "$TOKENIZER"
   --ignore-eos
   --dataset-name "random"
@@ -190,6 +198,7 @@ CMD_LONG=(
   --profile
   --random-input-len "$IN_TOK_LONG"
   --random-output-len "$OUT_TOK_LONG"
+  --save-result
 )
 
 CMD_LONG+=("${LONG_EXTRA[@]}")

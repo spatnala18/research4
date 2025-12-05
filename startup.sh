@@ -18,8 +18,8 @@ VLLM_BIN="$CONDA_ENV/bin/vllm"
 # Configuration
 MODEL=${MODEL:-meta-llama/Llama-2-13b-hf}
 TIMEOUT_SECONDS=${TIMEOUT_SECONDS:-1200}
-PROXY_PORT=${PROXY_PORT:-30005}
-PROXY_HTTP_PORT=${PROXY_HTTP_PORT:-10005}
+PROXY_PORT=${PROXY_PORT:-30099}
+PROXY_HTTP_PORT=${PROXY_HTTP_PORT:-10099}
 
 # Hugging Face cache relocation (use scratch space instead of ~/.cache)
 HF_CACHE_ROOT="/home/hice1/apandit63/scratch/huggingface_cache"
@@ -30,10 +30,10 @@ echo "HuggingFace cache set to: $HF_CACHE_ROOT (HF_HOME)"
 # 1P1D configuration
 PREFILL_GPU=${PREFILL_GPU:-0}
 DECODE_GPU=${DECODE_GPU:-1}
-PREFILL_PORT=${PREFILL_PORT:-20011}
-DECODE_PORT=${DECODE_PORT:-20012}
-PREFILL_KV_PORT=${PREFILL_KV_PORT:-21011}
-DECODE_KV_PORT=${DECODE_KV_PORT:-22011}
+PREFILL_PORT=${PREFILL_PORT:-20098}
+DECODE_PORT=${DECODE_PORT:-20099}
+PREFILL_KV_PORT=${PREFILL_KV_PORT:-21098}
+DECODE_KV_PORT=${DECODE_KV_PORT:-22099}
 
 echo "=========================================="
 echo "Starting vLLM Disaggregated Serving (1P1D)"
@@ -65,10 +65,6 @@ sleep 3
 # =============================================================================
 # Launch Prefill Server
 # =============================================================================
-# --max-model-len 2048 \
-# --max-num-batched-tokens 2048 \
-    # --percentile-metrics "ttft,tpot,itl,e2el" \
-    # --metric-percentiles "90,95,99" \
 echo "Starting prefill server on GPU $PREFILL_GPU..."
 CUDA_VISIBLE_DEVICES=$PREFILL_GPU $VLLM_BIN serve $MODEL \
     --enforce-eager \
@@ -77,24 +73,23 @@ CUDA_VISIBLE_DEVICES=$PREFILL_GPU $VLLM_BIN serve $MODEL \
     --tensor-parallel-size 1 \
     --seed 1024 \
     --dtype float16 \
-    --max-num-seqs 256 \
+    --max-num-seqs 64 \
+    --max-model-len 4096 \
     --trust-remote-code \
     --gpu-memory-utilization 0.85 \
     --disable-sliding-window \
+    --no-enable-chunked-prefill \
     --kv-cache-dtype auto \
-    --kv-transfer-config "{\"kv_connector\":\"P2pNcclConnector\",\"kv_role\":\"kv_producer\",\"kv_buffer_size\":\"1e1\",\"kv_port\":\"$PREFILL_KV_PORT\",\"kv_connector_extra_config\":{\"proxy_ip\":\"0.0.0.0\",\"proxy_port\":\"$PROXY_PORT\",\"http_port\":\"$PREFILL_PORT\",\"send_type\":\"PUT_ASYNC\",\"nccl_num_channels\":\"16\"}}" > prefill.log 2>&1 &
+    --kv-transfer-config "{\"kv_connector\":\"P2pNcclConnector\",\"kv_role\":\"kv_producer\",\"kv_buffer_size\":\"1e9\",\"kv_port\":\"$PREFILL_KV_PORT\",\"kv_connector_extra_config\":{\"proxy_ip\":\"0.0.0.0\",\"proxy_port\":\"$PROXY_PORT\",\"http_port\":\"$PREFILL_PORT\",\"send_type\":\"PUT_ASYNC\",\"nccl_num_channels\":\"16\"}}" > prefill.log 2>&1 &
 PREFILL_PID=$!
 PIDS+=($PREFILL_PID)
 echo "  ✓ Prefill server started (PID: $PREFILL_PID)"
 
 # =============================================================================
+# =============================================================================
 # Launch Decode Server
 # =============================================================================
-# --max-model-len 2048 \
-# --max-num-batched-tokens 2048 \
-
-    # --percentile-metrics "ttft,tpot,itl,e2el" \
-    # --metric-percentiles "90,95,99" \
+export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
 
 echo "Starting decode server on GPU $DECODE_GPU..."
 CUDA_VISIBLE_DEVICES=$DECODE_GPU $VLLM_BIN serve $MODEL \
@@ -104,12 +99,14 @@ CUDA_VISIBLE_DEVICES=$DECODE_GPU $VLLM_BIN serve $MODEL \
     --tensor-parallel-size 1 \
     --seed 1024 \
     --dtype float16 \
-    --max-num-seqs 256 \
+    --max-num-seqs 32 \
+    --max-model-len 4096 \
     --trust-remote-code \
-    --gpu-memory-utilization 0.7 \
+    --gpu-memory-utilization 0.6 \
     --disable-sliding-window \
+    --no-enable-chunked-prefill \
     --kv-cache-dtype auto \
-    --kv-transfer-config "{\"kv_connector\":\"P2pNcclConnector\",\"kv_role\":\"kv_consumer\",\"kv_buffer_size\":\"8e9\",\"kv_port\":\"$DECODE_KV_PORT\",\"kv_connector_extra_config\":{\"proxy_ip\":\"0.0.0.0\",\"proxy_port\":\"$PROXY_PORT\",\"http_port\":\"$DECODE_PORT\",\"send_type\":\"PUT_ASYNC\",\"nccl_num_channels\":\"16\"}}" > decode.log 2>&1 &
+    --kv-transfer-config "{\"kv_connector\":\"P2pNcclConnector\",\"kv_role\":\"kv_consumer\",\"kv_buffer_size\":\"1.4e10\",\"kv_port\":\"$DECODE_KV_PORT\",\"kv_connector_extra_config\":{\"proxy_ip\":\"0.0.0.0\",\"proxy_port\":\"$PROXY_PORT\",\"http_port\":\"$DECODE_PORT\",\"send_type\":\"PUT_ASYNC\",\"nccl_num_channels\":\"16\"}}" > decode.log 2>&1 &
 DECODE_PID=$!
 PIDS+=($DECODE_PID)
 echo "  ✓ Decode server started (PID: $DECODE_PID)"
