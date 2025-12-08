@@ -1,332 +1,118 @@
-# Straggler Amplification in LLM Inference
+# Runtime Triage & Migration (RTM)
 
-**Research Project**: Empirical study of GPU resource contention impact on LLM inference latency  
-**Status**: ✅ Experiments Complete | Hypothesis Validated | LaTeX Report Ready  
-**Date**: October 2025
+Dynamic request migration to mitigate decode phase interference in disaggregated LLM serving.
 
----
+## Setup
 
-## 🎯 Key Findings
-
-1. **Hypothesis Validated**: GPU co-location increases inter-token latency (ITL) by **54-144%**
-2. **Amplification Effect**: Long-context workloads suffer **2.4× worse** impact than standard workloads
-3. **Real-World Impact**: 1000-token code generation experiences **+14.1 seconds** delay under stress
-4. **Rescue ROI**: Straggler detection and migration provides **280× return on investment**
-
-> **TL;DR**: GPU resource contention severely degrades LLM inference, especially for code generation and long outputs. Isolated rescue instances can mitigate this with simple ITL-based detection.
-
----
-
-## 📊 Quick Results
-
-| Workload Type | Baseline ITL p95 | Stressed ITL p95 | Impact | 1000-token Delay |
-|---------------|------------------|------------------|--------|------------------|
-| Standard (100-250 tokens) | 13.4 ms | 21.6 ms | **+61%** | +8.2 seconds |
-| Long-Code (400-2500 tokens) | 9.8 ms | 23.9 ms | **+144%** | +14.1 seconds |
-
-**See full results**: [`RESULTS.md`](./RESULTS.md) or [`SUMMARY_TABLE.md`](./SUMMARY_TABLE.md)
-
----
-
-## 🏗️ Project Structure
-
-```
-research4/
-├── README.md                    # This file
-├── RESULTS.md                   # Comprehensive experimental results
-├── SUMMARY_TABLE.md             # Quick reference tables
-├── activate.sh                  # Environment activation
-│
-├── experiments/                 # Experiment runners
-│   ├── baseline.py             # Clean GPU baseline
-│   └── run_stress_injected.py  # GPU stress experiments
-│
-├── scripts/                     # Infrastructure scripts
-│   ├── start_vllm_aggregated.sh # Launch 3 vLLM instances
-│   ├── stress_gpu.py           # GPU stress via matrix multiplication
-│   └── generate_workload.py    # Synthetic workload generation
-│
-├── config/                      # Experiment configurations
-│   ├── experiment_config.yaml  # Standard workload (100-250 tokens)
-│   └── experiment_config_longcode.yaml # Long-code (400-2500 tokens)
-│
-├── data/                        # Experimental data
-│   ├── workloads/              # Generated workloads
-│   └── runs/                   # Experiment results (token-level timing)
-│
-├── src/                         # Source code
-│   ├── orchestrator/           # Request orchestration & metrics
-│   └── workload/               # Workload generation
-│
-└── docs/                        # Additional documentation
-    ├── design/                 # Design decisions
-    ├── results/                # Extended analysis
-    └── archive/                # Historical documents
-```
-
----
-
-## 🚀 Quick Start
-
-### Prerequisites
-
-**Hardware**:
-- 3+ NVIDIA GPUs (tested on H100 80GB)
-- CUDA 12.1+
-
-**Software**:
+### Requirements
+- 3x NVIDIA H100 GPUs (80GB)
 - Python 3.10+
-- vLLM 0.11.0+
-- PyTorch 2.8.0+
-- HuggingFace account with access to Llama-3.1-8B-Instruct
+- CUDA 12.1+
 
 ### Installation
 
 ```bash
-# Activate environment
-source activate.sh
-
-# Verify installation
-python -c "import vllm; print(f'vLLM: {vllm.__version__}')"
-nvidia-smi  # Check GPUs available
+conda create -n disagg_vllm python=3.10 -y
+conda activate disagg_vllm
+pip install vllm==0.6.4.post1
+pip install aiohttp quart pandas numpy
 ```
 
-### Run Experiments
+## Running Experiments
 
-**1. Start vLLM Instances** (3 independent servers):
-```bash
-bash scripts/start_vllm_aggregated.sh
-# Wait for "✓ All instances healthy!"
-```
+### 1. Start Servers
 
-**2. Run Baseline** (clean GPU, no stress):
-```bash
-python experiments/baseline.py \
-    --workload data/workloads/synth_100req_seed42.json \
-    --endpoint http://localhost:8100/v1 \
-    --output-dir data/runs/my_baseline
-```
-
-**3. Run Stress Experiment** (GPU contention):
-```bash
-python experiments/run_stress_injected.py \
-    --workload data/workloads/synth_100req_seed42.json \
-    --endpoint http://localhost:8200/v1 \
-    --intensity medium \
-    --output-dir data/runs/my_stress
-```
-
-**4. View Results**:
-```bash
-cat SUMMARY_TABLE.md  # Quick reference
-cat RESULTS.md        # Full analysis
-```
-
----
-
-## 📈 Experimental Design
-
-### Infrastructure
-
-**3 Independent vLLM Instances** (aggregated inference):
-- **GPU 0 (port 8100)**: Clean baseline - no contention
-- **GPU 1 (port 8200)**: Primary test subject - stress co-located here
-- **GPU 2 (port 8300)**: Shadow control - validates GPU isolation
-
-**Model**: Meta-Llama-3.1-8B-Instruct  
-**Max Context**: 4096 tokens  
-**GPU Memory**: 65% per instance  
-**Execution**: Eager mode (no cudagraph)
-
-### Workloads
-
-**Standard Workload** (`synth_100req_seed42.json`):
-- 100 requests, 100-250 token outputs
-- Simulates: chat, short-form generation
-- Purpose: Baseline hypothesis validation
-
-**Long-Code Workload** (`synth_50req_seed43.json`):
-- 50 requests, 400-2500 token outputs
-- Simulates: code generation, documentation
-- Purpose: Demonstrate amplification effect
-
-### Stress Injection
-
-**Method**: GPU matrix multiplication (PyTorch `torch.matmul`)  
-**Target**: GPU 1 (co-located with primary vLLM instance)  
-**Intensities**:
-- Medium: 4096×4096 matrices
-- Heavy: 8192×8192 matrices
-
-### Metrics
-
-**Primary**: Inter-Token Latency (ITL) p50/p95/p99  
-**Secondary**: Time to First Token (TTFT), End-to-End (E2E) latency
-
----
-
-## 📚 Documentation
-
-### Essential Reading
-
-- **[RESULTS.md](./RESULTS.md)** - Comprehensive experimental results with all metrics
-- **[SUMMARY_TABLE.md](./SUMMARY_TABLE.md)** - Quick reference tables and key findings
-
-### Design Documents (in `docs/design/`)
-
-- **[AGGREGATED_VS_DISAGGREGATED.md](./docs/design/AGGREGATED_VS_DISAGGREGATED.md)** - Architecture decision rationale
-- **[MOTIVATION_AND_SOLUTION.md](./docs/design/MOTIVATION_AND_SOLUTION.md)** - Problem statement and solution design
-
-### Additional Documentation
-
-- **LaTeX Report**: See `/storage/ice1/0/1/spatnala8/sysml/straggler_report.zip` (ready for Overleaf)
-- **Setup Guide**: `docs/archive/SETUP_COMPLETE.md`
-
----
-
-## 🔬 Reproducing Results
-
-### Generate Workloads
+Launch disaggregated infrastructure (1 Prefill + 2 Decode instances):
 
 ```bash
-# Standard workload
-python scripts/generate_workload.py \
-    --config config/experiment_config.yaml \
-    --num-requests 100
-
-# Long-code workload
-python scripts/generate_workload.py \
-    --config config/experiment_config_longcode.yaml \
-    --num-requests 50
+bash disagg_example_p2p_nccl_1p1d.sh
 ```
 
-### Run Full Experiment Suite
+Wait ~2 minutes for model loading. This starts:
+- Prefill server on GPU 0 (BF16, port 20011)
+- Main Decode on GPU 1 (BF16, port 20012) 
+- Rescue Decode on GPU 2 (FP8, port 20013)
+- Proxy with auto-migration (port 10005)
+
+Verify system is ready:
+```bash
+curl http://localhost:10005/migration_status
+```
+
+### 2. Table 2: TBT vs Batch Size
+
+Run batch size sweep (16, 32, 48, 64, 80 requests):
 
 ```bash
-# 1. Start infrastructure
-bash scripts/start_vllm_aggregated.sh
-
-# 2. Standard workload experiments
-python experiments/baseline.py \
-    --workload data/workloads/synth_100req_seed42.json \
-    --endpoint http://localhost:8100/v1 \
-    --output-dir data/runs/standard_baseline
-
-python experiments/run_stress_injected.py \
-    --workload data/workloads/synth_100req_seed42.json \
-    --endpoint http://localhost:8200/v1 \
-    --intensity medium \
-    --output-dir data/runs/standard_stress_medium
-
-# 3. Long-code workload experiments  
-python experiments/baseline.py \
-    --workload data/workloads/synth_50req_seed43.json \
-    --endpoint http://localhost:8100/v1 \
-    --output-dir data/runs/longcode_baseline
-
-python experiments/run_stress_injected.py \
-    --workload data/workloads/synth_50req_seed43.json \
-    --endpoint http://localhost:8200/v1 \
-    --intensity medium \
-    --output-dir data/runs/longcode_stress_medium
+python experiments/simple_batch_test.py
 ```
 
-### Expected Results
+Results saved to `data/results/simple_batch_TIMESTAMP.json`
 
-- Standard workload: ITL p95 increase of 54-61%
-- Long-code workload: ITL p95 increase of 144%
-- Amplification factor: 2.4×
+Expected: TBT improvement scales from 22% at batch 16 to 65% at batch 80.
 
----
+### 3. Table 3: E2E Latency Impact
 
-## 🎓 Citation
+Measure end-to-end latency for migrated vs remaining requests:
 
-If you use this code or findings in your research, please cite:
-
-```bibtex
-@techreport{straggler2025,
-  title={Straggler Amplification in Long-Context LLM Inference: An Empirical Study},
-  author={Anonymous},
-  year={2025},
-  institution={Systems and Machine Learning Research}
-}
+```bash
+python experiments/migration_e2e_latency.py
 ```
 
----
+Expected: Migrated requests +2.5%, remaining requests -25.4%.
 
-## 📄 License
+### 4. Prompt Length Scaling
 
-This project is for research purposes. Model usage subject to Meta's Llama license.
+Test TBT improvement across prompt lengths (256, 512, 1024, 2048 tokens):
 
----
-
-## 🤝 Contributing
-
-This is a research project. For questions or collaboration:
-1. Review existing documentation in `docs/`
-2. Check experimental data in `data/runs/`
-3. Contact: [your contact info]
-
----
-
-## 🙏 Acknowledgments
-
-- **vLLM Team** for the excellent LLM serving framework
-- **Meta** for Llama-3.1 models
-- **Georgia Tech PACE** for compute resources
-
----
-
-**Last Updated**: October 21, 2025  
-**Status**: Experiments complete, LaTeX report ready for submission
-    ├── workloads/
-    ├── runs/
-    └── analysis/
+```bash
+python experiments/output_length_ablation.py
 ```
+
+Expected: TBT improvement increases with longer prompts, reaching 58% at 2048 tokens.
+
+### 5. Poisson Workload
+
+Simulate realistic arrival pattern at 5 req/s:
+
+```bash
+python experiments/continuous_load_proof.py
+```
+
+Expected: Baseline TBT ~74ms, RTM reduces to ~31ms.
 
 ## Configuration
 
-### GPU Allocation
-| GPU | Role | vLLM Instance | Port | Memory Util |
-|-----|------|---------------|------|-------------|
-| 0 | Prefill | kv_producer (rank=0) | 8100 | 0.60 |
-| 1 | Primary Decode + Injector | kv_consumer (rank=1) | 8200 | 0.65 + 0.30 |
-| 2 | Shadow Decode | kv_consumer (rank=2) | 8300 | 0.60 |
-| 3 | Reserved | - | - | - |
+Change migration threshold (default 25ms):
+```bash
+curl -X POST http://localhost:10005/migration_config \
+  -H "Content-Type: application/json" \
+  -d '{"tbt_threshold_ms": 25.0}'
+```
 
-### Load Injector Presets
-- **Medium:** 128 seqs, 10 QPS (target: 30-50% ITL increase)
-- **Heavy:** 256 seqs, 20 QPS (target: 50-100% ITL increase)
+## Architecture
+
+- **Prefill → Main Decode**: P2P NCCL KV cache transfer
+- **Rescue Instance**: Standalone (no KV transfer), receives full prompt
+- **FP8 Quantization**: Rescue uses FP8 (14GB vs 28GB), 50% memory reduction
+- **Migration Policy**: Analytical TBT-KV model, greedy selection of largest requests
+- **Auto-migration**: Runs every 500ms
+
+## Key Files
+
+- `disagg_proxy_p2p_nccl_xpyd.py` - Proxy with migration logic
+- `src/orchestrator/slo_migration_policy.py` - Migration decision policy  
+- `src/orchestrator/tbt_kv_model.py` - Analytical TBT prediction
+- `experiments/` - All experiment scripts
 
 ## Troubleshooting
 
-### Issue: "Import could not be resolved" errors
-- **Cause:** Dependencies not installed on dev machine
-- **Fix:** Run `pip install -r requirements.txt` on cluster
+If servers fail to start:
+```bash
+pkill -9 -f "vllm serve"
+pkill -9 -f "disagg_proxy"
+sleep 5
+bash disagg_example_p2p_nccl_1p1d.sh
+```
 
-### Issue: vLLM health check timeout
-- **Cause:** NVLink not available or CUDA version mismatch
-- **Fix:** Verify `nvidia-smi topo -m` shows NVLink, check `nvcc --version` ≥12.1
-
-### Issue: Model access denied
-- **Cause:** Meta-Llama models are gated
-- **Fix:** Accept terms on HuggingFace, then `export HF_TOKEN=<your_token>`
-
-### Issue: Out of memory errors
-- **Cause:** Memory util settings too high
-- **Fix:** Reduce `gpu_memory_utilization` in `config/vllm_config.yaml`
-
-## Success Criteria
-
-**Hypothesis Proved If:**
-- Baseline p95 ITL: ~X ms
-- Injected p95 ITL: ~Y ms
-- Increase: (Y - X) / X ≥ 30%
-
-## Future Work (Post-Hypothesis)
-
-After proving stragglers exist, implement shadow decode rescue:
-1. Real-time straggler detection (`src/orchestrator/detector.py`)
-2. KV checkpoint extraction (`src/checkpoint/kv_manager.py`)
-3. Shadow decode launcher (`src/checkpoint/shadow_launcher.py`)
-4. Ablation studies (`experiments/ablation.py`)
+Check logs: `prefill.log`, `decode.log`, `rescue_decode.log`, `proxy.log`
