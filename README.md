@@ -2,6 +2,9 @@
 
 This project implements a disaggregated serving system using vLLM, configured with one Prefill instance and one Decode instance coordinated by a custom proxy.
 
+## This branch deals with benchmarking and proving our hypothesis right. Please refer to "rescue-mechanism" branch to reproduce the results regarding request migration. 
+
+
 ## Prerequisites
 
 *   **OS**: Linux
